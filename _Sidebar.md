@@ -13,7 +13,6 @@
 *   [3. Key Concepts: Detailed Explanation](3.-Key-Concepts)
     *   [Differentiated Affective Agents)](Differentiated-Affective-Agent-DAA)
     *   [Affective State Model(ASM)](The-Affective-State-Model-(ASM))
-    *   [Experience-Insight Update Cycle (EICU)](Experience-Insight-Update-Cycle-EICU)
     *   [Affective State Update Cycle (ASUC)](The-Affective-State-Update-Cycle-ASUC)
  
 ---
