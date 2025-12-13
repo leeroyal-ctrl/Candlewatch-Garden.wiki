@@ -12,7 +12,7 @@
 *   [2. The Mathematical Framework](2.-The-Mathematical-Framework)
 *   [3. Key Concepts: Detailed Explanation](3.-Key-Concepts)
     *   [Calibrated Tensor Trajectories (CTTs)](Calibrated-Tensor-Trajectories-CTTs)
-    *   [Differentiated AI Agents (DAIAs)](Differentiated-Affective-Agent (DAA))
+    *   [Differentiated Affective Agents)](Differentiated-Affective-Agent-DAA)
     *   [Experience-Insight Update Cycle (EICU)](Experience-Insight-Update-Cycle-EICU)
     *   [Expert Creative Trajectories (EICU)](Expert-Creative-Trajectories)
  
