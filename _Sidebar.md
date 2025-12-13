@@ -1,0 +1,44 @@
+### 🏛️ The Iron Giant Theorem
+
+*   **[Home](Home)**
+*   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
+*   [Glossary of Terms](Glossary-of-Terms)
+
+---
+
+### 🧠 Core Theory
+
+*   [1. Introduction to the Theory](1.-Introduction-to-the-Theory)
+*   [2. The Mathematical Framework](2.-The-Mathematical-Framework)
+*   [3. Key Concepts: Detailed Explanation](3.-Key-Concepts)
+    *   [Calibrated Tensor Trajectories (CTTs)](Calibrated-Tensor-Trajectories-CTTs)
+    *   [Differentiated AI Agents (DAIAs)](Differentiated-AI-Agents-DAIAs)
+    *   [Experience-Insight Update Cycle (EICU)](Experience-Insight-Update-Cycle-EICU)
+
+---
+
+### 🗺️ Research Roadmap
+
+*   [The 6 Validation Questions](The-6-Validation-Questions)
+*   [Q1: Experience Encoding](Q1-Experience-Encoding)
+*   [Q2: Agent Differentiation](Q2-Agent-Differentiation)
+*   [Q3: Aesthetic Transfer](Q3-Aesthetic-Transfer)
+*   [Q4: Creation Capacity](Q4-Creation-Capacity)
+*   [Q5: Interpretation Depth](Q5-Interpretation-Depth)
+*   [Q6: Revelation Threshold](Q6-Revelation-Threshold)
+
+---
+
+### 💻 Technical Implementation
+
+*   [Getting Started: Setup & Installation](Getting-Started-Setup-&-Installation)
+*   [Codebase Overview](Codebase-Overview)
+*   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
+
+---
+
+### 🤝 How to Contribute
+
+*   [Contribution Guidelines](Contribution-Guidelines)
+*   [Submitting Datasets of Artistic Struggle](Submitting-Datasets-of-Artistic-Struggle)
+*   [Reporting Issues & Proposing Features](Reporting-Issues-&-Proposing-Features)
