@@ -14,7 +14,8 @@
     *   [Calibrated Tensor Trajectories (CTTs)](Calibrated-Tensor-Trajectories-CTTs)
     *   [Differentiated AI Agents (DAIAs)](Differentiated-AI-Agents-DAIAs)
     *   [Experience-Insight Update Cycle (EICU)](Experience-Insight-Update-Cycle-EICU)
-
+    *   [Expert Creative Trajectories (EICU)](Expert-Creative-Trajectories)
+ 
 ---
 
 ### 🗺️ Research Roadmap
