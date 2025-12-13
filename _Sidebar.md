@@ -11,8 +11,8 @@
 *   [1. Introduction to the Theory](1.-Introduction-to-the-Theory)
 *   [2. The Mathematical Framework](2.-The-Mathematical-Framework)
 *   [3. Key Concepts: Detailed Explanation](3.-Key-Concepts)
-    *   [Affective State Model(ASM)](The-Affective-State-Model-(ASM))
     *   [Differentiated Affective Agents)](Differentiated-Affective-Agent-DAA)
+    *   [Affective State Model(ASM)](The-Affective-State-Model-(ASM))
     *   [Experience-Insight Update Cycle (EICU)](Experience-Insight-Update-Cycle-EICU)
     *   [Expert Creative Trajectories (EICU)](Expert-Creative-Trajectories)
  
