@@ -14,7 +14,7 @@
     *   [Differentiated Affective Agents)](Differentiated-Affective-Agent-DAA)
     *   [Affective State Model(ASM)](The-Affective-State-Model-(ASM))
     *   [Experience-Insight Update Cycle (EICU)](Experience-Insight-Update-Cycle-EICU)
-    *   [Expert Creative Trajectories (EICU)](Expert-Creative-Trajectories)
+    *   [Affective State Update Cycle (ASUC) (EICU)](The-Affective-State-Update-Cycle-(ASUC)
  
 ---
 
