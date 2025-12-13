@@ -1,0 +1,6 @@
+Affective State Model (ASM)
+Definition:
+A Tensor Field Trajectory is based on a set of predefined polar axes (e.g., Confidence/Fear, Resonance/Dissonance) that represent the agent's current disposition. This "glass box" model serves as the cognitive lens through which the DAA interprets all new information, making its reasoning process explainable, unlike the "black box" hidden states of traditional neural networks. It is the cross-sectional view of the "Creativity Pipeline," showing the agent's "state" at a single moment. It becomes am artificialinternal, interpretable "personality" or "artistic philosophy" of a DAA.
+
+Purpose:
+The ASM is the core of the DAA's uniqueness. It is a set of predefined polar axes (e.g., Confidence/Fear, Resonance/Dissonance) that represent the agent's current disposition. This "glass box" model serves as the cognitive lens through which the DAA interprets all new information, making its reasoning process explainable, unlike the "black box" hidden states of traditional neural networks. It is the cross-sectional view of the "Creativity Pipeline," showing the agent's "state" at a single moment.
