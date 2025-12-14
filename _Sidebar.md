@@ -47,7 +47,7 @@
 
 ### 💻 Not Yet Catorgized Wikipages
 
-*   [Getting Started: Setup & Installation](Getting-Started-Setup-&-Installation)
+*   [DeepseekR1 Suggestions 12-13-25](12‐13‐25-DeepseekR1-suggestion-on-concept)
 *   [Codebase Overview](Codebase-Overview)
 *   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
 
