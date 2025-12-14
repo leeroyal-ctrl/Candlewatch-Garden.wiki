@@ -50,6 +50,6 @@
 *   [DeepseekR1 Suggestions 12-13-25](12‐13‐25-DeepseekR1-suggestion-on-concept)
 *   [Codebase Overview](Codebase-Overview)
 *   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
-*   Research on Art Axes for ASM(Research-on-Art-Axes-for-ASM)
+*   [Research on Art Axes for ASM](Research-on-Art-Axes-for-ASM)
  
 ---
