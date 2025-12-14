@@ -34,7 +34,7 @@
   print(f"Creativity score: {agent.evaluate_divergence(human_interpretation)}")
 
 
-# Weaknesses to be fixed before publication:
+### Weaknesses to be fixed before publication:
 
 1. Data Acquisition & ECT Feasibility
 Weakness:
