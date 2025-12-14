@@ -42,3 +42,13 @@
 *   [Contribution Guidelines](Contribution-Guidelines)
 *   [Submitting Datasets of Artistic Struggle](Submitting-Datasets-of-Artistic-Struggle)
 *   [Reporting Issues & Proposing Features](Reporting-Issues-&-Proposing-Features)
+
+---
+
+### 💻 Not Yet Catorgized Wikipages
+
+*   [Getting Started: Setup & Installation](Getting-Started-Setup-&-Installation)
+*   [Codebase Overview](Codebase-Overview)
+*   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
+
+---
