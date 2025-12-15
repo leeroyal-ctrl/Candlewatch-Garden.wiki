@@ -1,13 +1,10 @@
 <html>
 <body>
-<!--StartFragment-->
-# AI Training Methodology | Description | Widespread Use (%)
--- | -- | --
-1. Supervised Learning | Training AI models on labeled data | 70-80%
-2. Transfer Learning | Using pre-trained models as a starting point | 40-50%
-3. Unsupervised Learning | Training AI models on unlabeled data | 30-40%
-4. Reinforcement Learning | Training AI models through trial and error | 20-30%
-5. Deep Learning | Using deep neural networks for complex tasks | 20-30%
+
+**Description | Widespread Use (%)**
+
+ Supervised Learning | Training AI models on labeled data | 70-80%
+2. Transfer Learning | Using pre-trained models as a starting point | 40-50%3. Unsupervised Learning | Training AI models on unlabeled data | 30-40% 4. Reinforcement Learning | Training AI models through trial and error | 20-30% 5. Deep Learning | Using deep neural networks for complex tasks | 20-30%
 6. Semi-Supervised Learning | Combining labeled and unlabeled data | 10-20%
 7. Self-Supervised Learning | Training AI models on unlabeled data using pretext tasks | 5-15%
 8. Imitation Learning | Training AI models to mimic human behavior | 5-10%
@@ -32,8 +29,8 @@ While not all AI projects use a single, progressive learning approach, some proj
 
 # Pre-training and fine-tuning: 
 A model might be pre-trained using unsupervised or self-supervised learning on a large dataset, and then fine-tuned using supervised learning on a smaller, task-specific dataset.
-Multi-stage learning: Some AI systems might involve multiple stages of learning, where each stage builds upon the previous one. For instance, a reinforcement learning agent might first learn to navigate a simulated environment using a simple reward function, and then be fine-tuned using a more complex reward function
-
+# Multi-stage learning:
+Some AI systems might involve multiple stages of learning, where each stage builds upon the previous one. For instance, a reinforcement learning agent might first learn to navigate a simulated environment using a simple reward function, and then be fine-tuned using a more complex reward function
 
 #  hybrid approaches that combine multiple methodologies. For example:
 
