@@ -15,9 +15,8 @@
     *   [Affective State Model(ASM)](The-Affective-State-Model-(ASM))
     *   [Affective State Update Cycle (ASUC)](The-Affective-State-Update-Cycle-ASUC)
     *   [Affective Rulebook Model (ARBM)](Affective-Rulebook-Model-(ARBM))
+    *   [Affective Worldview Model-(AWM) (ARBM)](Affective-Worldview-Model-(AWM))
 
-Affective-Rulebook-Model-(ARBM)
- 
 ---
 
 ### 🗺️ Research Roadmap
