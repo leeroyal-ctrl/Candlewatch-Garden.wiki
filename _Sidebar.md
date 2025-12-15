@@ -52,8 +52,7 @@
 *   [DeepseekR1 Suggestions 12-13-25](12‐13‐25-DeepseekR1-suggestion-on-concept)
 *   [Codebase Overview](Codebase-Overview)
 *   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
+*   [Research on AI Training: ](Research-on-AI-Training-%E2%80%90-Unprocessed)
+*   [Research on Aesthetic Evaluation Criteria for artwork](Aesthetic-Evaluation-Criteria-for-Artwork-by-category-unassigned-page) 
 *   [Research on Art Axes for ASM](Research-on-Art-Axes-for-ASM)
-*   [Research on AI Training: Unprocessed](Research-on-AI-Training-%E2%80%90-Unprocessed)
-*   [Aesthetic Evaluation Criteria for artwork unprocessed](Aesthetic-Evaluation-Criteria-for-Artwork--by-category-unassigned-page) 
- 
 ---
