@@ -51,5 +51,7 @@
 *   [Codebase Overview](Codebase-Overview)
 *   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
 *   [Research on Art Axes for ASM](Research-on-Art-Axes-for-ASM)
+*   [Research on AI Training: Unprocessed](Research-on-AI-Training-%E2%80%90-Unprocessed)
+ 
  
 ---
