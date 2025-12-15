@@ -56,5 +56,5 @@
 *   [Research on visual art Evaluation Criteria](Aesthetic-Evaluation-Criteria-for-Artwork-by-category-unassigned-page) 
 *   [Research on Art compatible ASM](Research-on-Art-Axes-for-ASM)
 *   [Research on Music Studies (DAA training)](Music-research-%E2%80%90-emotions-in-reponse-to-music)
-https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Music-research-%E2%80%90-emotions-in-reponse-to-music
+ 
 ---
