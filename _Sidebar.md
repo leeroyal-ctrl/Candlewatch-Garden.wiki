@@ -54,6 +54,6 @@
 *   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
 *   [Research on Art Axes for ASM](Research-on-Art-Axes-for-ASM)
 *   [Research on AI Training: Unprocessed](Research-on-AI-Training-%E2%80%90-Unprocessed)
- 
+*   [Aesthetic Evaluation Criteria for artwork unprocessed](Aesthetic-Evaluation-Criteria-for-Artwork--by-category-unassigned-page) 
  
 ---
