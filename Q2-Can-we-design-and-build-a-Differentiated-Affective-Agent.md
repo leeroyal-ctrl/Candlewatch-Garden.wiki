@@ -1,0 +1,1 @@
+Q2: Can we design and build a Differentiated Affective Agent  (DAA)  that can learn by exposure to experiential learning that updates its own internal settings?
