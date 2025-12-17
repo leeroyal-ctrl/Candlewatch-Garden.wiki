@@ -21,9 +21,6 @@
 
 ---
 
----
-https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence
-
 ### 🧠 Core Theory
 
 *   [1. Introduction to the Theory](1.-Introduction-to-the-Theory)
