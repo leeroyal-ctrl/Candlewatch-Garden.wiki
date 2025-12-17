@@ -2,7 +2,7 @@
 
 *   **[Home](Home)**
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
-*   [Glossary of Terms](Glossary-of-Terms **   
+*   [Glossary of Terms](Glossary-of-Terms)   
 
 ##   [The Iron Giant Theorem](The-Iron-Giant-Theorem/wiki)
 ---
