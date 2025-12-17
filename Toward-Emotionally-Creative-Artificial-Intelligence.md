@@ -1,6 +1,6 @@
-[The Iron Giant Theorem](url)https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/blob/main/README.md) 
+
 ## Toward Emotionally Creative Artificial Intelligence
-[Github Repository](url)https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem
+
 > *"Humans can design and build an artificial intelligence agent equipped for emergent creativity."* — The Iron Giant Theorem
 
 ![Status](https://img.shields.io/badge/Status-Working%20Paper-yellow)
@@ -141,6 +141,7 @@ This philosophical question addresses whether functional equivalence constitutes
 - **Measurement Frameworks**: Validating Cathartic Resolution in AI Systems
 
 ---
-
+[The Iron Giant Theorem] README (https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/blob/main/README.md) 
+[Github Repository](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem)
 ## 🗂️ Repository Structure
 Th
