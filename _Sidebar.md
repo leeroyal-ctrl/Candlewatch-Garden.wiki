@@ -11,6 +11,7 @@
 
 *   [Towards](The-Iron-Giant-Theorem?tab=readme-ov-file#the-iron-giant-theorem)
 *   [Toward Emotionally Creative Artificial Intelligence](The-Iron-Giant-Theorem/wiki)
+    https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki
 
 ---
 
