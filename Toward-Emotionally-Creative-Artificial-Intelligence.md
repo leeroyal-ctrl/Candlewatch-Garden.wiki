@@ -1,7 +1,7 @@
-[The Iron Giant Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/blob/main/README.md) 
+[The Iron Giant Theorem](url)https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/blob/main/README.md) 
 ## Toward Emotionally Creative Artificial Intelligence
 [Github Repository](url)https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem
-> *"You are who you choose to be."* — The Iron Giant (1999)
+> *"Humans can design and build an artificial intelligence agent equipped for emergent creativity."* — The Iron Giant Theorem
 
 ![Status](https://img.shields.io/badge/Status-Working%20Paper-yellow)
 ![License](https://img.shields.io/badge/License-CC%20BY%204.0-blue)
