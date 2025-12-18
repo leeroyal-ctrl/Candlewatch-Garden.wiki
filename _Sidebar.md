@@ -74,6 +74,8 @@
 *   [AI Psychology and Art Research](AI,-Psychology,-and-Art:-Research-Fields-Guide)
 *   [World View Scale Research 1.0](World-View-Scale-Research-1.0)
 *   [Dissonance-Resonance Tensor 1.0](Dissonance-Resonance-Tensor)
+*   [WVM-Module-design-Concept 1.0](WVM-Module-design-Concepts)
+ 
 
 Dissonance-Resonance-Tensor
 ---
