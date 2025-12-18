@@ -4,9 +4,9 @@ we could
 After each ASU cycle, ( experience, interpretation, conclusion, ) the DAA would update the 45 Question in Tier 3 (Buffer Tier). This would create changes in the Scales showing for measurement.
   
 
-Human Nature
-Interpersonal Relationships
-Time Orientation
-Activity Orientation
+Human Nature      Good Vs Evil
+Interpersonal Relationships Individual autonomy vs Group harmony/equity
+Time Orientation    Tradition bound  vs  Future planning or progress
+Activity Orientation  Spontaneous vs Achievement and Mastery
 
 There then, would accrue an accumulation of differences between the tiers (Fixed, slow change, and fast change)
