@@ -71,7 +71,7 @@
 *   [Research on visual art Evaluation Criteria](Aesthetic-Evaluation-Criteria-for-Artwork-by-category-unassigned-page) 
 *   [Research on Art compatible ASM](Research-on-Art-Axes-for-ASM)
 *   [Research on Music Studies](Music-research-%E2%80%90-emotions-in-reponse-to-music)
-*   [AI Psychology and Art Research Fields Guide](AI,-Psychology,-and-Art:-Research-Fields-Guide)
+*   [AI Psychology and Art Research](AI,-Psychology,-and-Art:-Research-Fields-Guide)
 *   [World View Scale Research 1.0](World-View-Scale-Research-1.0)
 
 ---
