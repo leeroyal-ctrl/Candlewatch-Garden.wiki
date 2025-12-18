@@ -73,5 +73,7 @@
 *   [Research on Music Studies](Music-research-%E2%80%90-emotions-in-reponse-to-music)
 *   [AI Psychology and Art Research](AI,-Psychology,-and-Art:-Research-Fields-Guide)
 *   [World View Scale Research 1.0](World-View-Scale-Research-1.0)
+*   [Dissonance-Resonance Tensor 1.0](Dissonance-Resonance-Tensor)
 
+Dissonance-Resonance-Tensor
 ---
