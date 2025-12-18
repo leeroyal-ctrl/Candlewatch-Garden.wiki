@@ -75,7 +75,9 @@
 *   [World View Scale Research 1.0](World-View-Scale-Research-1.0)
 *   [Dissonance-Resonance Tensor 1.0](Dissonance-Resonance-Tensor)
 *   [WVM-Module-design-Concept 1.0](WVM-Module-design-Concepts)
- 
+*   [DAA Training concepts 1.0](DAA-Training-Concept)
+  
+DAA-Training-Concept
 
 Dissonance-Resonance-Tensor
 ---
