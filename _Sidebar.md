@@ -10,6 +10,7 @@
 ### 🗺️ Working Papers
 
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
+*   [Creating a Dissonance Adjustment Agent](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/[Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Creating-a-Dissonance-Adjustment-Agent)
  
 ---
 
