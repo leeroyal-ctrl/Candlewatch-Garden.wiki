@@ -74,10 +74,11 @@
 *   [Research on Art compatible ASM](Research-on-Art-Axes-for-ASM)
 *   [Research on Music Studies](Music-research-%E2%80%90-emotions-in-reponse-to-music)
 *   [AI Psychology and Art Research](AI,-Psychology,-and-Art:-Research-Fields-Guide)
-*   [World View Scale Research 1.0](World-View-Scale-Research-1.0)
+*   [World View Scale options](World-View-Scale-Research-1.0)
 *   [Dissonance-Resonance Tensor 1.0](Dissonance-Resonance-Tensor)
 *   [WVM-Module-design-Concept 1.0](WVM-Module-design-Concepts)
-*   [DAA Training concepts 1.0](DAA-Training-Concept)
+*   [DAA Training concepts 1.0 ](DAA-Training-Concept)
+*   [ASM Module Scale options 1.0](Affective-State--Module-Scale-options)
   
 DAA-Training-Concept
 
