@@ -79,8 +79,6 @@
 *   [WVM-Module-design-Concept 1.0](WVM-Module-design-Concepts)
 *   [DAA Training concepts 1.0 ](DAA-Training-Concept)
 *   [ASM Module Scale options 1.0](Affective-State--Module-Scale-options)
-  
-DAA-Training-Concept
-
-Dissonance-Resonance-Tensor
+*   [ASM will use EPQ‐S 1.0](ASM--will-use--EPQ‐S--1.0)
+ 
 ---
