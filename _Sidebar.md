@@ -11,6 +11,7 @@
 
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
 *   [Creating a Dissonance Adjustment Agent](Creating-a-Dissonance-Adjustment-Agent)
+*   [Critical Review of the Iron Giant Theorem](Critical-Review-of-the-Iron-Giant-Theore)
  
 ---
 
