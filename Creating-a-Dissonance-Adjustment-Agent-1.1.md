@@ -42,7 +42,7 @@ When faced with conflicting narratives, the DAA's drive to reduce dissonance for
 
 ### **3. The Emergent Property: The Iron Giant Theorem**
 
-The "Iron Giant Theorem" posits that an agent constructed with the DAA architecture will develop an emergent capability for "wise counsel." The theorem is named for the animated film's core theme: "You are who you choose to be." By constantly working to resolve its own internal dissonance and defend its coherent worldview against deceptive narratives, the DAA develops a robust and stable identity.
+The "Iron Giant Theorem" posits that an agent constructed with the DAA architecture will develop an emergent capability for a" synthetic resonant narrative ." that can be a useful analysis for leader decision making. The theorem is named for the animated film's core theme: "You are who you choose to be." By constantly working to resolve its own internal dissonance and defend its coherent worldview against deceptive narratives, the DAA develops a robust and stable identity.
 
 Crucially, this internal drive allows it to model external conflict. When presented with two conflicting human viewpoints (e.g., a CEO use case), the DAA experiences a spike in its own artificial dissonance. The creative solutions it generates to restore its own internal equilibrium serve as direct, actionable models for resolving the external human conflict in a way that is truthful, coherent, and aligned with its core principles.
 
