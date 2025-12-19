@@ -1,4 +1,3 @@
-Of course. Here is a draft of the concept paper, structured to synthesize the research we discussed into a coherent vision for the DAA.
 
 ***
 
