@@ -8,7 +8,7 @@
 ---
 ### 🗺️ Executive Summaries
 *   [Executive Summary AI, ML Researchers, Engineers](Executive-Summary--AI-ML-Researchers,-Engineers)
-
+*   [Executive Summary Cognitive Scientists, Psychologists, Philosophers](Executive-Summary-Cognitive-Scientists,-Psychologists,-Philosophers)
 
 
 Executive-Summary--AI-ML-Researchers,-Engineers
