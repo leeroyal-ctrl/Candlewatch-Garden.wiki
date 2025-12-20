@@ -9,7 +9,16 @@
 ### 🗺️ Executive Summaries
 *   [Executive Summary AI, ML Researchers, Engineers](Executive-Summary--AI-ML-Researchers,-Engineers)
 *   [Executive Summary  MACHINE LEARNING AI ALIGNMENT](Executive-Summary--MACHINE-LEARNING---AI-ALIGNMENT)
+*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
 *   [Executive Summary Cognitive Scientists, Psychologists, Philosophers](Executive-Summary-Cognitive-Scientists,-Psychologists,-Philosophers)
+*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
+*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
+*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
+*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
+*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
+*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
+
+
 
 ---
 ### 🗺️ Working Papers
