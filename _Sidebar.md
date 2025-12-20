@@ -6,7 +6,13 @@
 
 ##   [The Iron Giant Theorem](The-Iron-Giant-Theorem/wiki)
 ---
+### 🗺️ Executive Summaries
+*   [Executive Summary AI, ML Researchers, Engineers](Executive-Summary--AI-ML-Researchers,-Engineers)
 
+
+
+Executive-Summary--AI-ML-Researchers,-Engineers
+---
 ### 🗺️ Working Papers
 
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
