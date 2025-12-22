@@ -81,8 +81,8 @@
 ### 🤝 Project Transition Worksheets
 
 *   [Dara 1A Next Steps 1](Dara-Next-Steps-1A)
-
-
+*   [Dara 1A Next Steps 2](Dara-1A-Worksheet-2)
+ 
 ---
 
 ### 💻 Not Yet Catorgized Wikipages
