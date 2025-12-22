@@ -78,6 +78,13 @@
 
 ---
 
+### 🤝 Project Transition Worksheets
+
+*   [Dara 1A Next Steps 1](Dara-Next-Steps-1A)
+
+
+---
+
 ### 💻 Not Yet Catorgized Wikipages
 
 *   [DeepseekR1 Suggestions 12-13-25](12‐13‐25-DeepseekR1-suggestion-on-concept)
