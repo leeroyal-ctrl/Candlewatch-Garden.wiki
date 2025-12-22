@@ -36,7 +36,7 @@
 
 *   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
 *   [Multi‐Agent Organizational Coherence-Monitoring Next-Steps](CTO-Multi‐Agent-Organizational-Coherence-Monitoring-Next-Steps)
-*   DAAD:-A-System-for-Monitoring-Organizational-Coherence Next-Steps](DAAD:-A-System-for-Monitoring-Organizational-Coherence-in-Multi‐Agent-AI-Ecosystems-‐-Next-Steps)
+*   [DAAD:-A-System-for-Monitoring-Organizational-Coherence Next-Steps](DAAD:-A-System-for-Monitoring-Organizational-Coherence-in-Multi‐Agent-AI-Ecosystems-‐-Next-Steps)
 ---
 
 ### 🧠 Core Theory
