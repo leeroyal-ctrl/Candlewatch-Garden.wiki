@@ -32,12 +32,10 @@
 
 ---
 
-### 💻 Technical Implementation
+### 💻 Next Steps
 
-*   [Getting Started: Setup & Installation](Getting-Started-Setup-&-Installation)
-*   [Codebase Overview](Codebase-Overview)
-*   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
-
+*   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
+ 
 ---
 
 ### 🧠 Core Theory
