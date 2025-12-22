@@ -82,7 +82,8 @@
 
 *   [Dara 1A Next Steps 1](Dara-Next-Steps-1A)
 *   [Dara 1A Next Steps 2](Dara-1A-Worksheet-2)
- 
+*   [Dara 1A Next Steps 3](Dara-1A-Next-steps-3)
+
 ---
 
 ### 💻 Not Yet Catorgized Wikipages
