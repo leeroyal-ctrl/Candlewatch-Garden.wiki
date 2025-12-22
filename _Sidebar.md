@@ -52,14 +52,15 @@
 
 ### 🗺️ Dara 1A Research Roadmap
 
-*   [Dara 1A Proof of Concept Purpose](Dara-1A-Proof-of-Concept-Purpose)
-*   [Q1: Experience Encoding](Q1-Experience-Encoding)
-*   [Q2: Agent Differentiation](Q2-Agent-Differentiation)
-*   [Q3: Aesthetic Transfer](Q3-Aesthetic-Transfer)
-*   [Q4: Creation Capacity](Q4-Creation-Capacity)
-*   [Q5: Interpretation Depth](Q5-Interpretation-Depth)
-*   [Q6: Revelation Threshold](Q6-Revelation-Threshold)
+*   [Dara 1A POC Purpose](Dara-1A-Proof-of-Concept-Purpose)
+*   [Dara-1A-POC-Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
+*   [Dara-1A-POC-Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
+*   [Dara-1A-POC-Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
+*   [Dara-1A-POC-Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
+*   [Dara-1A-POC-Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
+ 
 
+ 
 ---
 
 ### 💻 Technical Implementation
