@@ -52,7 +52,7 @@
 
 ### 🗺️ Research Roadmap
 
-*   [The 6 Validation Questions](The-6-Validation-Questions)
+*   [Dara 1A Proof of Concept Purpose](Dara-1A-Proof-of-Concept-Purpose)
 *   [Q1: Experience Encoding](Q1-Experience-Encoding)
 *   [Q2: Agent Differentiation](Q2-Agent-Differentiation)
 *   [Q3: Aesthetic Transfer](Q3-Aesthetic-Transfer)
