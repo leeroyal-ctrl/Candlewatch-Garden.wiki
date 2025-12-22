@@ -50,7 +50,7 @@
 
 ---
 
-### 🗺️ Research Roadmap
+### 🗺️ Dara 1A Research Roadmap
 
 *   [Dara 1A Proof of Concept Purpose](Dara-1A-Proof-of-Concept-Purpose)
 *   [Q1: Experience Encoding](Q1-Experience-Encoding)
