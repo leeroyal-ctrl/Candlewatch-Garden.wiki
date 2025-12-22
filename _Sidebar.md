@@ -26,7 +26,8 @@
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
 *   [Creating a Dissonance Adjustment Agent 1.1](Creating-a-Dissonance-Adjustment-Agent-1.1)
 *   [Critical Review of the Iron Giant Theorem](Critical-Review-of-the-Iron-Giant-Theorem)
- 
+*   [AI System Status-Equivalents for Arousal Valence Quadrants Russell-Circumplex Model of Affect](AI-System-Status-Equivalents-for-Arousal‐Valence-Quadrants)
+
 ---
 
 ### 💻 Technical Implementation
