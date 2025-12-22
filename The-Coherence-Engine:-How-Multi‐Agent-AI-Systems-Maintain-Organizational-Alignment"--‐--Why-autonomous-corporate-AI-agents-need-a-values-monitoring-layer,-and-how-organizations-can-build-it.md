@@ -1,6 +1,5 @@
-The Coherence Engine: How Multi-Agent AI Systems Maintain Organizational Alignment"
-Subtitle
-Why autonomous corporate AI agents need a values monitoring layer, and how organizations can build it
+
+## Why autonomous corporate AI agents need a values monitoring layer, and how organizations can build it
 
 OPENING
 The future of corporate decision-making is distributed. Strategy agents optimize for direction. Finance agents optimize for capital efficiency. Operations agents optimize for speed. HR agents optimize for capability. Risk agents optimize for safety.
