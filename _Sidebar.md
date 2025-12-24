@@ -5,22 +5,7 @@
 *   [Glossary of Terms](Glossary-of-Terms)   
 
 ##   [The Iron Giant Theorem](The-Iron-Giant-Theorem/wiki)
----
-### 🗺️ Executive Summaries
-*   [Executive Summary AI, ML Researchers, Engineers](Executive-Summary--AI-ML-Researchers,-Engineers)
-*   [Executive Summary  MACHINE LEARNING AI ALIGNMENT](Executive-Summary--MACHINE-LEARNING---AI-ALIGNMENT)
-*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
-*   [Executive Summary Cognitive Scientists, Psychologists, Philosophers](Executive-Summary-Cognitive-Scientists,-Psychologists,-Philosophers)
-*   [Executive Summary REINFORCEMENT LEARNING / AISAFETY](Executive-Summary-REINFORCEMENT-LEARNING---AI-SAFETY)
-*   [Executive Summary Human Computer Interactions (HCI)](Executive-Summary-Human-Computer-Interactions-(HCI-))
-*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
-*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
-*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
-*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
 
-
-
----
 ### 🗺️ Working Papers
 
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
@@ -107,4 +92,14 @@
 *   [ASM will use EPQ‐S 1.0](ASM--will-use--EPQ‐S--1.0)
 *   [Rethinking-the-WVM scales 1.0](rethinking-the-WVM)
  
+---
+---
+### 🗺️ the Research Crossroads
+*   [Executive Summary AI, ML Researchers, Engineers](Executive-Summary--AI-ML-Researchers,-Engineers)
+*   [Executive Summary  MACHINE LEARNING AI ALIGNMENT](Executive-Summary--MACHINE-LEARNING---AI-ALIGNMENT)
+*   [Executive Summary  AFFECTIVE COMPUTING](Executive-Summary-AFFECTIVE-COMPUTING)
+*   [Executive Summary Cognitive Scientists, Psychologists, Philosophers](Executive-Summary-Cognitive-Scientists,-Psychologists,-Philosophers)
+*   [Executive Summary REINFORCEMENT LEARNING / AISAFETY](Executive-Summary-REINFORCEMENT-LEARNING---AI-SAFETY)
+*   [Executive Summary Human Computer Interactions (HCI)](Executive-Summary-Human-Computer-Interactions-(HCI-))
+
 ---
