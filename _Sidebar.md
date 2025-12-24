@@ -28,9 +28,6 @@
 *   [Critical Review of the Iron Giant Theorem](Critical-Review-of-the-Iron-Giant-Theorem)
 *   [AI System Status-Equivalents for Arousal Valence Quadrants Russell-Circumplex Model of Affect](AI-System-Status-Equivalents-for-Arousal‐Valence-Quadrants)
 *   [An Enterprise Coherence Engine for Multi‐Agent AI Ecosystems](DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems)
-DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems
-*   [DAAD as the Coherence Engine of the Corporate AI Ecosystem 1.0](DAAD-as-the-Coherence-Engine-of-the-Corporate-AI-Ecosystem-1.0)
-*   [DAAD and The Enterprise Data Federation Agentic System Coherence 1.0](DAAD-and-Enterprise-Data-Federation:-addressing-Concerns-About-Agentic-System-Coherence)
 
 ---
 
