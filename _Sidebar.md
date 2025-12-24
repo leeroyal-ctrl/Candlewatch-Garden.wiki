@@ -91,6 +91,8 @@
 *   [ASM Module Scale options 1.0](Affective-State--Module-Scale-options)
 *   [ASM will use EPQ‐S 1.0](ASM--will-use--EPQ‐S--1.0)
 *   [Rethinking-the-WVM scales 1.0](rethinking-the-WVM)
+*   [Discussion with Deepseek about the Role of a Coherence Engine](Discussion-witt-Deep-seek-about-the-Role-of-a-Coherence-Engine)
+ 
  
 ---
 ---
