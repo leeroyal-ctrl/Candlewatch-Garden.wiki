@@ -29,7 +29,7 @@
 *   [AI System Status-Equivalents for Arousal Valence Quadrants Russell-Circumplex Model of Affect](AI-System-Status-Equivalents-for-Arousal‐Valence-Quadrants)
 *   [An Enterprise Coherence Engine for Multi‐Agent AI Ecosystems](DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems)
 *   [Aligning Enterprise AI Agents to your KPIs Executive Summary 1.1a](Aligning-Enterprise--AI-Agents-to-your-KPIs-1.1)
-*   [Aligning Enterprise AI Agents to your KPIs Executive Summary 1.1a](Aligning-Enterprise--AI-Agents-to-your-KPIs-1.1)
+*   [Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b](Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b)
 ---
 
 ### 💻 Next Steps
