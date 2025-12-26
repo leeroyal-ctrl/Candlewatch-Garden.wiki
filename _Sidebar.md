@@ -22,7 +22,26 @@
 *   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
 *   [Multi‐Agent Organizational Coherence-Monitoring Next-Steps](CTO-Multi‐Agent-Organizational-Coherence-Monitoring-Next-Steps)
 *   [DAAD:-A-System-for-Monitoring-Organizational-Coherence Next-Steps](DAAD:-A-System-for-Monitoring-Organizational-Coherence-in-Multi‐Agent-AI-Ecosystems-‐-Next-Steps)
+
+https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal
 ---
+
+### 🧠 DAAD Projet
+
+*   [1. Introduction to the Theory](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
+
+### 🧠 Core Theory
+
+*   [1. Introduction to the Theory](1.-Introduction-to-the-Theory)
+*   [2. The Mathematical Framework](2.-The-Mathematical-Framework)
+*   [3. Key Concepts: Detailed Explanation](3.-Key-Concepts)
+    *   [Differentiated Affective Agents)](Differentiated-Affective-Agent-DAA)
+    *   [Affective State Model(ASM)](The-Affective-State-Model-(ASM))
+    *   [Affective State Update Cycle (ASUC)](The-Affective-State-Update-Cycle-ASUC)
+    *   [Affective Rulebook Model (ARBM)](Affective-Rulebook-Model-(ARBM))
+    *   [Affective Worldview Model-(AWM) (ARBM)](Affective-Worldview-Model-(AWM))
+
+ ---
 
 ### 🧠 Core Theory
 
