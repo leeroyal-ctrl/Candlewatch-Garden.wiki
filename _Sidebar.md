@@ -28,6 +28,12 @@
 ### 🧠 DAAD Project
 
 *   [ The need for Emprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
+
+---
+
+### 🧠 BP
+*   [ BP1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Business-Plan-1)
+
 ---
 
 ### 🧠 Core Theory
