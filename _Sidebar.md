@@ -30,6 +30,8 @@
 *   [ The need for Emprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
 *   [ BP1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Business-Plan-1)
 *   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
+*   [What is an Orchestrator?] ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/What-is-an-Orchestrator%3F)]
+
 
 ---
 
