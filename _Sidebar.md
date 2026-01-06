@@ -95,6 +95,7 @@
 ### 💻 Not Yet Catorgized Wikipages
 
 *   [DeepseekR1 Suggestions 12-13-25](12‐13‐25-DeepseekR1-suggestion-on-concept)
+*   [Deepseek v3.2 Explains Designed Structural Bias,& Prompt filtering](deepseekv-3.2-explains-Designed-Structural-Bias,-&-Prompt-filtering-pre%E2%80%90-model-submission)
 *   [Codebase Overview](Codebase-Overview)
 *   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
 *   [Research on AI Training: ](Research-on-AI-Training-%E2%80%90-Unprocessed)
