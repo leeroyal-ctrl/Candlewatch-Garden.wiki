@@ -45,8 +45,9 @@
 ---
 ### 🧠 Ethical AI
 *   [ Ethical AI Design Phase I](Ethical-AI-Designers=-Phase-I)
-*   [ Ethical AI Design Phase II ](Ethical-AI-phase-II
- 
+*   [ Ethical AI Design Phase II ](Ethical-AI-phase-II)
+*   [ Ethical AI Design Phase II in  Stack](Ethical-AI-Phase-II-stack-Design)
+
  
 
 ### 🧠 Core Theory
