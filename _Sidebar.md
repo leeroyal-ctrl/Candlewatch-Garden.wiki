@@ -43,6 +43,11 @@
 )
 
 ---
+### 🧠 Ethical AI
+*   [ Ethical AI Designer PhaseI](Ethical-AI-Designers=-Phase-I)
+*   [ SM1 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/SM-Keyword
+)
+ 
 
 ### 🧠 Core Theory
 
