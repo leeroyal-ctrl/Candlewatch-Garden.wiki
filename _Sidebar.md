@@ -27,7 +27,7 @@
 ### 🗺️ Good News DataSet Project
 *   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
 *   [Groups doing this work 1.0](Groups-Doing--Good-News-Work)
-*   [Survey of Methods] (Candidate organizations) 
+*   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
 *   [Exploring opportunities] (Candidate organizations) 
 
 ### 🗺️ Working Papers
