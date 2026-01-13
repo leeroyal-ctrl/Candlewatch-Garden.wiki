@@ -44,3 +44,11 @@ It answers ought questions, not just is questions.
 ### Limits and caveats (e.g., denominational differences)
 ### This teaches how conclusions are reached, not just what they are.
 
+Reasoning template looks like this:
+## worldview: Christian
+## tradition: Nicene / orthodox
+## question type: moral
+## preferred reasoning:
+### - Scripture is authoritative
+### - Human life has intrinsic dignity
+### - Ends do not justify immoral means
