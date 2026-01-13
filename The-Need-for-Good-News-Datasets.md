@@ -44,11 +44,14 @@ It answers ought questions, not just is questions.
 ### Limits and caveats (e.g., denominational differences)
 ### This teaches how conclusions are reached, not just what they are.
 
-Reasoning template looks like this:
-## worldview: Christian
-## tradition: Nicene / orthodox
-## question type: moral
-## preferred reasoning:
-### - Scripture is authoritative
-### - Human life has intrinsic dignity
-### - Ends do not justify immoral means
+## Reasoning template looks like this:
+1. worldview: Christian
+2. tradition: Nicene / orthodox
+3. question type: moral
+4. preferred reasoning:
+* - Scripture is authoritative
+* - Human life has intrinsic dignity
+* - Ends do not justify immoral means
+
+
+[ So GPT determines what they think you want to hear, and give you that answer, unless you give it an engineered prompt]
