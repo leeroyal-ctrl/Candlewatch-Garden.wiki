@@ -25,8 +25,10 @@
 *   [Dara 1A POC TIER 5 EMERGENT BEHAVIORQUESTIONS](Dara-1A-TIER-5:-EMERGENT-BEHAVIOR-QUESTIONS)
    
 ### 🗺️ Good News DataSet Project
-*   [Good News Dataset Purpose](Dara-1A-Proof-of-Concept-Purpose)
- 
+*   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
+*   [Groups doing this work 1.0] (Candidate organizations)
+*   [Survey of Methods] (Candidate organizations) 
+*   [Exploring opportunities] (Candidate organizations) 
 
 ### 🗺️ Working Papers
 
