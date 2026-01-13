@@ -1,4 +1,4 @@
-### 🏛️ The Iron Giant Theorem PRojects
+### 🏛️ The Iron Giant Theorem Projects
 
 *   **[Home](Home)**
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
@@ -15,7 +15,18 @@
 *   [DAAD-1.1-Compare-to-Other-Designs](DAAD-1.1-Compare-to-Other-Designs)
 ---
 
-##   [The Iron Giant Theorem](The-Iron-Giant-Theorem/wiki)
+### 🗺️ DARA Project
+*   [Dara 1A POC Purpose](Dara-1A-Proof-of-Concept-Purpose)
+*   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
+*   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
+*   [Dara 1A POC Tier 2 Mechanism Questions](Drara1-1A-POC-Tier-2-Research-Questions-‐-Mechanism)
+*   [Dara 1A POC TIER 3 ADJUSTMENT QUESTIONS](Dara-1A-POC--TIER-3:-ADJUSTMENT-QUESTIONS)
+*   [Dara 1A POC TIER 4 STABILITY QUESTIONS](Dara-1A-POC-TIER-4:-STABILITY-QUESTIONS)
+*   [Dara 1A POC TIER 5 EMERGENT BEHAVIORQUESTIONS](Dara-1A-TIER-5:-EMERGENT-BEHAVIOR-QUESTIONS)
+   
+### 🗺️ Good News DataSet Project
+*   [Good News Dataset Purpose](Dara-1A-Proof-of-Concept-Purpose)
+ 
 
 ### 🗺️ Working Papers
 
@@ -43,18 +54,6 @@
 
 ---
 
-### 🧠 DAAD Project
-
-*   [ The need for Emprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
-*   [ BP1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Business-Plan-1)
-*   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
-*   [ What is an Orchestrator?](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/What-is-an-Orchestrator%3F)
-*   [ Prompt to Generate CPU-GPU Requirements](Prompt-to-Generate-CPU-GPU-Requirements)
-*   [ RFP Questionnaire for DAAD Production build](RFP-Questionnaire-for-DAAD-Production-build)
-*   [POC DAAD Build out Specs](POC-DAAD-Build-out-Specs)
-*   [DAAD-1.1-Compare-to-Other-Designs](DAAD-1.1-Compare-to-Other-Designs)
----
-
 ### 🧠 BP
 *   [ BP1 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Business-Plan-1)
 *   [ SM1 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/SM-Keyword
@@ -80,16 +79,7 @@
 
 ---
 
-### 🗺️ Dara 1A Research Roadmap
 
-*   [Dara 1A POC Purpose](Dara-1A-Proof-of-Concept-Purpose)
-*   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
-*   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
-*   [Dara 1A POC Tier 2 Mechanism Questions](Drara1-1A-POC-Tier-2-Research-Questions-‐-Mechanism)
-*   [Dara 1A POC TIER 3 ADJUSTMENT QUESTIONS](Dara-1A-POC--TIER-3:-ADJUSTMENT-QUESTIONS)
-*   [Dara 1A POC TIER 4 STABILITY QUESTIONS](Dara-1A-POC-TIER-4:-STABILITY-QUESTIONS)
-*   [Dara 1A POC TIER 5 EMERGENT BEHAVIORQUESTIONS](Dara-1A-TIER-5:-EMERGENT-BEHAVIOR-QUESTIONS)
- 
 ---
 
 ### 💻 Technical Implementation
