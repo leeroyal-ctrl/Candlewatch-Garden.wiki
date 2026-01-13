@@ -26,7 +26,7 @@
    
 ### 🗺️ Good News DataSet Project
 *   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
-*   [Groups doing this work 1.0] (Candidate organizations)
+*   [Groups doing this work 1.0] (Groups-Doing--Good-News-Work)
 *   [Survey of Methods] (Candidate organizations) 
 *   [Exploring opportunities] (Candidate organizations) 
 
