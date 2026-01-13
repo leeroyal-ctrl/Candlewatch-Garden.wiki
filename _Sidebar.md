@@ -1,27 +1,45 @@
-### 🏛️ The Iron Giant Theorem
+### 🏛️ The Iron Giant Theorem PRojects
 
 *   **[Home](Home)**
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
 
+### 🧠 DAAD Project
+
+*   [ The need for Emprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
+*   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
+*   [ What is an Orchestrator?](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/What-is-an-Orchestrator%3F)
+*   [ Prompt to Generate CPU-GPU Requirements](Prompt-to-Generate-CPU-GPU-Requirements)
+*   [ RFP Questionnaire for DAAD Production build](RFP-Questionnaire-for-DAAD-Production-build)
+*   [POC DAAD Build out Specs](POC-DAAD-Build-out-Specs)
+*   [DAAD-1.1-Compare-to-Other-Designs](DAAD-1.1-Compare-to-Other-Designs)
+---
+
 ##   [The Iron Giant Theorem](The-Iron-Giant-Theorem/wiki)
 
 ### 🗺️ Working Papers
 
-*   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
-*   [Creating a Dissonance Adjustment Agent 1.1](Creating-a-Dissonance-Adjustment-Agent-1.1)
-*   [Critical Review of the Iron Giant Theorem](Critical-Review-of-the-Iron-Giant-Theorem)
-*   [AI System Status-Equivalents for Arousal Valence Quadrants Russell-Circumplex Model of Affect](AI-System-Status-Equivalents-for-Arousal‐Valence-Quadrants)
+
 *   [An Enterprise Coherence Engine for Multi‐Agent AI Ecosystems](DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems)
 *   [Aligning Enterprise AI Agents to your KPIs Executive Summary 1.1a](Aligning-Enterprise--AI-Agents-to-your-KPIs-1.1)
 *   [Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b](Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b)
 ---
+### 💻 AI Learning Models
 
-### 💻 Next Steps
+*   [AI Learning Transformer Architecture Llama](AI-Learning-‐-Transformer-Architecture-‐-Llama-)
+ 
 
+### 💻 Early working papers
+*   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
+*   [Creating a Dissonance Adjustment Agent 1.1](Creating-a-Dissonance-Adjustment-Agent-1.1)
+*   [Critical Review of the Iron Giant Theorem](Critical-Review-of-the-Iron-Giant-Theorem)
+*   [AI System Status-Equivalents for Arousal Valence Quadrants Russell-Circumplex Model of Affect](AI-System-Status-Equivalents-for-Arousal‐Valence-Quadrants)
 *   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
 *   [Multi‐Agent Organizational Coherence-Monitoring Next-Steps](CTO-Multi‐Agent-Organizational-Coherence-Monitoring-Next-Steps)
 *   [DAAD:-A-System-for-Monitoring-Organizational-Coherence Next-Steps](DAAD:-A-System-for-Monitoring-Organizational-Coherence-in-Multi‐Agent-AI-Ecosystems-‐-Next-Steps)
+*   [Getting Started: Setup & Installation](Getting-Started-Setup-&-Installation)
+*   [Codebase Overview](Codebase-Overview)
+*   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
 
 ---
 
@@ -35,8 +53,6 @@
 *   [ RFP Questionnaire for DAAD Production build](RFP-Questionnaire-for-DAAD-Production-build)
 *   [POC DAAD Build out Specs](POC-DAAD-Build-out-Specs)
 *   [DAAD-1.1-Compare-to-Other-Designs](DAAD-1.1-Compare-to-Other-Designs)
-
- 
 ---
 
 ### 🧠 BP
@@ -45,7 +61,7 @@
 )
 
 ---
-### 🧠 Ethical AI
+### 🧠 The State of Ethical AI
 *   [ Ethical AI Design Phase I](Ethical-AI-Designers=-Phase-I)
 *   [ Ethical AI Design Phase II ](Ethical-AI-phase-II)
 *   [ Ethical AI Design Phase II in  Stack](Ethical-AI-Phase-II-stack-Design)
@@ -57,7 +73,6 @@
 *   [1. Introduction to the Theory](1.-Introduction-to-the-Theory)
 *   [2. The Mathematical Framework](2.-The-Mathematical-Framework)
 *   [3. Key Concepts: Detailed Explanation](3.-Key-Concepts)
-    *   [Differentiated Affective Agents)](Differentiated-Affective-Agent-DAA)
     *   [Affective State Model(ASM)](The-Affective-State-Model-(ASM))
     *   [Affective State Update Cycle (ASUC)](The-Affective-State-Update-Cycle-ASUC)
     *   [Affective Rulebook Model (ARBM)](Affective-Rulebook-Model-(ARBM))
@@ -68,21 +83,17 @@
 ### 🗺️ Dara 1A Research Roadmap
 
 *   [Dara 1A POC Purpose](Dara-1A-Proof-of-Concept-Purpose)
+*   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
 *   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
 *   [Dara 1A POC Tier 2 Mechanism Questions](Drara1-1A-POC-Tier-2-Research-Questions-‐-Mechanism)
 *   [Dara 1A POC TIER 3 ADJUSTMENT QUESTIONS](Dara-1A-POC--TIER-3:-ADJUSTMENT-QUESTIONS)
 *   [Dara 1A POC TIER 4 STABILITY QUESTIONS](Dara-1A-POC-TIER-4:-STABILITY-QUESTIONS)
 *   [Dara 1A POC TIER 5 EMERGENT BEHAVIORQUESTIONS](Dara-1A-TIER-5:-EMERGENT-BEHAVIOR-QUESTIONS)
  
-
- 
 ---
 
 ### 💻 Technical Implementation
 
-*   [Getting Started: Setup & Installation](Getting-Started-Setup-&-Installation)
-*   [Codebase Overview](Codebase-Overview)
-*   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
 
 ---
 
