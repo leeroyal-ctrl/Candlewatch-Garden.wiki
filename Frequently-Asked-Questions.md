@@ -1,1 +1,1 @@
-What is the Core of the Iron Giant Theorem - The Theorem of Emergent Creative Interpretation?
+The Iron Giant Theorem - That Artificial Intelligence and its associated technology are built by Humans, and since Humans can have either evil or benevolent intent, so can AI. The Iron Giant Theorem intends to be an idea and project nursery where we plants seeds that might one day grow into Tools, Methods and protocols That can defend humans against accidental or deliberate Artificial Intelligent evil.
