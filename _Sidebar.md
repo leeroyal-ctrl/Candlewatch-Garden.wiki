@@ -33,6 +33,8 @@
 
 ### 🗺️ Ethical AI, Data Safety
 *   [Data Safe AI is Rare](Data-Safe-AI-is-Rare)
+*   [IT Safety Wrappers for Employee Prompts](IT-Safety-Wrappers-for-Employee-Prompts)
+
  
 ### 🗺️ Working Papers
 
