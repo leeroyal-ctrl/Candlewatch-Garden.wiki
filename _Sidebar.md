@@ -30,6 +30,10 @@
 *   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
 *   [Exploring opportunities] (Candidate organizations) 
 
+
+### 🗺️ Ethical AI, Data Safety
+*   [Small to Midsize Do not Practice Safe AI](Good-News-Dataset-Purpose)
+ 
 ### 🗺️ Working Papers
 
 
