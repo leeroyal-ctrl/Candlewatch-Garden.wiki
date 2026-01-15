@@ -32,7 +32,7 @@
 
 
 ### 🗺️ Ethical AI, Data Safety
-*   [Small to Midsize Do not Practice Safe AI](Good-News-Dataset-Purpose)
+*   [Data Safe AI is Rare](Data-Safe-AI-is-Rare)
  
 ### 🗺️ Working Papers
 
