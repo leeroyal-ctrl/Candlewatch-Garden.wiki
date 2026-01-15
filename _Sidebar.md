@@ -17,6 +17,10 @@
 
 ### 🗺️ DARA Project
 *   [Dara 1A POC Purpose](Dara-1A-Proof-of-Concept-Purpose)
+*   [DARA-Layer 1 Architecture ADE](ADE-Architecture-DARA-Middle-Layer)
+*   [DARA-Layer 2 Architecture ADE](ADE-Architecture-DARA-Middle-Layer)
+*   [DARA-Layer 2 Architecture ADE](ADE-Architecture-DARA-Middle-Layer)
+
 *   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
 *   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
 *   [Dara 1A POC Tier 2 Mechanism Questions](Drara1-1A-POC-Tier-2-Research-Questions-‐-Mechanism)
