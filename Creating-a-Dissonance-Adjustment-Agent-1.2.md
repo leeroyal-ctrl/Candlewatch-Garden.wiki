@@ -3,6 +3,10 @@
 
 ### **The Iron Giant Theorem: Creating a Dissonance Adjustment Agent**
 
+### update: 1-5-26: 
+**_Three projects have emerge so far: The DAAD Project (For middleware in an enterprise  governance AI stack), the DARA Project (For Creating differentiated Worldview Agents for simulations and modeling. The core of these concepts is the Artificial Dissonance Engine  (ADE)_**
+https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Affective-Worldview-Model-(AWM)
+
 **A Conceptual Framework for Agentic, Self-Correcting AI**
 
 **Project Repository:** [https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem)
