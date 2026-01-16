@@ -1867,7 +1867,39 @@ error_handling_config = {
 └─────────────────────────────────────────────────────────────────────────────┘
 
 
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         ERROR HANDLING SUMMARY                              │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│   PRINCIPLE                 IMPLEMENTATION                                 │
+│   ─────────────────────────────────────────────────────────────────────    │
+│                                                                             │
+│   Fail Safe                 DR = 0 on unrecovered errors                   │
+│   Not Fail Silent           All errors logged with full context            │
+│   Graceful Degradation      Retry → Reroute → Fallback → Escalate         │
+│   State Consistency         Rollback on partial failures                   │
+│   Human Oversight           Escalation queue for unresolved errors         │
+│   Circuit Breaking          Prevent cascade failures                       │
+│                                                                             │
+│   ═══════════════════════════════════════════════════════════════════════  │
+│                                                                             │
+│   KEY GUARANTEE:                                                           │
+│   Dissonance is NEVER silently reduced due to an error.                   │
+│   Either resolution succeeds fully, or DR = 0 and alert is preserved.    │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
 
 
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  ADE Architecture Specification v2.0                                       │
+│                                                                             │
+│  • L3M Integration                                                         │
+│  • WVM (MFQ-20, 3-tier structure)                                         │
+│  • ASM (10 axes)                                                           │
+│  • Dissonance Algorithm                                                    │
+│  • Pattern Finder                                                          │
+│  • Alert System                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
 
 └─────────────────────────────────────────────────────────────────────────────┘
