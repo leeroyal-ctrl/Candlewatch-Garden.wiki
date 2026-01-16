@@ -24,7 +24,7 @@
 *   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
 *   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
 *   [Dara 1A POC Tier 2 Mechanism Questions](Drara1-1A-POC-Tier-2-Research-Questions-‐-Mechanism)
-*   [Dara 1A POC TIER 3 ADJUSTMENT QUESTIONS](Dara-1A-POC--TIER-3:-ADJUSTMENT-QUESTIONS)
+*   [Dara 1A POC TIER 3 Dissonance Response Engine](Dara-1A-POC--TIER-3:-ADJUSTMENT-QUESTIONS)
 *   [Dara 1A POC TIER 4 STABILITY QUESTIONS](Dara-1A-POC-TIER-4:-STABILITY-QUESTIONS)
 *   [Dara 1A POC TIER 5 EMERGENT BEHAVIORQUESTIONS](Dara-1A-TIER-5:-EMERGENT-BEHAVIOR-QUESTIONS)
    
