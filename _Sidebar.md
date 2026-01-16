@@ -17,7 +17,7 @@
 
 ### 🗺️ DARA Project
 *   [Dara 1A POC Purpose](Dara-1A-Proof-of-Concept-Purpose)
-*   [DARA-Layer 1 Architecture ADE](ADE-Architecture-DARA-Middle-Layer)
+*   [DARA-Layer 1 Architecture L3 Methodology](L3-Methodology-1.1)
 *   [DARA-Layer 2 Architecture ADE](ADE-Architecture-DARA-Middle-Layer)
 *   [DARA-Layer 2 Architecture ADE](ADE-Architecture-DARA-Middle-Layer)
 
