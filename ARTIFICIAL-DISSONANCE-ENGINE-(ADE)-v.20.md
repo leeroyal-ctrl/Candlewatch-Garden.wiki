@@ -342,26 +342,29 @@ This document covers:
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                                                                             │
-│          WVM INSTRUMENT: MORAL FOUNDATIONS QUESTIONNAIRE (MFQ-20)          │
+│          WVM INSTRUMENT: MORAL FOUNDATIONS QUESTIONNAIRE (MFQ-20)           │
 │                                                                             │
-│  ════════════════════════════════════════════════════════════════════════  │
+│  ════════════════════════════════════════════════════════════════════════   
+│   _  #Note: While we use [this default scale] to define initial agent _     │
+       _worldviews, the WVM is now modular. Users may replace or expand _     │
+       _these dimensions with other value scales that fit_
+       their experimental needs_                                              │
+│  SOURCE: Haidt, Graham, Joseph (2011)                                       │
+│  ITEMS: 20 (4 per dimension)                                                │
+│  DIMENSIONS: 5                                                              │
+│  ORIGINAL SCALE: 0-5 per item                                               │
+│  ADE SCALE: -9 ↔ 0 ↔ +9 per dimension                                       │
 │                                                                             │
-│  SOURCE: Haidt, Graham, Joseph (2011)                                     │
-│  ITEMS: 20 (4 per dimension)                                              │
-│  DIMENSIONS: 5                                                             │
-│  ORIGINAL SCALE: 0-5 per item                                             │
-│  ADE SCALE: -9 ↔ 0 ↔ +9 per dimension                                    │
+│  ════════════════════════════════════════════════════════════════════════   │
 │                                                                             │
-│  ════════════════════════════════════════════════════════════════════════  │
+│  DIMENSION DEFINITIONS:                                                     │
 │                                                                             │
-│  DIMENSION DEFINITIONS:                                                    │
-│                                                                             │
-│  ┌─────────────────────────────────────────────────────────────────────┐   │
+│  ┌─────────────────────────────────────────────────────────────────────┐    │
+│  │                                                                     │    │
+│  │  DIM   FOUNDATION              POLE (-9)          POLE (+9)         │    │
+│  │  ───────────────────────────────────────────────────────────────    │    │
 │  │                                                                     │   │
-│  │  DIM   FOUNDATION              POLE (-9)          POLE (+9)        │   │
-│  │  ───────────────────────────────────────────────────────────────   │   │
-│  │                                                                     │   │
-│  │  D1    Care/Harm               Harm-tolerant      Care-prioritizing│   │
+│  │  D1    Care/Harm               Harm-tolerant      Care-prioritizing │   │
 │  │                                Low compassion     High compassion  │   │
 │  │                                                                     │   │
 │  │  D2    Fairness/Cheating       Unfairness-        Justice-driven   │   │
