@@ -832,5 +832,58 @@ Scrutiny: Med     Scrutiny: High      Scrutiny: Highest  N/A
 │  Ready to continue with Q7 or begin implementation planning.               │
 │                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
+14
+
+## The DRE is designed for Phased Autonomy
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         Q7: TIER MODIFICATION SCOPE                         │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│   PHASE 1: OBSERVATION                                                     │
+│   ─────────────────────                                                    │
+│   • DRE receives alerts, processes, logs decisions                        │
+│   • NO tier modification                                                   │
+│   • Memory writes only (DRL, Deception, Paradox logs)                     │
+│   • Collect calibration data                                              │
+│                                                                             │
+│   PHASE 2: CALIBRATED AUTONOMY                                            │
+│   ────────────────────────────                                             │
+│   • After calibration matrix validated                                    │
+│   • DRE can modify Active/Buffer within calibrated limits                │
+│   • Limits derived from observed system behavior                         │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+14 CALIBRATION FRAMEWORK 
+┌─────────────────────────────────────────────────────────────────┐
+│  SECTION 14: CALIBRATION FRAMEWORK                              │
+│                                                                 │
+│  14.1 Phased Autonomy Model                                    │
+│       • Phase 1: Observation (no tier modification)            │
+│       • Phase 2: Calibrated Autonomy (within limits)           │
+│                                                                 │
+│  14.2 Observation Metrics (what we track)                      │
+│       • Alert patterns                                         │
+│       • Pathway distribution                                   │
+│       • Dissonance dynamics                                    │
+│       • Tier behavior                                          │
+│                                                                 │
+│  14.3 Tunable Parameters (what can be adjusted)                │
+│       • Alert thresholds                                       │
+│       • Confidence thresholds                                  │
+│       • DR factors                                             │
+│       • Anti-gaming limits                                     │
+│       • Tier limits (Phase 2)                                  │
+│                                                                 │
+│  14.4 Graduation Criteria (what triggers Phase 2)              │
+│       • Minimum iterations                                     │
+│       • Pathway coverage                                       │
+│       • Stability metrics                                      │
+│       • Human review gate                                      │
+│                                                                 │
+│  14.5 Calibration Matrix Schema                                │
+│       • Data structure definition                              │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
 
 └─────────────────────────────────────────────────────────────────────────────┘
