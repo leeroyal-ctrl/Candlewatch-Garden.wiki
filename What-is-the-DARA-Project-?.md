@@ -11,7 +11,16 @@ Cognitive dissonance is modeled as an algorithmic response generated when the ag
  
 Dara has 3 sequential components, the L3M Life Learnings Lessons Module (L3M), the Artificial Dissonance Engine (DRE), and the Dissonance Response Engine (DRE)
 
-## L3M Life Learnings Lessons Module (L3M)
+## L3M Life Learnings Lessons Module (L3M) 
+The L3 Methodology provides a standardized protocol for presenting narrative-based learning inputs to DARA agents and systematically measuring their responses. Each iteration exposes an agent to a curated story (800–1,500 words) and captures how the agent processes, interprets, and extracts meaning from the content.
+
+Following story exposure, agents respond to a randomized question protocol designed to elicit lessons learned (up to 10 per iteration) without leading or biasing responses. A non-leading multi-perspective prompt (Q3) ensures diverse interpretation pathways are captured rather than funneled toward expected outcomes.
+
+Agent responses are evaluated using a simplified scoring framework: 10 dimensions rated on a 0–3 scale, assessed via LLM-based scoring with mandatory human review. An adaptive feedback loop incorporates RDI (Response-Dissonance Index) scoring to track how new information interacts with the agent's existing worldview tiers.
+
+To ensure reliability, 20% of iterations include consistency probes that detect response drift or instability. The methodology also specifies failure mode handling, version control conventions, and matrix design guidance for constructing experimental controls.
+
+Notably, adversarial questioning and retention testing were deemed outside scope, keeping the methodology focused on single-iteration deep learning capture rather than longitudinal memory effects.
 
 ## the Artificial Dissonance Engine (DRE)
 
