@@ -22,7 +22,6 @@
 *   [DARA-Layer 3 Architecture DRE](ADE-Architecture-DARA-Middle-Layer
 *   [DARA Background Relevant Studies](DARA-Background--Relevant-Studies)
 
-DARA-Background--Relevant-Studies
 *   [Can an LLM‐based agent with a structured worldview module (WVM) exhibit measurable cognitive dissonance when exposed to morally‐charged learning inputs, and can a Dissonance Response Engine (DRE) effectively resolve that tension through targeted belief adjustments?]("Can-an-LLM‐based-agent-with-a-structured-worldview-module-(WVM)-exhibit-measurable-cognitive-dissonance-when-exposed-to-morally‐charged-learning-inputs,-and-can-a-Dissonance-Response-Engine-(DRE)-effectively-resolve-that-tension-through-targeted-belief-adjustments%3F")
 
 
