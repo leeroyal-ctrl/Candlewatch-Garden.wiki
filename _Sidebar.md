@@ -19,7 +19,10 @@
 *   [What is the DARA-Project?](What-is-the-DARA-Project-%3F)
 *   [DARA-Layer 1 Architecture L3 Methodology](L3-Methodology-1.1)
 *   [DARA-Layer 2 Architecture ADE](ARTIFICIAL-DISSONANCE-ENGINE-(ADE)-v.20)
-*   [DARA-Layer 2 Architecture ADE](ADE-Architecture-DARA-Middle-Layer)
+*   [DARA-Layer 3 Architecture DRE](ADE-Architecture-DARA-Middle-Layer
+*   [DARA Background Relevant Studies](DARA-Background--Relevant-Studies)
+
+DARA-Background--Relevant-Studies
 *   [Can an LLM‐based agent with a structured worldview module (WVM) exhibit measurable cognitive dissonance when exposed to morally‐charged learning inputs, and can a Dissonance Response Engine (DRE) effectively resolve that tension through targeted belief adjustments?]("Can-an-LLM‐based-agent-with-a-structured-worldview-module-(WVM)-exhibit-measurable-cognitive-dissonance-when-exposed-to-morally‐charged-learning-inputs,-and-can-a-Dissonance-Response-Engine-(DRE)-effectively-resolve-that-tension-through-targeted-belief-adjustments%3F")
 
 
