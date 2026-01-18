@@ -23,6 +23,15 @@ To ensure reliability, 20% of iterations include consistency probes that detect 
 Notably, adversarial questioning and retention testing were deemed outside scope, keeping the methodology focused on single-iteration deep learning capture rather than longitudinal memory effects.
 
 ## the Artificial Dissonance Engine (DRE)
+The Agent Dissonance Engine (ADE) serves as the core architectural framework governing how DARA agents maintain, evaluate, and update their worldviews in response to learning inputs. The ADE operationalizes the three-tiered Worldview Module (WVM) using the MFQ-20 (Moral Foundations Questionnaire) as its measurement instrument, capturing agent positioning across five moral dimensions via 20 standardized items.
+
+All agents begin with prescribed identical baselines across the Anchor, Slow Learning, and Fast Learning tiers, ensuring experimental control. When the L3 Methodology completes a story iteration, a notification-based trigger alerts the ADE to evaluate incoming lessons against the agent's current worldview state.
+
+Tier update logic follows differentiated learning rates: the Buffer (Fast Learning Tier) absorbs new information rapidly, while the Active (Slow Learning Tier) updates incrementally, modeling resistance to belief change. The Anchor Tier remains fixed, representing core values immune to short-term influence.
+
+When conflicts arise between incoming information and existing worldview positions, dissonance events are logged and status outputs are transmitted to the Dashboard for monitoring. The Dissonance Response Engine—responsible for executing resolution strategies—is designated for future integration as the final architectural component.
+
+The ADE thus functions as the cognitive backbone connecting input processing to worldview dynamics.
 
 ## Dissonance Response Engine (DRE)
 
