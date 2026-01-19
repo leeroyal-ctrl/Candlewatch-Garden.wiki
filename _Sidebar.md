@@ -12,6 +12,8 @@
 *   [DARA-Layer 1 Architecture L3M (Learning) Methodology](L3-Methodology-1.1)
 *   [DARA-Layer 2 Architecture ADE (Dissonance)](ARTIFICIAL-DISSONANCE-ENGINE-(ADE)-v.20)
 *   [DARA-Layer 2 Architecture data flow (Response)](Dara-Data-flow)
+*   [DARA-Layer 3 Dissonance-Response-Engine)](Dissonance-Response-Engine)
+ 
 
 ## DARA Build Docs
 *   [DARA System Verification Instructions](DARA-System-Verification-Instructions)
