@@ -24,7 +24,7 @@
 
 
 ## DARA Product line
-*   [DARA FSS: Features)](DARA-FSS:-Features)
+*   [DARA FSS: Features](DARA-FSS:-Features)
 *   [DARA FSS: Technical Compliance)](DARA-FSS-‐Technical-Compliance)
 
 
