@@ -9,7 +9,7 @@
 ## DARA Design Docs
 *   [What is the DARA-Project?](What-is-the-DARA-Project-%3F)
 *   [What is the DARA-Project? 2.0](What-is-the-Dara-Project%3F-2.0)
-*   [DARA-Layer 1 Architecture L3 Methodology](L3-Methodology-1.1)
+*   [DARA-Layer 1 Architecture L3M (Learning) Methodology](L3-Methodology-1.1)
 *   [DARA-Layer 2 Architecture ADE](ARTIFICIAL-DISSONANCE-ENGINE-(ADE)-v.20)
 *   [DARA-Layer 3 Architecture DRE](ADE-Architecture-DARA-Middle-Layer)
 
@@ -74,6 +74,7 @@
 *   [Getting Started: Setup & Installation](Getting-Started-Setup-&-Installation)
 *   [Codebase Overview](Codebase-Overview)
 *   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
+*   [10 Phases to Master Agentic-AI](10-Phases-to-Master-Agentic-AI)
 
 ---
 
