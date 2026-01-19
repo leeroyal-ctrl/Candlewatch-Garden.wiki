@@ -22,6 +22,11 @@
 ## DARA Experimental Design Docs
 *   [Can an LLM‐based agent with a structured worldview module (WVM) exhibit measurable cognitive dissonance when exposed to morally‐charged learning inputs, and can a Dissonance Response Engine (DRE) effectively resolve that tension through targeted belief adjustments?]("Can-an-LLM‐based-agent-with-a-structured-worldview-module-(WVM)-exhibit-measurable-cognitive-dissonance-when-exposed-to-morally‐charged-learning-inputs,-and-can-a-Dissonance-Response-Engine-(DRE)-effectively-resolve-that-tension-through-targeted-belief-adjustments%3F")
 
+
+## DARA Product line
+*   [DARA-FSS:-Features)](DARA-FSS:-Features)
+
+
 ## DARA Background Research
 *   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
 *   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
