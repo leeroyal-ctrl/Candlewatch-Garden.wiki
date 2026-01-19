@@ -1,0 +1,16 @@
+The DARA Project is a sophisticated take on "Cognitive Architectures" for Large Language Models. Below are three comparisons with existing research and projects that share similar goals but utilize different methodologies.
+
+### 1. Stanford’s "Generative Agents" (Smallville)
+**Compare:** Both projects utilize LLMs to simulate human-like behavior within a structured environment. Like DARA, Stanford’s agents use a memory architecture to store experiences and influence future actions, aiming to create "believable" social simulations.
+
+**Contrast:** The primary difference lies in the **internal psychological depth**. Stanford’s agents focus on social coordination and daily routines (e.g., waking up, hosting a party) using a "Memory Stream" and "Reflection" mechanism. DARA, however, is a clinical psychological simulator. While Stanford agents aim for behavioral consistency, DARA focuses specifically on **cognitive friction**. DARA’s three-tiered Worldview Module (Anchor, Slow, and Fast tiers) provides a much more granular look at "belief resilience" than Stanford’s flat reflection architecture. DARA isn’t trying to simulate a town; it’s trying to simulate the fundamental mechanism of how a human worldview survives—or fails—when exposed to conflicting information.
+
+### 2. DeepMind’s "Concordia" 
+**Compare:** Concordia is a library for building "generative structuralist" simulations to study social interaction. Like DARA, it uses narrative inputs to see how agents respond to complex environments and focuses on the intersection of individual agency and external prompts.
+
+**Contrast:** Concordia is designed for **socio-technical alignment** and collective behavior (e.g., how agents negotiate or follow social contracts). DARA is intensely focused on the **individual’s internal struggle**. The Dissonance Response Engine (DRE) is a feature not typically seen in social simulators; it specifically models "defensive" cognitive strategies like rejection or deception-flagging. While Concordia might look at how a group of agents solves a resource problem, DARA looks at how a single agent’s moral foundation (via MFQ-20) shifts after a specific narrative trauma. DARA is a "micro" psychological tool, whereas Concordia is a "macro" sociological tool.
+
+### 3. Moral Choice Machine (Schramowski et al.)
+**Compare:** This research focuses on extracting and mapping the "moral biases" of LLMs, similar to DARA’s use of the Moral Foundations Questionnaire (MFQ-20). Both projects seek to quantify the underlying "values" that an AI holds after being trained on vast human datasets.
+
+**Contrast:** The Moral Choice Machine is largely **descriptive**; it maps what the model *already* thinks to identify biases. DARA is **experimental and dynamic**. Instead of just measuring a baseline, DARA’s L3M and ADE modules actively attempt to *alter* that baseline through curated narrative "life lessons." DARA’s innovation is the **feedback loop**: the DRE generates "Self-Learned Lessons" that are fed back into the agent to see if it can "self-justify" its way out of dissonance. DARA is a closed-loop system for studying belief evolution, whereas the Moral Choice Machine is more of a diagnostic tool for model alignment.
