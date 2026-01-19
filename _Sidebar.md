@@ -4,38 +4,43 @@
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
 
-### 🗺️ DARA Project
+# 🗺️ DARA Project
+
+## DARA Design Docs
 *   [What is the DARA-Project?](What-is-the-DARA-Project-%3F)
 *   [What is the DARA-Project? 2.0](What-is-the-Dara-Project%3F-2.0)
 *   [DARA-Layer 1 Architecture L3 Methodology](L3-Methodology-1.1)
 *   [DARA-Layer 2 Architecture ADE](ARTIFICIAL-DISSONANCE-ENGINE-(ADE)-v.20)
 *   [DARA-Layer 3 Architecture DRE](ADE-Architecture-DARA-Middle-Layer)
+
+## DARA Build Docs
+*   [DARA System Verification Instructions](DARA-System-Verification-Instructions)
 *   [DARA Background Relevant Studies](DARA-Background--Relevant-Studies)
 
+## DARA Experimental Design Docs
 *   [Can an LLM‐based agent with a structured worldview module (WVM) exhibit measurable cognitive dissonance when exposed to morally‐charged learning inputs, and can a Dissonance Response Engine (DRE) effectively resolve that tension through targeted belief adjustments?]("Can-an-LLM‐based-agent-with-a-structured-worldview-module-(WVM)-exhibit-measurable-cognitive-dissonance-when-exposed-to-morally‐charged-learning-inputs,-and-can-a-Dissonance-Response-Engine-(DRE)-effectively-resolve-that-tension-through-targeted-belief-adjustments%3F")
 
-
+## DARA Background Research
 *   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
 *   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
 *   [Dara 1A POC Tier 2 Mechanism Questions](Drara1-1A-POC-Tier-2-Research-Questions-‐-Mechanism)
 *   [Dara 1A POC TIER 3 Dissonance Response Engine](Dara-1A-POC--TIER-3:-ADJUSTMENT-QUESTIONS)
 *   [Projects Similar to Dare1(Projects-Similar-to-Dara-1)
-
 *   [Dara 1A POC TIER 4 STABILITY QUESTIONS](Dara-1A-POC-TIER-4:-STABILITY-QUESTIONS)
 *   [Dara 1A POC TIER 5 EMERGENT BEHAVIORQUESTIONS](Dara-1A-TIER-5:-EMERGENT-BEHAVIOR-QUESTIONS)
    
-### 🗺️ Good News DataSet Project
+# 🗺️ Good News DataSet Project
 *   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
 *   [Groups doing this work 1.0](Groups-Doing--Good-News-Work)
 *   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
 *   [Exploring opportunities] (Candidate organizations) 
 
 
-### 🗺️ Ethical AI, Data Safety
+# 🗺️ Ethical AI, Data Safety
 *   [Data Safe AI is Rare](Data-Safe-AI-is-Rare)
 *   [IT Safety Wrappers for Employee Prompts](IT-Safety-Wrappers-for-Employee-Prompts)
 
-### 🧠 DAAD Project
+# 🧠 DAAD Project
 
 *   [ The need for Emprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
 *   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
