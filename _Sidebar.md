@@ -4,17 +4,6 @@
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
 
-### 🧠 DAAD Project
-
-*   [ The need for Emprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
-*   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
-*   [ What is an Orchestrator?](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/What-is-an-Orchestrator%3F)
-*   [ Prompt to Generate CPU-GPU Requirements](Prompt-to-Generate-CPU-GPU-Requirements)
-*   [ RFP Questionnaire for DAAD Production build](RFP-Questionnaire-for-DAAD-Production-build)
-*   [POC DAAD Build out Specs](POC-DAAD-Build-out-Specs)
-*   [DAAD-1.1-Compare-to-Other-Designs](DAAD-1.1-Compare-to-Other-Designs)
----
-
 ### 🗺️ DARA Project
 *   [What is the DARA-Project?](What-is-the-DARA-Project-%3F)
 *   [What is the DARA-Project? 2.0](What-is-the-Dara-Project%3F-2.0)
@@ -46,6 +35,16 @@
 *   [Data Safe AI is Rare](Data-Safe-AI-is-Rare)
 *   [IT Safety Wrappers for Employee Prompts](IT-Safety-Wrappers-for-Employee-Prompts)
 
+### 🧠 DAAD Project
+
+*   [ The need for Emprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
+*   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
+*   [ What is an Orchestrator?](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/What-is-an-Orchestrator%3F)
+*   [ Prompt to Generate CPU-GPU Requirements](Prompt-to-Generate-CPU-GPU-Requirements)
+*   [ RFP Questionnaire for DAAD Production build](RFP-Questionnaire-for-DAAD-Production-build)
+*   [POC DAAD Build out Specs](POC-DAAD-Build-out-Specs)
+*   [DAAD-1.1-Compare-to-Other-Designs](DAAD-1.1-Compare-to-Other-Designs)
+---
  
 ### 🗺️ Working Papers
 
