@@ -3,7 +3,7 @@
 *   **[Home](Home)**
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
-
+---
 # 🗺️ DARA Project
 
 ## DARA Design Docs
@@ -25,6 +25,8 @@
 
 ## DARA Product line
 *   [DARA-FSS:-Features)](DARA-FSS:-Features)
+*   [DARA-FSS:-Technical Complianace)](DARA-FSS-‐Technical-Compliance)
+
 
 
 ## DARA Background Research
@@ -38,12 +40,15 @@
 *   [Dara 1A Next Steps 1](Dara-Next-Steps-1A)
 *   [Dara 1A Next Steps 2](Dara-1A-Worksheet-2)
 *   [Dara 1A Next Steps 3](Dara-1A-Next-steps-3)
-   
+
+---   
 # 🗺️ Good News DataSet Project
 *   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
 *   [Groups doing this work 1.0](Groups-Doing--Good-News-Work)
 *   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
 *   [Exploring opportunities] (Candidate organizations) 
+
+---
 
 # 🗺️ DAAD Project
 
