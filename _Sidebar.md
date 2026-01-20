@@ -4,27 +4,8 @@
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
 ---
-# 🗺️ DARA Project
-## DARA Design Docs
-*   [What is the DARA-Project?](What-is-the-DARA-Project-%3F)
-*   [What is the DARA-Project? 2.0](What-is-the-Dara-Project%3F-2.0)
-*   [DARA-Layer 1 Architecture L3M (Learning) Methodology](L3-Methodology-1.1)
-*   [DARA-Layer 2 Architecture ADE (Dissonance)](ARTIFICIAL-DISSONANCE-ENGINE-(ADE)-v.20)
-*   [DARA-Layer 2 Architecture data flow (Response)](Dara-Data-flow)
-*   [DARA-Layer 3 Dissonance-Response-Engine)](Dissonance-Response-Engine)
-
-## DARA Build Docs
-*   [DARA System Verification Instructions](DARA-System-Verification-Instructions)
-*   [DARA Background Relevant Studies](DARA-Background--Relevant-Studies)
-
-## DARA Experimental Design Docs
-*   [Can an LLM‐based agent with a structured worldview module (WVM) exhibit measurable cognitive dissonance when exposed to morally‐charged learning inputs, and can a Dissonance Response Engine (DRE) effectively resolve that tension through targeted belief adjustments?]("Can-an-LLM‐based-agent-with-a-structured-worldview-module-(WVM)-exhibit-measurable-cognitive-dissonance-when-exposed-to-morally‐charged-learning-inputs,-and-can-a-Dissonance-Response-Engine-(DRE)-effectively-resolve-that-tension-through-targeted-belief-adjustments%3F")
-
-## DARA Product line
-*   [DARA FSS: Features](DARA-FSS-Forge,-Sentimental--Siege)
-*   [DARA FSS: Technical Compliance)](DARA-FSS-‐Technical-Compliance)
-
-
+# 🗺️ DARA Project: Has Been moved out of IGT Repo into its own private Rep: DARA FSS
+ 
 
 ## DARA Background Research
 *   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
