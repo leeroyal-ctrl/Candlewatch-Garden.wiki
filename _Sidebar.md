@@ -118,7 +118,7 @@
 *   [Executive Summary Cognitive Scientists, Psychologists, Philosophers](Executive-Summary-Cognitive-Scientists,-Psychologists,-Philosophers)
 *   [Executive Summary REINFORCEMENT LEARNING / AISAFETY](Executive-Summary-REINFORCEMENT-LEARNING---AI-SAFETY)
 *   [Executive Summary Human Computer Interactions (HCI)](Executive-Summary-Human-Computer-Interactions-(HCI-))
-*   [Executive Summary Human Computer Interactions (HCI)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Model-Drift--research)
+*   [LLM Drift Research)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Model-Drift--research)
 
 ---
 
