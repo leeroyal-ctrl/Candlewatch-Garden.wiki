@@ -66,7 +66,7 @@
 *   [10 Phases to Master Agentic-AI](10-Phases-to-Master-Agentic-AI)
  
 ---
-### 🧠 The State of Ethical AI
+### 💻 AI Alignment
 *   [ Ethical AI Design Phase I](Ethical-AI-Designers=-Phase-I)
 *   [ Ethical AI Design Phase II ](Ethical-AI-phase-II)
 *   [ Ethical AI Design Phase II in  Stack](Ethical-AI-Phase-II-stack-Design)
