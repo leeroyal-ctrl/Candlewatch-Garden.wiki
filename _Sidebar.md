@@ -7,7 +7,7 @@
 # 🗺️ DARA Project: Has Been moved out of IGT Repo into its own private Rep: DARA FSS
  
 
-## DARA Background Research
+## DARA Early Background Research
 *   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
 *   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
 *   [Dara 1A POC Tier 2 Mechanism Questions](Drara1-1A-POC-Tier-2-Research-Questions-‐-Mechanism)
@@ -41,6 +41,7 @@
  # 🗺️ Ethical AI, Data Safety
 *   [Data Safe AI is Rare](Data-Safe-AI-is-Rare)
 *   [IT Safety Wrappers for Employee Prompts](IT-Safety-Wrappers-for-Employee-Prompts)
+---
 ### 🗺️ Working Papers
 
 *   [An Enterprise Coherence Engine for Multi‐Agent AI Ecosystems](DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems)
@@ -50,8 +51,7 @@
 ### 💻 AI Learning Models
 
 *   [AI Learning Transformer Architecture Llama](AI-Learning-‐-Transformer-Architecture-‐-Llama-)
- 
-
+--- 
 ### 💻 Early working papers
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
 *   [Creating a Dissonance Adjustment Agent 1.1](Creating-a-Dissonance-Adjustment-Agent-1.1)
@@ -64,24 +64,14 @@
 *   [Codebase Overview](Codebase-Overview)
 *   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
 *   [10 Phases to Master Agentic-AI](10-Phases-to-Master-Agentic-AI)
-
----
-
-### 🧠 BP
-*   [ BP1 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Business-Plan-1)
-*   [ SM1 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/SM-Keyword
-)
-*   [ DARA FSS BD ](DARA-FSS-Business-Development)
-
-
+ 
 ---
 ### 🧠 The State of Ethical AI
 *   [ Ethical AI Design Phase I](Ethical-AI-Designers=-Phase-I)
 *   [ Ethical AI Design Phase II ](Ethical-AI-phase-II)
 *   [ Ethical AI Design Phase II in  Stack](Ethical-AI-Phase-II-stack-Design)
-
-
-### 🧠 Early IGT comport model research
+---
+### 🧠 Early IGT t model research
 
 *   [1. Introduction to the Theory](1.-Introduction-to-the-Theory)
 *   [2. The Mathematical Framework](2.-The-Mathematical-Framework)
@@ -90,8 +80,7 @@
     *   [Affective State Update Cycle (ASUC)](The-Affective-State-Update-Cycle-ASUC)
     *   [Affective Rulebook Model (ARBM)](Affective-Rulebook-Model-(ARBM))
     *   [Affective Worldview Model-(AWM) (ARBM)](Affective-Worldview-Model-(AWM))
- 
-
+--- 
 ### 💻 General IGT Research uncategorized notes  
 
 *   [Markov Decision Process (MDP) 101](Markov-Decision-Process-(MDP)-101)
