@@ -94,7 +94,7 @@
 
 ### 💻 General IGT Research uncategorized notes  
 
-*   [DeepseekR1 Suggestions 12-13-25](Markov-Decision-Process-(MDP)-101)
+*   [Markov Decision Process (MDP) 101](Markov-Decision-Process-(MDP)-101)
 *   [DeepseekR1 Suggestions 12-13-25](12‐13‐25-DeepseekR1-suggestion-on-concept)
 *   [Deepseek v3.2 Explains Designed Structural Bias,& Prompt filtering](deepseekv-3.2-explains-Designed-Structural-Bias,-&-Prompt-filtering-pre%E2%80%90-model-submission)
 *   [Codebase Overview](Codebase-Overview)
