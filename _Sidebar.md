@@ -20,6 +20,7 @@
 *   [Dara 1A Next Steps 3](Dara-1A-Next-steps-3)
 *   [Red Team Research 1](Understanding-Red-Team)
 *   [Red Team Research 2](Red-Team-REsearch-2) 
+*   [Red Team Research 3](Red-Team-3) 
 
 
 ---   
