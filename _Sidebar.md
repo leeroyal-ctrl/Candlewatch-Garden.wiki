@@ -7,7 +7,7 @@
 # 🗺️ DARA Project: Has Been moved out of IGT Repo into its own private Rep: DARA FSS
  
 
-## DARA Early Background Research
+## DARA FSS Research
 *   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
 *   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
 *   [Dara 1A POC Tier 2 Mechanism Questions](Drara1-1A-POC-Tier-2-Research-Questions-‐-Mechanism)
@@ -19,7 +19,9 @@
 *   [Dara 1A Next Steps 2](Dara-1A-Worksheet-2)
 *   [Dara 1A Next Steps 3](Dara-1A-Next-steps-3)
 *   [Red Team Research 1](Understanding-Red-Team)
- 
+*   [Red Team Research 2](Red-Team-REsearch-2) 
+
+
 ---   
 # 🗺️ Good News DataSet Project
 *   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
