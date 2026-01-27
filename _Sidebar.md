@@ -18,9 +18,7 @@
 *   [Dara 1A Next Steps 1](Dara-Next-Steps-1A)
 *   [Dara 1A Next Steps 2](Dara-1A-Worksheet-2)
 *   [Dara 1A Next Steps 3](Dara-1A-Next-steps-3)
-*   [Red Team Research 1](Understanding-Red-Team)
-*   [Red Team Research 2](Red-Team-REsearch-2) 
-*   [Red Team Research 3](Red-Team-3) 
+
 
 
 ---   
@@ -79,6 +77,9 @@
 *   [ Ethical AI Design Phase I](Ethical-AI-Designers=-Phase-I)
 *   [ Ethical AI Design Phase II ](Ethical-AI-phase-II)
 *   [ Ethical AI Design Phase II in  Stack](Ethical-AI-Phase-II-stack-Design)
+*   [Red Team Research 1](Understanding-Red-Team)
+*   [Red Team Research 2](Red-Team-REsearch-2) 
+*   [Red Team Research 3](Red-Team-3) 
 ---
 ### 🧠 Early IGT t model research
 
