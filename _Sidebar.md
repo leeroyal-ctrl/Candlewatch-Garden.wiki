@@ -75,7 +75,7 @@
 *   [ Drift Research 101](Research-on--LLM-Drift)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
 *   [Drift Specific Red Team Methods 101](Red-Team-Probe-Categories)
-
+*   [Drift Definitions by Frontier Labs](Drift-Research‐-Definitions-2)
 *   [ Ethical AI Design Phase I](Ethical-AI-Designers=-Phase-I)
 *   [ Ethical AI Design Phase II ](Ethical-AI-phase-II)
 *   [ Ethical AI Design Phase II in  Stack](Ethical-AI-Phase-II-stack-Design)
