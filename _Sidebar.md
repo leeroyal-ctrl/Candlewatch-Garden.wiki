@@ -39,20 +39,9 @@
 *   [ RFP Questionnaire for DAAD Production build](RFP-Questionnaire-for-DAAD-Production-build)
 *   [POC DAAD Build out Specs](POC-DAAD-Build-out-Specs)
 *   [DAAD-1.1-Compare-to-Other-Designs](DAAD-1.1-Compare-to-Other-Designs)
----
- # 🗺️ Ethical AI, Data Safety
-*   [Data Safe AI is Rare](Data-Safe-AI-is-Rare)
-*   [IT Safety Wrappers for Employee Prompts](IT-Safety-Wrappers-for-Employee-Prompts)
----
-### 🗺️ Working Papers
-
 *   [An Enterprise Coherence Engine for Multi‐Agent AI Ecosystems](DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems)
 *   [Aligning Enterprise AI Agents to your KPIs Executive Summary 1.1a](Aligning-Enterprise--AI-Agents-to-your-KPIs-1.1)
 *   [Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b](Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b)
----
-### 💻 AI Learning Models
-
-*   [AI Learning Transformer Architecture Llama](AI-Learning-‐-Transformer-Architecture-‐-Llama-)
 --- 
 ### 💻 Early working papers
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
@@ -81,6 +70,8 @@
 *   [Red Team Research 2](Red-Team-REsearch-2) 
 *   [Red Team Research 3](Red-Team-3) 
 *   [Red & Purple Team Rubric & Report template](Red‐Purple-Team-Rubric-and-Finding-Report-template) 
+*   [Data Safe AI is Rare](Data-Safe-AI-is-Rare)
+*   [IT Safety Wrappers for Employee Prompts](IT-Safety-Wrappers-for-Employee-Prompts)
 
 ---
 ### 🧠 Early IGT t model research
@@ -92,6 +83,11 @@
     *   [Affective State Update Cycle (ASUC)](The-Affective-State-Update-Cycle-ASUC)
     *   [Affective Rulebook Model (ARBM)](Affective-Rulebook-Model-(ARBM))
     *   [Affective Worldview Model-(AWM) (ARBM)](Affective-Worldview-Model-(AWM))
+---
+### 💻 AI Learning Models
+
+*   [AI Learning Transformer Architecture Llama](AI-Learning-‐-Transformer-Architecture-‐-Llama-)
+
 --- 
 ### 💻 General IGT Research uncategorized notes  
 
