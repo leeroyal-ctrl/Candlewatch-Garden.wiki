@@ -80,6 +80,8 @@
 *   [Red Team Research 1](Understanding-Red-Team)
 *   [Red Team Research 2](Red-Team-REsearch-2) 
 *   [Red Team Research 3](Red-Team-3) 
+*   [Red & Purple Team Rubric & Report template](Red‐Purple-Team-Rubric-and-Finding-Report-template) 
+
 ---
 ### 🧠 Early IGT t model research
 
