@@ -8,7 +8,7 @@ The Iron Giant Theorem is a project nursery built on two primary pillars:
 
 ---
 
-#### **Core Methodology: The DARA Project**
+#### **Core Methodology: The DARA Project**__
 The **Dissonance Adjusting Research Agent (DARA)** is the architectural realization of these goals. It utilizes a three-tiered **Worldview Module (WVM)**—comprising **Anchor**, **Slow Learning**, and **Fast Learning** tiers—to simulate how experiences impact a distinct worldview. The system operates through three sequential components:
 
 *   **L3M (Life Learnings Lessons Module):** A standardized protocol for presenting narrative-based inputs (800–1,500 words) and extracting up to 10 lessons per iteration using non-leading, multi-perspective prompts.
@@ -26,10 +26,15 @@ In the context of defending against AI evil, these two approaches are "seeds" pl
 ---
 
 
-_Update 1: The DARA Architecture has grown in to DARA FSS, a complementary tool kit for LLM and Agent Development (Forge), Operation (Sentinel) an d Red/Purple team auditing (Siege). Most of the tech data is moved into a private Repo _
+Update 1: The DARA Architecture has evolved into DARA FSS, a comprehensive toolkit supporting the full AI development lifecycle:
 
-_Update 2: The DARA Architecture is being leveraged into Enterprise Governance and Control in the DAAD offering, (Dissonance Action Agent Dashboard). this product will be essential for alignment when there are at least 7 Agents with automated responses. WE have determined that the customer base for this product is 2-3 years away, so it is currently on the shelf_   
+* Forge: LLM and Agent Development
+* Sentinel: Operational Monitoring
+* Siege: Red/Purple Team Auditing
 
+_Note: Technical documentation has been migrated to a private repository._
+
+Update 2: The DARA Architecture is being extended into enterprise applications through the DAAD (Dissonance Action Agent Dashboard) offering, focused on Governance and Control. This product addresses alignment challenges in environments operating seven or more agents with automated response capabilities. Based on market analysis, the target customer base is projected to mature in 2–3 years; development is currently paused.
 
 ---
 *For more details on current projects, visit the Wiki at:* [https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki)
