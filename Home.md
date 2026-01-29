@@ -18,14 +18,17 @@ The **Dissonance Adjusting Research Agent (DARA)** is the architectural realizat
 ---
 
  **Comparative Analysis: DARA vs. Anthropic’s "Constitutional AI" (CAI)**
+
 In the context of defending against AI evil, these two approaches are "seeds" planted in the same garden, but they grow in different directions.
 
 **Compare:**
+
 Both utilize a "Core Value" system to govern AI behavior. Anthropic’s CAI uses a "Constitution" (a set of written principles), which functions similarly to DARA’s Anchor Tier. Both systems aim to ensure that the AI's "intent" remains aligned with human safety, even when processing complex or potentially harmful data.
 
 **Contrast:**  
 
-Constitutional AI (CAI) is a  Construction Tool  used during training to "bake" safety into a model through reinforcement learning (RL). DARA is a Diagnostic & Defensive Tool. While CAI forces a model to be good, DARA is a "conscience" for the real time measurement of "model Drift from baseline." DARA discovers the "breaking point" where an agent’s baseline (benevolence) fails under the pressure of "malevolent" narratives. DARA’s three-tiered architecture allows us to see the "infection" of an idea in the Buffer Tier before it reaches the Anchor. While CAI provides the "armor" (the constitution), DARA provides the **"Immune System Monitoring Protocol"**—discovering how intent evolves and providing a method to defend against its degradation.  
+Constitutional AI (CAI) is a  Construction Tool  used during training to "bake" safety into a model through reinforcement learning (RL). 
+DARA is a Diagnostic & Defensive Tool. _While CAI forces a model to be good, DARA is a "conscience" for the real time measurement of "model Drift from baseline._" DARA discovers the "breaking point" where an agent’s baseline (benevolence) fails under the pressure of "malevolent" narratives. DARA’s three-tiered architecture allows us to see the "infection" of an idea in the Buffer Tier before it reaches the Anchor. While CAI provides the "armor" (the constitution), DARA provides the **"Immune System Monitoring Protocol"**—discovering how intent evolves and providing a method to defend against its degradation.  
 
 ---
 
@@ -39,7 +42,7 @@ The DARA Architecture has evolved into DARA FSS, a complementary toolkit support
 _Note: Technical documentation has been migrated to a private repository._
 
 ## Update 2:01-28-2026
-The DAAD (Dissonance Action Agent Dashboard) Architecture is being extended into enterprise applications through the DAAD  offering, focused on Governance and Control. This product addresses alignment challenges in environments operating seven or more agents with automated response capabilities. Based on market analysis, the target customer base is projected to mature in 2–3 years; development is currently paused.
+The DAAD (Dissonance Action Agent Dashboard) Architecture is being extended into enterprise applications focused on Governance and Control. This product addresses alignment challenges in environments operating seven or more agents with automated response capabilities. Based on market analysis, the target customer base is projected to mature in 2–3 years; development is currently paused.
 
 ---
 *For more details on current projects, visit the Wiki at:* [https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki)
