@@ -9,7 +9,7 @@ The Iron Giant Theorem is a project nursery built on two primary pillars:
 ---
 
 #### **Core Methodology: The DARA Core**__
-The **Dissonance Adjusting Research Agent (DARA)** is the architectural realization of these goals. It utilizes a three-tiered **Worldview Module (WVM)**—comprising **Anchor**, **Slow Learning**, and **Fast Learning** tiers—to simulate how experiences impact a distinct worldview. The system operates through three sequential components:
+The **Dissonance Adjusting Research Agent (DARA)** is the first architectural realization of these goals. It utilizes a three-tiered **Worldview Module (WVM)**—comprising **Anchor**, **Slow Learning**, and **Fast Learning** tiers—to simulate how experiences impact a distinct worldview. The system operates through three sequential components:
 
 *   **L3M (Life Learnings Lessons Module):** A standardized protocol for presenting narrative-based inputs (800–1,500 words) and extracting up to 10 lessons per iteration using non-leading, multi-perspective prompts.
 *   **ADE (Agent Dissonance Engine):** The cognitive backbone that maintains the WVM. It uses the **MFQ-20 (Moral Foundations Questionnaire)** to measure internal shifts and trigger dissonance alerts when new information conflicts with the agent's baseline.
@@ -19,7 +19,7 @@ The **Dissonance Adjusting Research Agent (DARA)** is the architectural realizat
 
  **Comparative Analysis: DARA vs. Anthropic’s "Constitutional AI" (CAI)**
 
-In the context of defending against AI evil, these two approaches are "seeds" planted in the same garden, but they grow in different directions.
+In the context of defending against AI harm, these two approaches are "seeds" planted in the same garden, but they grow in different directions.
 
 **Compare:**
 
@@ -39,7 +39,7 @@ The DARA Architecture has evolved into DARA FSS, a complementary toolkit support
 * Sentinel: Operational Monitoring
 * Siege: Red/Purple Team Auditing
 
-_Note: Technical documentation has been migrated to a private repository._
+_Note: Technical documentation for DARA FSS has been migrated to a private repository._
 
 ## Update 2:01-28-2026
 The DAAD (Dissonance Action Agent Dashboard) Architecture is being extended into enterprise applications focused on Governance and Control. This product addresses alignment challenges in environments operating seven or more agents with automated response capabilities. Based on market analysis, the target customer base is projected to mature in 2–3 years; development is currently paused.
