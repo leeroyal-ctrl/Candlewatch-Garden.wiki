@@ -65,7 +65,7 @@
 *   [Text Meaning HD Dimensional vectors](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/How-LLMs-assign-meaning-to-text:-high%E2%80%90dimensional-vectors)
 *   Golden Dataset- GroundTruth(https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Golden-Dataset-or--Ground-Truth)
 *   [Arize & Whylabs Drift tools](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Arize-&-Whylabs%E2%80%90Drift-tools)
-*   [Red Team Methods 101](Red-Team-Probe-Categories)
+*   [3 ways Dissonance is measured as drift](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Three-ways-dissonance%22-is-measured-as-a-drift-metric:)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
 
 *   [Drift Specific Red Team Methods 101](Red-Team-Probe-Categories)
