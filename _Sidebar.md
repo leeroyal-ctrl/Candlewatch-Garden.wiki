@@ -61,8 +61,8 @@
 
 *   [ Drift Research 101](Research-on--LLM-Drift)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
-*   [Drift Categories](Draft-Research--4-:-Formulae-methodolog)
-*   [Red Team Methods 101](Red-Team-Probe-Categories)
+*   [Drift Categories](Draft-Research--4-:-Formulae-methodology)
+*   [Text Meaning HD Dimensional vectors](How-LLMs-assign-meaning-to-text:-high‐dimensional-vectors)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
 
 *   [Drift Specific Red Team Methods 101](Red-Team-Probe-Categories)
