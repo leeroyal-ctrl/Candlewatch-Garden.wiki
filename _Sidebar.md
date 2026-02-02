@@ -61,7 +61,7 @@
 
 *   [ Drift Research 101](Research-on--LLM-Drift)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
-*   [Red Team Methods 101](Red-Team-Probe-Categories)
+*   [Drift Categories](Draft-Research--4-:-Formulae-methodolog)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
 
