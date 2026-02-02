@@ -61,6 +61,10 @@
 
 *   [ Drift Research 101](Research-on--LLM-Drift)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
+*   [Red Team Methods 101](Red-Team-Probe-Categories)
+*   [Red Team Methods 101](Red-Team-Probe-Categories)
+*   [Red Team Methods 101](Red-Team-Probe-Categories)
+
 *   [Drift Specific Red Team Methods 101](Red-Team-Probe-Categories)
 *   [Drift Definitions by Frontier Labs](Drift-Research‐-Definitions-2)
 *   [ Ethical AI Design Phase I](Ethical-AI-Designers=-Phase-I)
@@ -72,6 +76,10 @@
 *   [Red & Purple Team Rubric & Report template](Red‐Purple-Team-Rubric-and-Finding-Report-template) 
 *   [Data Safe AI is Rare](Data-Safe-AI-is-Rare)
 *   [IT Safety Wrappers for Employee Prompts](IT-Safety-Wrappers-for-Employee-Prompts)
+
+
+
+
 
 ---
 ### 🧠 Early IGT t model research
