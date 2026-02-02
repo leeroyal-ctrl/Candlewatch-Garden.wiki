@@ -63,7 +63,7 @@
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
 *   [Drift Categories](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Draft-Research--4-:-Formulae-methodology)
 *   [Text Meaning HD Dimensional vectors](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/How-LLMs-assign-meaning-to-text:-high%E2%80%90dimensional-vectors)
-*   Golden Dataset- GroundTruth(https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Golden-Dataset-or--Ground-Truth)
+*   [Golden Dataset- GroundTruth](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Golden-Dataset-or--Ground-Truth)
 *   [Arize & Whylabs Drift tools](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Arize-&-Whylabs%E2%80%90Drift-tools)
 *   [3 ways Dissonance is measured as drift](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Three-ways-dissonance%22-is-measured-as-a-drift-metric:)
 *   [Knowledge conflict as Dissonance](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Knowledge-conflict-as-cognitive-dissonance)
