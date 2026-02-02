@@ -62,7 +62,7 @@
 *   [ Drift Research 101](Research-on--LLM-Drift)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
 *   [Drift Categories](Draft-Research--4-:-Formulae-methodology)
-*   [Text Meaning HD Dimensional vectors](How-LLMs-assign-meaning-to-text:-high‐dimensional-vectors)
+*   [Text Meaning HD Dimensional vectors](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/How-LLMs-assign-meaning-to-text:-high%E2%80%90dimensional-vectors)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
 
 *   [Drift Specific Red Team Methods 101](Red-Team-Probe-Categories)
