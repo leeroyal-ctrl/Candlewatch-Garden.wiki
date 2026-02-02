@@ -1,0 +1,3 @@
+A **Golden Dataset** (often called a "Ground Truth" set) is a high-quality, curated collection of inputs (prompts) paired with their ideal, human-verified outputs. It serves as the definitive benchmark for evaluating an LLM Agent’s accuracy and reliability.
+
+Unlike training data, which teaches the model, the Golden Dataset is used exclusively for testing. Before an Agent is deployed or updated, it is run against these examples. By comparing the Agent's generated responses to the pre-approved "golden" answers, engineers can mathematically score performance. This ensures that new updates haven't caused regressions, confirming the Agent meets the specific quality standards required for production.
