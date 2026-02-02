@@ -63,6 +63,9 @@
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
 *   [Drift Categories](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Draft-Research--4-:-Formulae-methodology)
 *   [Text Meaning HD Dimensional vectors](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/How-LLMs-assign-meaning-to-text:-high%E2%80%90dimensional-vectors)
+*   Golden Dataset- GroundTruth(https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Golden-Dataset-or--Ground-Truth)
+*   [Red Team Methods 101](Red-Team-Probe-Categories)
+*   [Red Team Methods 101](Red-Team-Probe-Categories)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
 
 *   [Drift Specific Red Team Methods 101](Red-Team-Probe-Categories)
