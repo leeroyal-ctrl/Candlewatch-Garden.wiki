@@ -26,7 +26,9 @@
 *   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
 *   [Groups doing this work 1.0](Groups-Doing--Good-News-Work)
 *   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
-*   [Exploring opportunities] (Candidate organizations) 
+*   Humanity Compares itself with Christianity](Humanism-Vs-Christianity‐-usual-description)  
+*   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
+
 
 ---
 
