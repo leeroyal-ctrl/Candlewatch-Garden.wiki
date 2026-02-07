@@ -62,6 +62,7 @@
 ### 💻 AI Alignment Drift Research
 
 *   [ Drift Research 101](Research-on--LLM-Drift)
+*   [Governance Rules by LLM](Governance-for-the-major-LLMS‐-How-they-do-it)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
 *   [Drift Categories](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Draft-Research--4-:-Formulae-methodology)
 *   [Text Meaning HD Dimensional vectors](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/How-LLMs-assign-meaning-to-text:-high%E2%80%90dimensional-vectors)
