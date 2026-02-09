@@ -70,6 +70,8 @@
 *   [Arize & Whylabs Drift tools](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Arize-&-Whylabs%E2%80%90Drift-tools)
 *   [3 ways Dissonance is measured as drift](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Three-ways-dissonance%22-is-measured-as-a-drift-metric:)
 *   [Knowledge conflict as Dissonance](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Knowledge-conflict-as-cognitive-dissonance)
+*   [Titles of Safety People in AI](Titles-of-Safety-People)
+
 
 *   [Drift Specific Red Team Methods 101](Red-Team-Probe-Categories)
 *   [Drift Definitions by Frontier Labs](Drift-Research‐-Definitions-2)
