@@ -1,6 +1,6 @@
 # Eugene S. Royal Jr.
 
-**[49=404-12** | **[lee.royal@gmail.com]** | **[Flower Mound, TX State]** | **[[LinkedIn Profile](https://www.linkedin.com/in/leeroyal/)]**
+**[469-404-1862| **[lee.royal@gmail.com]** | **[Flower Mound, TX State]** | **[[LinkedIn Profile](https://www.linkedin.com/in/leeroyal/)]**
 
 ---
 
