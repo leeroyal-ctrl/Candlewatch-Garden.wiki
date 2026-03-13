@@ -34,7 +34,7 @@
 
 # 🗺️ DAAD Project
 
-*   [ The need for Emprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
+*   [ The need for Enterprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
 *   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
 *   [ What is an Orchestrator?](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/What-is-an-Orchestrator%3F)
 *   [ Prompt to Generate CPU-GPU Requirements](Prompt-to-Generate-CPU-GPU-Requirements)
@@ -105,10 +105,7 @@
 --- 
 ### 💻 General IGT Research uncategorized notes  
 
-*   [LLM AI Trig Primer 101](Trig-101-Lesson-1)
-
-https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Trig-101-Lesson-1
-
+*   [LLM AI Trig Primer 101 & 15 lessons to a Vector Database Design](Trig-101-Lesson-1)
 *   [Markov Decision Process (MDP) 101](Markov-Decision-Process-(MDP)-101)
 *   [DeepseekR1 Suggestions 12-13-25](12‐13‐25-DeepseekR1-suggestion-on-concept)
 *   [Deepseek v3.2 Explains Designed Structural Bias,& Prompt filtering](deepseekv-3.2-explains-Designed-Structural-Bias,-&-Prompt-filtering-pre%E2%80%90-model-submission)
