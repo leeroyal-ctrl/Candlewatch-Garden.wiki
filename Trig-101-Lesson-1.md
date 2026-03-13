@@ -279,11 +279,182 @@ Ready for **Lesson 6: The Law of Sines and Cosines – Solving Non-Right Triangl
 Lesson 6: The Law of Sines and Cosines – Solving Non-Right Triangles
 Extends trigonometry beyond right triangles, enabling angle and side calculations in any triangle—useful for analyzing geometric relationships in low-dimensional projections of high-dimensional data.
 
+
+### **Lesson 6: The Law of Sines and Cosines – Solving Non-Right Triangles**
+
+While right triangles are foundational in trigonometry, real-world problems—including those involving spatial reasoning in AI systems—often involve **non-right triangles**. To solve these, we use two powerful tools: the **Law of Sines** and the **Law of Cosines**.
+
+These laws extend trigonometry beyond right angles, allowing us to find unknown sides or angles in any triangle, even when no 90° angle exists.
+
+---
+
+#### **The Law of Sines**
+
+For any triangle with angles A, B, and C, and opposite sides a, b, and c respectively:
+
+> **sin(A)/a = sin(B)/b = sin(C)/c**
+
+This law is especially useful when you know:
+- Two angles and one side (AAS or ASA)
+- Two sides and a non-included angle (SSA — with caution, as it can yield two solutions)
+
+**Example**: Suppose in a 2D projection of word vectors, three concepts—“animal,” “pet,” and “dog”—form a triangle. You know angle A = 40°, angle B = 60°, and side a (opposite A) = 5 units. You can use the Law of Sines to find side b:
+> sin(40°)/5 = sin(60°)/b → solve for b
+
+While this is a geometric analogy, such reasoning can help visualize relationships in **low-dimensional embeddings**, like those produced by t-SNE or UMAP visualizations of high-dimensional LLM vectors.
+
+---
+
+#### **The Law of Cosines**
+
+This is a generalization of the **Pythagorean Theorem** for any triangle:
+
+> **c² = a² + b² – 2ab·cos(C)**
+
+It’s used when you know:
+- All three sides (to find an angle)
+- Two sides and the **included angle** (to find the third side)
+
+Notice the extra term: **–2ab·cos(C)**. When C = 90°, cos(90°) = 0, and the formula reduces to c² = a² + b² — the familiar Pythagorean Theorem!
+
+---
+
+#### **Connection to Vector Databases and LLMs**
+
+Here’s the key insight: the **Law of Cosines is deeply linked to vector geometry**.
+
+Suppose you have three vectors: **A**, **B**, and **C**, forming a triangle where **C = A – B**. Then the squared distance between **A** and **B** is:
+> |**A – B**|² = |**A**|² + |**B**|² – 2|**A**||**B**|cos(θ)
+
+This is **exactly the Law of Cosines**, with θ being the angle between the vectors.
+
+This means:  
+The **Euclidean distance** between two word embeddings depends not only on their lengths but also on the **cosine of the angle between them**—which again ties back to **semantic similarity**.
+
+In vector databases, both **cosine similarity** (angular) and **Euclidean distance** (spatial) are used for similarity search. The Law of Cosines reveals their mathematical relationship:  
+High cosine similarity (small θ) → small |**A – B**| → vectors are close in space.
+
+**Illustration**: A scalene triangle labeled with sides a, b, c and angles A, B, C. Beside it, three vectors **A**, **B**, and **A–B** forming a triangle, with angle θ at the origin. The Law of Cosines is shown connecting both views.
+
+---
+
+#### **Why This Matters in AI**
+
+When visualizing clusters of embeddings (e.g., semantic meanings of words), the geometric structure—distances and angles—governs retrieval performance. The Law of Sines and Cosines helps us:
+- Model geometric relationships in embedding space
+- Understand how similarity metrics (cosine vs. Euclidean) behave
+- Interpret low-dimensional projections used in explainability tools
+
+They're not directly used in LLM code, but they underlie the spatial intuition that guides effective AI design.
+
+---
+
+**Summary Questions:**
+
+1. When should you use the Law of Cosines instead of the Law of Sines?  
+   A) When you know two angles and one side  
+   B) When you know two sides and the included angle  
+   C) When the triangle is right-angled  
+   D) When all angles are equal  
+   **Answer: B** – The Law of Cosines is ideal when two sides and the included angle are known.
+
+2. How is the Law of Cosines related to the distance between two embedding vectors **A** and **B**?  
+   A) It computes their dot product directly  
+   B) It shows that |**A – B**|² depends on |**A**|, |**B**|, and cos(θ)  
+   C) It only applies in 2D space  
+   D) It measures only angular similarity  
+   **Answer: B** – The Law of Cosines mathematically defines how vector distance depends on magnitudes and the cosine of the angle between them.
+
+---
+
+Ready for **Lesson 7: Polar Coordinates and Vector Direction**? Let me know!
+
 Lesson 7: Polar Coordinates and Vector Direction
 Introduces polar coordinates (r, θ) as an alternative to Cartesian (x, y), showing how angles and magnitude naturally describe vectors—mirroring how embeddings encode meaning in direction.
 
+### **Lesson 7: Polar Coordinates and Vector Direction**
+
+So far, we’ve described vectors using **Cartesian coordinates**—breaking them into horizontal (x) and vertical (y) components, like **v** = ⟨x, y⟩. But there’s another powerful way to represent vectors: **polar coordinates**, which use **magnitude (r)** and **angle (θ)** instead.
+
+In polar form, a vector is written as **(r, θ)**, where:
+- **r** = distance from the origin (|**v**| = √(x² + y²))
+- **θ** = angle measured counterclockwise from the positive x-axis (θ = tan⁻¹(y/x))
+
+To convert back to Cartesian:
+- **x = r·cos(θ)**
+- **y = r·sin(θ)**
+
+This transformation is fundamental—it shows that **trigonometric functions are the bridge** between angular description and component-based math.
+
+---
+
+#### **Why Polar Coordinates Matter in AI**
+
+At first glance, polar coordinates might seem like just a geometry tool. But in **vector embeddings** used by Large Language Models (LLMs), every vector has both a **length** and a **direction**—exactly what polar coordinates describe.
+
+While vectors in a database are stored in Cartesian form (lists of numbers), their **meaning** is often determined by **direction**, not magnitude. By thinking in polar terms, we can interpret:
+- **r** → how strong or intense the concept is (e.g., “very happy” vs. “slightly happy”)
+- **θ** → what the concept *is* (its semantic orientation)
+
+This is especially useful in **low-dimensional visualizations** of embedding spaces. When developers use t-SNE or UMAP to project 768-dimensional vectors into 2D, the resulting plot is effectively a **polar-like space** where:
+- Clusters indicate similar meanings (similar θ)
+- Distance from origin can reflect confidence or intensity (r)
+
+**Illustration**: A polar grid with concentric circles (r = 1, 2, 3) and radial lines (θ = 0°, 45°, 90°, etc.). A vector labeled “joy” appears at (r=2.1, θ=30°), another labeled “anger” at (r=1.8, θ=120°). Nearby vectors with similar θ are labeled as synonyms.
+
+---
+
+#### **Applications in Semantic Analysis**
+
+Polar representation helps us reason about **rotations and transformations**—operations that are surprisingly relevant in AI.
+
+For example:
+- Rotating a vector by angle φ is done using rotation matrices built from **cos(φ)** and **sin(φ)**
+- In some models, semantic shifts (e.g., tense change: “walk” → “walked”) behave like **angular perturbations**
+- In **contrastive learning**, pushing apart embeddings of unrelated concepts can be seen as increasing angular separation (Δθ)
+
+Even more directly: in **positional encodings** (Lesson 2), the sine and cosine functions assign coordinates that can be interpreted as points on a **unit circle**—a polar system embedded in the model’s architecture.
+
+---
+
+#### **Polar vs. Cartesian: A Dual Perspective**
+
+Cartesian coordinates are great for **computation**—adding vectors, training neural networks, storing data.
+
+Polar coordinates are superior for **interpretation**—understanding directional relationships, visualizing similarity, and diagnosing model behavior.
+
+Together, they show that **trigonometry isn’t just ancillary math—it’s baked into the geometry of meaning**.
+
+When a vector database searches for the nearest neighbor, it’s not just crunching numbers. It’s navigating a **high-dimensional space** where **angles and radii** determine semantic proximity—just like navigating by compass and distance.
+
+---
+
+**Summary Questions:**
+
+1. What do the polar coordinates (r, θ) represent for a 2D vector?  
+   A) x-component and y-component  
+   B) Magnitude and direction from the origin  
+   C) Dot product and cross product  
+   D) Frequency and amplitude  
+   **Answer: B** – r is magnitude, θ is direction (angle from positive x-axis).
+
+2. How do you compute the x-component of a vector with polar coordinates (r, θ)?  
+   A) r·tan(θ)  
+   B) r·sin(θ)  
+   C) r·cos(θ)  
+   D) r/θ  
+   **Answer: C** – The x-component is given by x = r·cos(θ).
+
+---
+
+Ready for **Lesson 8: Vector Projections and Attention Mechanisms**? Let’s go!
+
+
+
+
 Lesson 8: Vector Projections and Attention Mechanisms
 Explores how projecting one vector onto another (using cosine) reveals shared components, directly paralleling how attention weights in Transformers measure relevance between words.
+
 
 Lesson 9: Cross Product, Orthogonality, and Semantic Independence
 Covers 3D vector perpendicularity and how orthogonality (zero dot product) models unrelated concepts in embedding spaces, helping isolate topics or features in AI models.
