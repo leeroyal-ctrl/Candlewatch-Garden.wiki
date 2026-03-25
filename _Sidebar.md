@@ -4,12 +4,13 @@
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
 ---
-# 🗺️ DARA Project: Has Been moved out of IGT Repo into its own private Rep: DARA FSS
+
  
 ### 💻 Safety Legislation
 ## 💻 Introductory Documents
-*   [LAITSA Introductory Brief 2.2 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.3)
-*   [LAITSA Introductory Brief 2.3 ][(https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.2)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.3)
+*   [LAITSA Introductory Brief 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.3)
+*   [LAITSA Introductory Brief 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.2)
+(https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.3)
 
 ## 💻 BILL Documents
 
@@ -23,6 +24,7 @@
 *   [ LAITSA Section by Section Analysis 2.3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Section-By-Section-Analysis-version-2.3)
 *   [LAITSA Section by Section Analysis Annex A 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
 
+## 🗺️ DARA Project: Has Been moved out of IGT Repo into its own private Rep: DARA FSS
 
 ## DARA FSS Research
 *   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
