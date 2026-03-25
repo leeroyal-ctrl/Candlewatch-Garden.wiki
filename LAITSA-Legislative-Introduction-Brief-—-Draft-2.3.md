@@ -62,6 +62,7 @@ LAITSA offers Congress and the Administration a concrete, enforceable, and admin
 
 
 Author Biography
+
 Eugene S. Royal Jr. is the Principal Author of the LLM & Agent Integrity, Transparency, and Safety Act (LAITSA). He is a policy researcher and technical writer whose work focuses on artificial intelligence governance, digital accountability, and enterprise AI governance design. His background includes experience with federal labor and personnel regulations, EPA and industrial permitting and compliance matters, and enterprise-level research and drafting in pyrolysis, petrochemical engineering, and industrial permitting. He has studied legislation and regulatory systems extensively and has led company participation in federal rulemaking and CFR comment processes. While not an attorney, he has substantial experience in enterprise policy development and implementation in startup and operational environments. He is a former U.S. Army officer.
 
 The authors welcome the opportunity to brief your offices, answer technical questions, and receive guidance on Administration priorities before formal introduction.
