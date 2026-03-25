@@ -59,11 +59,13 @@
 *   [10 Phases to Master Agentic-AI](10-Phases-to-Master-Agentic-AI)
  
 ---
-### 💻 AI Alignment Drift Research
-
+### 💻 Safety Legislation
+*   [LAITSA Introductory Brief 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.3)
 *   [  LLM & Agent Safety Act 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-2.3)
 *   [  LLM & Agent Safety Act 2.1 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LLM-&-Agent-Integrity,-Transparency,-and-Safety-Act-2.1)
 *   [ AI Safety to a 5 Year Old ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AI-safety-to-a-5-year-old)
+
+### 💻 AI Alignment Drift Research
 *   [ Drift Research 101](Research-on--LLM-Drift)
 *   [Governance Rules by LLM](Governance-for-the-major-LLMS‐-How-they-do-it)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
