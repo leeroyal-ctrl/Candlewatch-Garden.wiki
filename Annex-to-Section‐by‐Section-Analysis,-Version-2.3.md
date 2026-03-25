@@ -413,9 +413,4 @@ In summary, the proposed Annex A reflects the following legislative understandin
 
 **Annex A is intended to function as the statute’s immediately operative behavioral floor.** It should be read in conjunction with Sections 4, 5, 6, 8, 10, 12, 17, and 18. The categories in Annex A are designed to capture forms of AI-enabled assistance that pose sufficiently serious and foreseeable risks to justify prohibition regardless of registration status. The use of broad baseline categories, material-enablement thresholds, cross-cutting interpretive rules, and agent-specific amplification principles is intended to ensure that the Schedule remains effective across evolving model architectures and deployment forms, while preserving legitimate research, public-interest discourse, and defensive uses.
 
----
-
-If you want, I can now convert this into either:
-
-1. a **clean memorandum-style Annex for sponsor circulation**, or  
-2. a **tracked “Version 2.3” format with headings matching your existing section-by-section document exactly**.
+ 
