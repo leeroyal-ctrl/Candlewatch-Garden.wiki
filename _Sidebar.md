@@ -61,7 +61,7 @@
 ---
 ### 💻 AI Alignment Drift Research
 
-
+*   [  LLM & Agent Safety Act 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-2.3)
 *   [  LLM & Agent Safety Act 2.1 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LLM-&-Agent-Integrity,-Transparency,-and-Safety-Act-2.1)
 *   [ AI Safety to a 5 Year Old ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AI-safety-to-a-5-year-old)
 *   [ Drift Research 101](Research-on--LLM-Drift)
