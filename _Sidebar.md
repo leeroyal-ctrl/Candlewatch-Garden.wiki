@@ -4,7 +4,6 @@
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
 ---
-
  
 ### 💻 Safety Legislation
 ## 💻 Introductory Documents
@@ -28,10 +27,10 @@
 
 ## 💻 Section by Section Analysis for LAITSA and Annex A
 
-*   [ LAITSA Annex A Section by Section Analysis 2.3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Section-By-Section-Analysis-version-2.3)
-*   [LAITSA Annex A Section by Section Analysis 2.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/SECTION%E2%80%90BY%E2%80%90SECTION-ANALYSIS-2.1)
-*   [LAITSA Annex A Section by Section Analysis 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
-
+*   [ LAITSA 2.3 Section by Section Analysis 2.3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Section-By-Section-Analysis-version-2.3)
+*   [LAITSA 2.1 Section by Section Analysis 2.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/SECTION%E2%80%90BY%E2%80%90SECTION-ANALYSIS-2.1)
+*   [LAITSA Annex A 2.1 Section by Section Analysis 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
+---
 
 ## 🗺️ DARA Project: Has Been moved out of IGT Repo into its own private Rep: DARA FSS
 
