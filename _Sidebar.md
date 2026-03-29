@@ -21,7 +21,7 @@
 *   [LAITSA Annex A 2.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Annex-A-2.0)
 *   [LAITSA Annex A 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
 *   [LAITSA Annex A HRPB-F 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/HRPB%E2%80%90F-1.0)
-*   [LAITSA Annex A HRPB-G](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
+*   [LAITSA Annex A HRPB-G](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/HRPB%E2%80%90G))
 
 ## 💻 Section by Section Analysis
 
