@@ -12,6 +12,7 @@
 *   [LAITSA Introductory Brief 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.2)
 (https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.3)
 
+
 ## 💻 BILL Documents
 
 *   [  LLM & Agent Safety Act 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-2.3)
@@ -28,7 +29,10 @@
 ## 💻 Section by Section Analysis
 
 *   [ LAITSA Section by Section Analysis 2.3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Section-By-Section-Analysis-version-2.3)
+*   [LAITSA Section by Section Analysis Annex A 2.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/SECTION%E2%80%90BY%E2%80%90SECTION-ANALYSIS-2.1)
 *   [LAITSA Section by Section Analysis Annex A 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
+
+
 
 ## 🗺️ DARA Project: Has Been moved out of IGT Repo into its own private Rep: DARA FSS
 
