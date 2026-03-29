@@ -18,6 +18,8 @@
 *   [  LLM & Agent Safety Act 2.1 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LLM-&-Agent-Integrity,-Transparency,-and-Safety-Act-2.1)
 
 ## 💻 Annex A documents
+
+*   [LAITSA Annex A 2.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/%23-ANNEX-A-2.1-%E2%80%94-HIGH%E2%80%90RISK-PROHIBITED-BEHAVIORS-SCHEDULE)
 *   [LAITSA Annex A 2.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Annex-A-2.0)
 *   [LAITSA Annex A 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
 *   [LAITSA Annex A HRPB-F 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/HRPB%E2%80%90F-1.0)
