@@ -5,17 +5,17 @@
 *   [Glossary of Terms](Glossary-of-Terms)   
 ---
  
-### 💻 Safety Legislation
+### 💻 Safety Legislation Large Language Model (LLM)/Agent Integrity and Transparency Act (LAITSA)
 ## 💻 Introductory Documents
 *   [LAITSA Introductory Brief 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.3)
 *   [LAITSA Introductory Brief 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.2)
 
-## 💻 BILL Documents
+## 💻 BILL Documents 
 
-*   [  LLM & Agent Safety Act 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-2.3)
-*   [  LLM & Agent Safety Act 2.1 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LLM-&-Agent-Integrity,-Transparency,-and-Safety-Act-2.1)
+*   [LAITSA 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-2.3)
+*   [LAITSA 2.1 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LLM-&-Agent-Integrity,-Transparency,-and-Safety-Act-2.1)
 
-## 💻 Annex A documents
+## 💻 Annex A documents (Schedule of High Risk Prohibited Behavior (HRSB) )
 
 *   [LAITSA Annex A 2.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/%23-ANNEX-A-2.1-%E2%80%94-HIGH%E2%80%90RISK-PROHIBITED-BEHAVIORS-SCHEDULE)
 *   [LAITSA Annex A 2.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Annex-A-2.0)
