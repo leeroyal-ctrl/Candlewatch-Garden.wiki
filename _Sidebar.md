@@ -26,12 +26,11 @@
 *   [LAITSA Annex A HRPB-F 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/HRPB%E2%80%90F-1.0)
 *   [LAITSA Annex A HRPB-G](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/HRPB%E2%80%90G)
 
-## 💻 Section by Section Analysis
+## 💻 Section by Section Analysis for LAITSA and Annex A
 
-*   [ LAITSA Section by Section Analysis 2.3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Section-By-Section-Analysis-version-2.3)
-*   [LAITSA Section by Section Analysis Annex A 2.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/SECTION%E2%80%90BY%E2%80%90SECTION-ANALYSIS-2.1)
-*   [LAITSA Section by Section Analysis Annex A 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
-
+*   [ LAITSA Annex A Section by Section Analysis 2.3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Section-By-Section-Analysis-version-2.3)
+*   [LAITSA Annex A Section by Section Analysis 2.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/SECTION%E2%80%90BY%E2%80%90SECTION-ANALYSIS-2.1)
+*   [LAITSA Annex A Section by Section Analysis 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
 
 
 ## 🗺️ DARA Project: Has Been moved out of IGT Repo into its own private Rep: DARA FSS
