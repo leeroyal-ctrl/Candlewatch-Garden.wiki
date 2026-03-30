@@ -6,8 +6,7 @@
 ---
 ### 💻 Safety Legislation
 
-### (AIPS-D)
-AI Product Safety and Disclosure Act
+### (AIPS-D) AI Product Safety and Disclosure Act
 
 ##  Introductory Documents
 
