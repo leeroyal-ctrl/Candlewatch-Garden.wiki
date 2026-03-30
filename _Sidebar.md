@@ -28,6 +28,11 @@
 *   [ LAITSA 2.3 Section by Section Analysis 2.3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Section-By-Section-Analysis-version-2.3)
 *   [LAITSA 2.1 Section by Section Analysis 2.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/SECTION%E2%80%90BY%E2%80%90SECTION-ANALYSIS-2.1)
 *   [LAITSA 2.3 Annex A Section by Section Analysis FOR VS 2.1 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
+
+## 💻 Working prompts
+*   [legislation working prompt 1(https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Rewrite-Prompt-1-legislation)
+
+
 ---
 
 ## 🗺️ DARA Project: Has Been moved out of IGT Repo into its own private Rep: DARA FSS
