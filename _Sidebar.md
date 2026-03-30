@@ -12,7 +12,7 @@
 
 *   [AIPS-D Core Draft 3.0 Part 1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-1)
 *   [AIPS-D Core Draft 3.0 Part 2](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.0-Part-2-Section-by-Section)
-*   [AIPS-D Core Draft 3.0 Part 3][(https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-3-Purpose-and-Summary)
+*   [AIPS-D Core Draft 3.0 Part 3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-3-Purpose-and-Summary)
 *   [AIPS-D Core Draft 3.0 Part 4](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-1)
 
 ## BILL Documents
