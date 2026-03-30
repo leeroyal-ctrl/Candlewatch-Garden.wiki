@@ -10,7 +10,10 @@
 
 ##  Introductory Documents
 
-*   [AIPS-D Core Draft 3.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.3)
+*   [AIPS-D Core Draft 3.0 Part 1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-1)
+*   [AIPS-D Core Draft 3.0 Part 2](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-1)
+*   [AIPS-D Core Draft 3.0 Part 3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-1)
+*   [AIPS-D Core Draft 3.0 Part 4](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-1)
 
 ## BILL Documents
 ## Annex A
