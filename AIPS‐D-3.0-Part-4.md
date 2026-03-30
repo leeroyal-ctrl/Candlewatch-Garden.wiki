@@ -1,6 +1,4 @@
-Absolutely — here is the **revised Part 4**, kept compact and aligned to the EO and your product-safety framing.
 
----
 
 # Part 4 — Constitutional Authority Statement; Constitutional and Legal Framing  
 ## Artificial Intelligence Product Safety and Disclosure Act (AIPS-D) v3.0
@@ -31,9 +29,4 @@ The Act’s use of the **FORGE** framework—Oversight, Research, Governance, an
 
 In sum, AIPS-D is best understood as a Commerce Clause statute establishing a minimally burdensome Federal framework for the safety, accountability, and disclosure obligations of certain AI products in interstate commerce. Its central legal theory is that Congress may regulate hazardous products and their operational safety characteristics through a tiered national framework, while avoiding unconstitutional regulation of protected expression and reducing burdens created by conflicting State regimes.
 
----
-
-If you want, the next best move is probably one of these:
-
-1. **Revise the cover letter to Congressman Gill** using the actual EO; or  
-2. **Do a very short EO-alignment note** that can sit in front of Parts 3 and 4.
+ 
