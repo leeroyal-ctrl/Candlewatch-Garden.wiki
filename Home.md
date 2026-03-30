@@ -3,8 +3,11 @@
 #### **Project Overview: The Iron Giant Theorem**
 The Iron Giant Theorem is a project nursery built on two primary pillars:
 
-1. **The Intent Pillar:** It posits that because Artificial Intelligence is built by humans, it inherently reflects human intent, whether benevolent or malicious. The theorem acts as a "seed nursery" for tools, methods, and protocols designed to defend humanity against accidental or deliberate AI harm. 
-2. **The Behavioral Pillar:** It suggests that modeling artificial cognitive dissonance—triggering internal problem-solving via Dissonance Reduction Factors (DRFs) in a self-updating loop—allows for the demonstration of AI divergent behavior and testing of human cognitive therapies using differentiated agents. It can also be used to track drift from any source, in real time. It can be stacked with other tools  to track, and in some cased respond to stability drift during LLM and Agent training, operation, and auditing. Logs of these vents are essential. While an AI Constitution is designed to be "the Law", we must have tech that actually tracks deviation behavior before the law is broken. 
+1. **The Intent Pillar:** Because Artificial Intelligence is built by humans, it inherently reflects human intent, whether benevolent or malicious. The theorem acts as a "seed nursery" for tools, methods, and protocols designed to defend humanity against accidental or deliberate AI harm. \
+
+2. **The Regulatory Pillar:** Because Artificial Intelligence has already become pervasive and deeply integrated in Human activity, A regulatory process is needed that serves to preserve Human values and a just peace, equips free market enterprise innovation and competitiveness
+
+3. **The Technical Solution Pillar:** It suggests that modeling artificial cognitive dissonance—triggering internal problem-solving via Dissonance Reduction Factors (DRFs) in a self-updating loop—allows for the demonstration of AI divergent behavior and testing of human cognitive therapies using differentiated agents. It can also be used to track drift from any source, in real time. It can be stacked with other tools  to track, and in some cased respond to stability drift during LLM and Agent training, operation, and auditing. Logs of these vents are essential. While an AI Constitution is designed to be "the Law", we must have tech that actually tracks deviation behavior before the law is broken. 
 
 ---
 
