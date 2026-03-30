@@ -30,7 +30,7 @@
 *   [LAITSA 2.3 Annex A Section by Section Analysis FOR VS 2.1 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
 
 ## 💻 Working prompts
-*   [legislation working prompt 1(https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Rewrite-Prompt-1-legislation)
+*   [legislation working prompt 1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Rewrite-Prompt-1-legislation)
 
 
 ---
