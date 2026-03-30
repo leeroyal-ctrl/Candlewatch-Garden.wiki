@@ -4,8 +4,23 @@
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
 ---
- 
-### 💻 Safety Legislation Large Language Model (LLM)/Agent Integrity and Transparency Act (LAITSA)
+### 💻 Safety Legislation
+
+### 💻 Safety Legislation  (AIPS-D)
+AI Product Safety and Disclosure Act
+
+## 💻 Introductory Documents\
+AIPS-D Core Draft 3.0 (grew from LAIPSA)
+
+## 💻 BILL Documents
+## 💻 Annex A
+## 💻 Annex B
+## 💻 Annex C 
+
+
+
+### 💻 Safety Legislation  (LAITSA)
+
 ## 💻 Introductory Documents
 *   [LAITSA Introductory Brief 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.3)
 *   [LAITSA Introductory Brief 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.2)
