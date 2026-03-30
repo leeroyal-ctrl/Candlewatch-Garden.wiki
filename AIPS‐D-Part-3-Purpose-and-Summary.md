@@ -32,8 +32,3 @@ AIPS-D is intended to fill that gap by establishing a tiered Federal product-saf
 For these reasons, Congress may determine that a national AI product-safety and disclosure law is necessary to support innovation, protect interstate commerce, reduce conflicting State burdens, and establish a workable Federal baseline for accountability in the deployment of AI products.
 
 ---
-
-If you want, I can now do **Part 4 in the same revised style**:
-- shorter
-- EO-aligned
-- focused on Commerce Clause, preemption logic, and anti-censorship framing.
