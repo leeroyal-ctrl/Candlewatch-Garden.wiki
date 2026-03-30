@@ -1,4 +1,4 @@
-# ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND DISCLOSURE ACT (AIPS-D) v3.0 — PART 1
+# ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND DISCLOSURE ACT (AIPS-D) v3.1 — PART 1
 
 *To establish Federal product safety, manufacturer licensing, disclosure, hazard classification, adverse event reporting, corrective action, and recall requirements for certain artificial intelligence products introduced into interstate commerce, and for other purposes.*
 
