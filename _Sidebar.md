@@ -10,7 +10,8 @@
 
 ##  Introductory Documents
 
-*   [AIPS-D Core Draft 3.0 Part 1 The Bill ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-1)
+
+*   [AIPS-D Core Draft 3.1 Part 1 The Bill ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-DISCLOSURE-ACT-(AIPS%E2%80%90D)-v3.1-%E2%80%94-PART-1)
 *   [AIPS-D Core Draft 3.0 Part 2 Section by Section Analysis ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.0-Part-2-Section-by-Section)
 *   [AIPS-D Core Draft 3.0 Part 3 Purpose and Summary](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-3-Purpose-and-Summary)
 *   [AIPS-D Core Draft 3.0 Part 4 Constitutional Authority](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.0-Part-4)
