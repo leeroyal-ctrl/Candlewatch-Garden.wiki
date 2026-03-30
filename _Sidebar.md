@@ -10,7 +10,8 @@
 AI Product Safety and Disclosure Act
 
 ## 💻 Introductory Documents\
-AIPS-D Core Draft 3.0 (grew from LAIPSA)
+
+*   [AIPS-D Core Draft 3.0][(https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.3)
 
 ## 💻 BILL Documents
 ## 💻 Annex A
