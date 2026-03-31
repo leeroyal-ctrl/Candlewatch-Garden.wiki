@@ -11,7 +11,7 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 
 ### (AIPS-D) AI Product Safety and Disclosure Act
 
-##  Introductory Documents
+##  Core Documents
 
 *   [AIPS-D Core Draft 3.1 Part 1 The Bill ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-DISCLOSURE-ACT-(AIPS%E2%80%90D)-v3.1-%E2%80%94-PART-1)
      *   [AIPS-D 3.1 Part 1 Section by Section Analysis ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-2-Section-by-Section)
@@ -20,7 +20,6 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 *   [AIPS-D Core Draft 3.1 Part 4 Constitutional Authority](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-4)
 *   [AIPS-D Core Draft 3.1 Part 5 Sponsor cover letter 3.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Cover-letter--3.0)
 
-## BILL Documents
 ## Annex A
 *   [AIPS-D Annex A 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Annex-A-3.1-PROHIBITED-OPERATIONAL-CHARACTERISTICS-SCHEDULE)
     *   [AIPS-D Annex A 3.1 Section by Section Analysis](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-v-3.1-Annex-C-Section%E2%80%90by%E2%80%90Section-Explanation)
@@ -61,11 +60,12 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 *   [LAITSA 2.1 Section by Section Analysis 2.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/SECTION%E2%80%90BY%E2%80%90SECTION-ANALYSIS-2.1)
 *   [LAITSA 2.3 Annex A Section by Section Analysis FOR VS 2.1 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
 
+------
 ##  Working prompts
 *   [legislation working prompt 1 NOT Civil rights language](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Rewrite-Prompt-1-legislation)
 *   [legislation working prompt 2: FORGE](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Prompt-2:-Introducing-FORGE-concept-to-the-LAITSA)
 
----
+------
 ### 🗺️ Tools
  
 ## DARA Project: Has Been moved out of IGT Repo into a private Repository: DARA FSS
@@ -81,7 +81,8 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 *   [Dara 1A Next Steps 1](Dara-Next-Steps-1A)
 *   [Dara 1A Next Steps 2](Dara-1A-Worksheet-2)
 *   [Dara 1A Next Steps 3](Dara-1A-Next-steps-3)
----  
+
+------ 
 #  Good News DataSet Project
 *   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
 *   [Groups doing this work 1.0](Groups-Doing--Good-News-Work)
@@ -90,7 +91,7 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 *   [Humanist belief in a Religion context](Humanism-as-a-Religion-Compared-to-Christianity) 
 *   [Humanist belief in a Religion context](Narcissist-Humanist-Religion-Vs-Christianity) 
 
----
+------
 
 #  DAAD Project
 
@@ -104,13 +105,13 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 *   [An Enterprise Coherence Engine for Multi‐Agent AI Ecosystems](DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems)
 *   [Aligning Enterprise AI Agents to your KPIs Executive Summary 1.1a](Aligning-Enterprise--AI-Agents-to-your-KPIs-1.1)
 *   [Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b](Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b)
-
+------
 
 ### 💻 Initiatives
 ## Github Repositories
 ## Substack
 ## X 
-
+------
 ## Research 
 --- 
 ### Early working papers
