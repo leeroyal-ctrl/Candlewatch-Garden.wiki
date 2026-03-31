@@ -32,7 +32,7 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 
 ## Annex C 
  *   [AIPS-D Annex C 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-V3.1-Annex-C-Implementation-Phase%E2%80%90In-Schedule)
-    *   [AIPS-D Annex C Section by Section Analysis 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-vs-3.1-Annex-B-%E2%80%94-Product-Hazard-Classification-Thresholds-Section-by-Section-Analysid)
+     *   [AIPS-D Annex C Section by Section Analysis 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-vs-3.1-Annex-B-%E2%80%94-Product-Hazard-Classification-Thresholds-Section-by-Section-Analysid)
 --
 
 ### (LAITSA)
