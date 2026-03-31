@@ -1,4 +1,4 @@
-### 🏛️ The Iron Giant Theorem 
+### 🏛️  [[The Iron Gian Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
 
 The Human Writes:
 
