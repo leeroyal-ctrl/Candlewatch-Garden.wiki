@@ -1,9 +1,35 @@
-### **The Iron Giant Theorem & The DARA Project**
+### **The Iron Giant Theorem 
 
 #### **Project Overview: The Iron Giant Theorem**
-The Iron Giant Theorem is a project nursery built on two primary pillars:
+The Iron Giant Theorem is a project Garden planting Artificial Intelligence ideas. Ideas grow into seeds, seeds into theoretical projects, and Theoretical Projects may grow into productive Projects. We have three Garden plots here: Initiatives, Tools, and Regulatory
 
-1. **The Intent Pillar:** Because Artificial Intelligence is built by humans, it inherently reflects human intent, whether benevolent or malicious. The theorem acts as a "seed nursery" for tools, methods, and protocols designed to defend humanity against accidental or deliberate AI harm. \
+A. Initiatives are aimed at crystalizing concepts and ideas that Further AI safety. It can be idea communication systems, like blogs, forums, meetings discussions, spaces, educational resources, even movements
+B. Tools are aimed at creating tools that make AI safer. technical solutions to identified problems or challenges.
+C. Legislation is aimed at shaping environments for Safety
+
+All three p-lots are placed in such a way that they Cross pollinate each other
+
+## A. Initiatives to date
+* Iron Giant Theorem git hub
+* X and sub stack accounts
+## B. Tools to date:
+*CandleWatch Group
+* DAAD
+* DARA
+* DARR FSS
+* DARA Forge
+* DAAD Seige
+* DAAD Sentinel
+
+## C. Legislation
+* LAITAS LLM and Agent Integrity and Transparency Act  -regulates AI like its a human
+* AIPS-D  Artificial Intelligence Product Safety and Disclosure Act regulates AI like a product 
+
+Iron Giant THeorem
+A. Legislation to DAte
+Iron Giant THeorem
+
+1. **The Intent Pillar:** Because Artificial Intelligence is built by humans, it inherently reflects human intent, whether benevolent or malicious. The theorem acts as a "seed nursery" for tools, methods, and protocols designed to defend humans against accidental or deliberate AI harm. One of the Garden plots that emerged was legislation, working along side the tools.
 
 2. **The Regulatory Pillar:** Because Artificial Intelligence has already become pervasive and deeply integrated in Human activity, A regulatory process is needed that serves to preserve Human values and a just peace, equips free market enterprise innovation and competitiveness
 
