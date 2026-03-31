@@ -15,18 +15,18 @@ All three p-lots are placed in such a way that they Cross pollinate each other
 ## A. Initiatives to date
 * Iron Giant Theorem git hub
 * X and sub stack accounts
+
 ## B. Tools to date:
-*CandleWatch Group
-* DAAD
-* DARA
-* DARR FSS
-* DARA Forge
-* DAAD Seige
+* DAAD (HOLD)
+* DARA(HOLD)
+* DARR FSS(HOLD)
+* DARA Forge (Wait)
+* DAAD Siege
 * DAAD Sentinel
 
 ## C. Governance
-* LAITAS LLM and Agent Integrity and Transparency Act  -regulates AI like its a human
-* AIPS-D  Artificial Intelligence Product Safety and Disclosure Act regulates AI like a product 
+* LAITAS LLM and Agent Integrity and Transparency Act  -regulates AI like its a human (HOLD)
+* AIPS-D  Artificial Intelligence Product Safety and Disclosure Act regulates AI like a product (Active)
 
 Iron Giant THeorem
 A. Legislation to DAte
