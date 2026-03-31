@@ -13,10 +13,9 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 
 ##  Introductory Documents
 
-
-*   [AIPS-D Core Draft 3.1 Part 1 The Bill ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-2-Section-by-Section)
-     *   [AIPS-D Core Draft 3.0 Part 1 The Bill ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-DISCLOSURE-ACT-(AIPS%E2%80%90D)-v3.1-%E2%80%94-PART-1)
-*   [AIPS-D 3.1 Part 2 Section by Section Analysis ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.0-Part-2-Section-by-Section)
+*   [AIPS-D Core Draft 3.1 Part 1 The Bill ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-DISCLOSURE-ACT-(AIPS%E2%80%90D)-v3.1-%E2%80%94-PART-1)
+     *   [AIPS-D 3.1 Part 1 Section by Section Analysis ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-2-Section-by-Section)
+     *   [AIPS-D 3.1 Part 1.2 Section by Section Analysis ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.0-Part-2-Section-by-Section)
 *   [AIPS-D 3.1 Part 3 Purpose and Summary](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-3-Purpose-and-Summary)
 *   [AIPS-D Core Draft 3.1 Part 4 Constitutional Authority](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-4)
 *   [AIPS-D Core Draft 3.1 Part 5 Sponsor cover letter 3.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Cover-letter--3.0)
@@ -24,10 +23,12 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 ## BILL Documents
 ## Annex A
 *   [AIPS-D Annex A 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Annex-A-3.1-PROHIBITED-OPERATIONAL-CHARACTERISTICS-SCHEDULE)
-*   [AIPS-D Annex A 3.1 Section by Section Analysis](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-v3.1-Annex-A-Section-by-Section-Analysis)
+    *   [AIPS-D Annex A 3.1 Section by Section Analysis](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-v3.1-Annex-A-Section-by-Section-Analysis)
 
 
 ## Annex B
+*   [AIPS-D Annex B 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS-%E2%80%90D-v.3.1-Annex-B--Product-Hazard-Classification-Thresholds)
+*   [AIPS-D Annex B Section by Section Analysis 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS-%E2%80%90D-v.3.1-Annex-B--Product-Hazard-Classification-Thresholds)
 ## Annex C 
  
 --
