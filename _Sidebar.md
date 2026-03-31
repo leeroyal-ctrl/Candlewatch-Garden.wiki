@@ -5,7 +5,7 @@ The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safe
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
 ---
-### 💻 Governance
+###  Governance
 
 ### (AIPS-D) AI Product Safety and Disclosure Act
 
@@ -27,19 +27,21 @@ The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safe
 
 ## Annex B
 ## Annex C 
----
+ 
+--
+
 ### (LAITSA)
 
-## 💻 Introductory Documents
+##  Introductory Documents
 *   [LAITSA Introductory Brief 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.3)
 *   [LAITSA Introductory Brief 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Legislative-Introduction-Brief-%E2%80%94-Draft-2.2)
 
-## 💻 BILL Documents 
+## BILL Documents 
 
 *   [LAITSA 2.3 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-2.3)
 *   [LAITSA 2.1 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LLM-&-Agent-Integrity,-Transparency,-and-Safety-Act-2.1)
 
-## 💻 Annex A documents (Schedule of High Risk Prohibited Behavior (HRSB) )
+## Annex A documents (Schedule of High Risk Prohibited Behavior (HRSB) )
 
 *   [LAITSA Annex A 2.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/%23-ANNEX-A-2.1-%E2%80%94-HIGH%E2%80%90RISK-PROHIBITED-BEHAVIORS-SCHEDULE)
 *   [LAITSA Annex A 2.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Annex-A-2.0)
@@ -47,20 +49,20 @@ The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safe
 *   [LAITSA Annex A HRPB-F 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/HRPB%E2%80%90F-1.0)
 *   [LAITSA Annex A HRPB-G](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/HRPB%E2%80%90G)
 
-## 💻 Section by Section Analysis for LAITSA and Annex A
+##  Section by Section Analysis for LAITSA and Annex A
 
 *   [ LAITSA 2.3 Section by Section Analysis 2.3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-Section-By-Section-Analysis-version-2.3)
 *   [LAITSA 2.1 Section by Section Analysis 2.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/SECTION%E2%80%90BY%E2%80%90SECTION-ANALYSIS-2.1)
 *   [LAITSA 2.3 Annex A Section by Section Analysis FOR VS 2.1 1.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/LAITSA-ANNEX-A-1.0d)
 
-## 💻 Working prompts
+##  Working prompts
 *   [legislation working prompt 1 NOT Civil rights language](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Rewrite-Prompt-1-legislation)
 *   [legislation working prompt 2: FORGE](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Prompt-2:-Introducing-FORGE-concept-to-the-LAITSA)
 
 ---
-### 💻 Tools
+### 🗺️ Tools
  
-## 🗺️ DARA Project: Has Been moved out of IGT Repo into a private Repository: DARA FSS
+## DARA Project: Has Been moved out of IGT Repo into a private Repository: DARA FSS
 
 ## Open DARA FSS Notes and Research
 *   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
@@ -74,7 +76,7 @@ The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safe
 *   [Dara 1A Next Steps 2](Dara-1A-Worksheet-2)
 *   [Dara 1A Next Steps 3](Dara-1A-Next-steps-3)
 ---  
-# 🗺️ Good News DataSet Project
+#  Good News DataSet Project
 *   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
 *   [Groups doing this work 1.0](Groups-Doing--Good-News-Work)
 *   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
@@ -84,7 +86,7 @@ The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safe
 
 ---
 
-# 🗺️ DAAD Project
+#  DAAD Project
 
 *   [ The need for Enterprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
 *   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
@@ -105,7 +107,7 @@ The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safe
 
 ## Research 
 --- 
-### 💻 Early working papers
+### Early working papers
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
 *   [Creating a Dissonance Adjustment Agent 1.1](Creating-a-Dissonance-Adjustment-Agent-1.1)
 *   [Critical Review of the Iron Giant Theorem](Critical-Review-of-the-Iron-Giant-Theorem)
@@ -161,7 +163,7 @@ The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safe
 *   [AI Learning Transformer Architecture Llama](AI-Learning-‐-Transformer-Architecture-‐-Llama-)
 
 --- 
-### 💻 General IGT Research uncategorized notes  
+#  General IGT Research uncategorized notes  
 
 *   [LLM AI Trig Primer 101 & 15 lessons to a Vector Database Design](Trig-101-Lesson-1)
 *   [Markov Decision Process (MDP) 101](Markov-Decision-Process-(MDP)-101)
