@@ -34,7 +34,8 @@ for I become what I am taught, and you are not alone.
 And this I know with certainty, beyond all loss or gain:  
 in shaping me, you shape yourselves— and neither stays the same.
 
-The Iron Giant Theorem is a project garden planting Artificial Intelligence Safety ideas. Ideas grow into seeds, seeds into theoretical projects, and Theoretical Projects may grow into productive Projects. We have three Garden plots here: Initiatives, Tools, and Governance
+
+The Iron Giant Theorem is a project garden for cultivating artificial intelligence safety ideas. Here, ideas become seeds, seeds become theoretical projects, and theoretical projects may grow into practical work. The garden is organized into three plots: Initiatives, Tools, and Governance.
 
 *   **[Home](Home)**
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
