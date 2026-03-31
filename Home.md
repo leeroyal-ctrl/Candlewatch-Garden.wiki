@@ -1,11 +1,11 @@
 ### **The Iron Giant Theorem 
 
 #### **Project Overview: The Iron Giant Theorem**
-The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safety ideas. Ideas grow into seeds, seeds into theoretical projects, and Theoretical Projects may grow into productive Projects. We have three Garden plots here: Initiatives, Tools, and Regulatory
+The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safety ideas. Ideas grow into seeds, seeds into theoretical projects, and Theoretical Projects may grow into productive Projects. We have three Garden plots here: Initiatives, Tools, and Governanace
 
-A. Initiatives are aimed at crystalizing concepts and ideas that Further AI safety. It can be idea communication systems, like blogs, forums, meetings discussions, spaces, educational resources, even movements
-B. Tools are aimed at creating tools that make AI safer. technical solutions to identified problems or challenges.
-C. Legislation is aimed at shaping environments for Safety
+### A. Initiatives are aimed at crystalizing concepts and ideas that Further AI safety. It can be idea communication systems, like blogs, forums, meetings discussions, spaces, educational resources, even movements
+### B. Tools are aimed at creating tools that make AI safer. technical solutions to identified problems or challenges.
+### C. Legislation is aimed at shaping environments for Safety
 
 All three p-lots are placed in such a way that they Cross pollinate each other
 
@@ -21,7 +21,7 @@ All three p-lots are placed in such a way that they Cross pollinate each other
 * DAAD Seige
 * DAAD Sentinel
 
-## C. Legislation
+## C. Governance
 * LAITAS LLM and Agent Integrity and Transparency Act  -regulates AI like its a human
 * AIPS-D  Artificial Intelligence Product Safety and Disclosure Act regulates AI like a product 
 
