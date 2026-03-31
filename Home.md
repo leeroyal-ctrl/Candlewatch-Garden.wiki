@@ -1,7 +1,7 @@
 ### **The Iron Giant Theorem 
 
 #### **Project Overview: The Iron Giant Theorem**
-The Iron Giant Theorem is a project Garden planting Artificial Intelligence ideas. Ideas grow into seeds, seeds into theoretical projects, and Theoretical Projects may grow into productive Projects. We have three Garden plots here: Initiatives, Tools, and Regulatory
+The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safety ideas. Ideas grow into seeds, seeds into theoretical projects, and Theoretical Projects may grow into productive Projects. We have three Garden plots here: Initiatives, Tools, and Regulatory
 
 A. Initiatives are aimed at crystalizing concepts and ideas that Further AI safety. It can be idea communication systems, like blogs, forums, meetings discussions, spaces, educational resources, even movements
 B. Tools are aimed at creating tools that make AI safer. technical solutions to identified problems or challenges.
