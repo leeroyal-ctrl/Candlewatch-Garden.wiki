@@ -20,6 +20,7 @@
 
 ## BILL Documents
 ## Annex A
+*   [AIPS-D Core Draft 3.1 Part 5 Sponsor cover letter 3.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Annex-A-3.1-PROHIBITED-OPERATIONAL-CHARACTERISTICS-SCHEDULE)
 ## Annex B
 ## Annex C 
 ---
