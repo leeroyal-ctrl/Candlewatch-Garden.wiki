@@ -1,10 +1,11 @@
-### 🏛️ The Iron Giant Theorem Projects
+### 🏛️ The Iron Giant Theorem 
+The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safety ideas. Ideas grow into seeds, seeds into theoretical projects, and Theoretical Projects may grow into productive Projects. We have three Garden plots here: Initiatives, Tools, and Governance
 
 *   **[Home](Home)**
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
 ---
-### 💻 Safety Legislation
+### 💻 Governance
 
 ### (AIPS-D) AI Product Safety and Disclosure Act
 
@@ -57,7 +58,8 @@
 *   [legislation working prompt 2: FORGE](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Prompt-2:-Introducing-FORGE-concept-to-the-LAITSA)
 
 ---
-
+### 💻 Tools
+ 
 ## 🗺️ DARA Project: Has Been moved out of IGT Repo into its own private Rep: DARA FSS
 
 ## DARA FSS Research
@@ -94,6 +96,14 @@
 *   [An Enterprise Coherence Engine for Multi‐Agent AI Ecosystems](DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems)
 *   [Aligning Enterprise AI Agents to your KPIs Executive Summary 1.1a](Aligning-Enterprise--AI-Agents-to-your-KPIs-1.1)
 *   [Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b](Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b)
+
+
+### 💻 Initiatives
+## Github Repositories
+## Substack
+## X 
+
+## Research 
 --- 
 ### 💻 Early working papers
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
@@ -112,7 +122,7 @@
 
 *   [ AI Safety to a 5 Year Old ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AI-safety-to-a-5-year-old)
  
-### 💻 AI Alignment Drift Research
+# 💻 AI Alignment Drift Research
 *   [ Drift Research 101](Research-on--LLM-Drift)
 *   [Governance Rules by LLM](Governance-for-the-major-LLMS‐-How-they-do-it)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
@@ -135,12 +145,8 @@
 *   [Data Safe AI is Rare](Data-Safe-AI-is-Rare)
 *   [IT Safety Wrappers for Employee Prompts](IT-Safety-Wrappers-for-Employee-Prompts)
 
-
-
-
-
 ---
-### 🧠 Early IGT t model research
+# Early IGT t model research
 
 *   [1. Introduction to the Theory](1.-Introduction-to-the-Theory)
 *   [2. The Mathematical Framework](2.-The-Mathematical-Framework)
@@ -150,7 +156,7 @@
     *   [Affective Rulebook Model (ARBM)](Affective-Rulebook-Model-(ARBM))
     *   [Affective Worldview Model-(AWM) (ARBM)](Affective-Worldview-Model-(AWM))
 ---
-### 💻 AI Learning Models
+# AI Learning Models
 
 *   [AI Learning Transformer Architecture Llama](AI-Learning-‐-Transformer-Architecture-‐-Llama-)
 
