@@ -60,9 +60,9 @@ The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safe
 ---
 ### 💻 Tools
  
-## 🗺️ DARA Project: Has Been moved out of IGT Repo into its own private Rep: DARA FSS
+## 🗺️ DARA Project: Has Been moved out of IGT Repo into a private Repository: DARA FSS
 
-## DARA FSS Research
+## Open DARA FSS Notes and Research
 *   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
 *   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
 *   [Dara 1A POC Tier 2 Mechanism Questions](Drara1-1A-POC-Tier-2-Research-Questions-‐-Mechanism)
