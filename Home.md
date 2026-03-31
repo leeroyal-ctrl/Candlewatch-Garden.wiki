@@ -7,7 +7,8 @@ The Iron Giant Theorem is a project Garden planting Artificial Intelligence Safe
 are aimed at crystalizing concepts and ideas that Further AI safety. It can be idea communication systems, like blogs, forums, meetings discussions, spaces, educational resources, even movements
 ### B. Tools 
 are aimed at creating tools that make AI safer. technical solutions to identified problems or challenges.
-### C. Governance is aimed at shaping environments for Safety
+### C. Governance 
+is aimed at shaping environments for Safe human AI interaction
 
 All three p-lots are placed in such a way that they Cross pollinate each other
 
