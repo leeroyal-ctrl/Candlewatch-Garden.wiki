@@ -74,6 +74,16 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 *   [3 Tier system comments Qwen3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Self%E2%80%90Assessment-Report-3-Tier-System-recommendations--QWEN-3)
 
 ------
+
+### 🗺️ 🏛️ Initiatives
+
+## FORGE Framework : FORGE is a technical classification framework for AI systems that became an Annex to the AIPS-D legislation. It applies existing product safety principles to AI by classifying two things separately — the model (by the AI developer) and the deployment (by the AI deployer) — and assigning obligations proportionate to risk
+
+*   [FORGE Framework 2.0 ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/NIST-Cover-Letter-2.0)
+*   [NIST Review Request 2.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/NIST-Cover-Letter-2.0)
+
+
+
 ### 🗺️ 🏛️ Tools
  
 ## DARA Project: Has Been moved out of IGT Repo into a private Repository: DARA FSS
