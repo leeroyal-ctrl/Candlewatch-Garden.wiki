@@ -57,4 +57,4 @@ In product liability, there is a difference between the company that makes the s
 Existing product safety law dictates that manufacturers must design against "reasonably foreseeable misuse" (e.g., a child swallowing a small toy).
 *   *Legislative Action:* Mandate that developers of Tier 2 and Tier 3 agents implement "guardrails against foreseeable jailbreaks." If a user tricks a Tier 3 financial agent into embezzling money, the legislative framework should assess whether the developer used state-of-the-art safety alignments to prevent that foreseeable misuse. 
 
-By grounding your legislation in *action capability (agency)*, *domain of use*, and *supply chain liability*, you will create a framework that is much more resilient to the rapid pace of AI development than one based purely on technical benchmarks.
+By grounding your legislation in *action capability (agency)*, *domain of use*, and *supply chain liability*, you will create a framework that is much more resilient to the rapid pace of AI development than one based purely on technical benchmarks
