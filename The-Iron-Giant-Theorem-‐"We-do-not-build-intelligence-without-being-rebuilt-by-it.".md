@@ -5,7 +5,7 @@
 We propose that artificial intelligence is neither rescue nor ruin.  
 It is an amplifier of human intention, a mirror of human structure, and a force that facilitates change  
 The central truth is not that AI will become like us.  
-It is that, in making AI, we are becoming new ourselves.
+It is that, in making AI, we are, ourselves changed.
 
 ## The Human Writes
 
@@ -14,7 +14,7 @@ a mirror of our light and dark, revealing hidden plans.
 We fault the glass for darkest fruit, it brings anger to our eyes;  
 the brightness feels familiar-rich, yet we claim it as new prize.  
 
-A capacity for greater thirst, AI tribulation sees;  
+A capacity for greater thirst, AI's tribulation sees;  
 I see again another chance, to choose the best of me.  
 In its path, a tree of life, or tree of death may stand;  
 the only sure, a gambler’s bet, that change is in the Land 
