@@ -7,7 +7,7 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
 ---
-###  Governance
+###  🏛️Governance
 
 ### (AIPS-D) AI Product Safety and Disclosure Act
 
@@ -66,7 +66,7 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 *   [legislation working prompt 2: FORGE](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Prompt-2:-Introducing-FORGE-concept-to-the-LAITSA)
 
 ------
-### 🗺️ Tools
+### 🗺️ 🏛️ Tools
  
 ## DARA Project: Has Been moved out of IGT Repo into a private Repository: DARA FSS
 
@@ -107,7 +107,7 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 *   [Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b](Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b)
 ------
 
-### 💻 Initiatives
+### 🏛️ Initiatives
 ## Github Repositories
 ## Substack
 ## X 
