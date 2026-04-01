@@ -71,7 +71,7 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 ------
 ##  Legislative Feedback
 *   [3 Tier system comments Gemini 3.1 Pro](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Gemini-3.1-Pro-3-Tier-System-recommendations)
-
+*   [3 Tier system comments Qwen3](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Self%E2%80%90Assessment-Report-3-Tier-System-recommendations--QWEN-3)
 
 ------
 ### 🗺️ 🏛️ Tools
