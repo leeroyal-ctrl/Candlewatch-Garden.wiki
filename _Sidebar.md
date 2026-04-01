@@ -66,7 +66,7 @@ The Iron Giant Theorem is a project garden for cultivating artificial intelligen
 
 *   [legislation working prompt 1 NOT Civil rights language](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Rewrite-Prompt-1-legislation)
 *   [legislation working prompt 2: FORGE](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Prompt-2:-Introducing-FORGE-concept-to-the-LAITSA)
-*   [legislation working prompt 3 Tier system Diagnosis l.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Self%E2%80%90Assessment-Prompt-for-AI-Classification-System:-1.0)
+*   [legislation working prompt 3 Tier system Diagnosis l.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Self%E2%80%90Assessment-Prompt-for-AI-Classification-System:-1.1)
 
 ------
 ##  Legislative Feedback
