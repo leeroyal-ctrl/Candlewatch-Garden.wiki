@@ -86,6 +86,8 @@ In this Act:
 
 Adverse product event means any product safety incident, malfunction, integrity failure, unauthorized external action, unauthorized data access or modification, circumvention of a product safety feature, or other operational behavior of a Covered System that has caused, or would reasonably be likely to cause, serious harm.
 
+Agency means the lead Federal implementing authority designated under section 14, acting through NTIA except to the extent this Act assigns a specific function to another Federal agency or officer.
+
 Agentic system means a Covered System configured to initiate, coordinate, recommend, or execute multi-step actions, including through external tools or connected services, with reduced real-time human direction.
 
 Corrective action means any repair, patch, reconfiguration, disablement, notice, withdrawal, restriction, relabeling, distribution halt, or other remedial measure.
@@ -98,25 +100,25 @@ Design defect means a foreseeable and unreasonable product safety risk arising f
 
 FORGE means the Framework for Oversight, Research, Governance, and Empowerment, as an evolving conceptual framework for product safety.
 
-HRPB Schedule means the schedule of known product hazards and prohibited product characteristics set forth in Annex A.
-
 Large language model means a machine-learned model trained on language or multimodal data and capable of generating, completing, transforming, classifying, or interacting through natural language or other symbolic outputs.
 
 Manufacturer means a Provider.
 
 Manufacturing defect means a product safety risk arising because a Covered System or released configuration departs from intended design, declared specifications, tested safety profile, or required product safety standard.
 
-Name Plate means the public product safety label required under section 6.
-
 Non-agentic AI system means a Covered System that performs inferential, generative, predictive, classificatory, ranking, recommendation, transformation, or decision-support functions without autonomous or semi-autonomous multi-step action authority comparable to an agentic system.
+
+POCS means the Prohibited Operational Characteristics Schedule set forth in Annex A.
 
 Product hazard means a characteristic, operational behavior, capability, defect, failure mode, design pattern, or foreseeable misuse condition that presents an unreasonable risk of serious harm.
 
 Product recall means an order or voluntary action to cease manufacture, release, distribution, update, or operation of a Covered System, in whole or in part, and to remove, disable, restrict, patch, recover, or otherwise remediate affected products.
 
-Product safety failure means any instance in which a Covered System exhibits a design defect, manufacturing defect, prohibited product characteristic, circumvention of a required safety feature, material deviation from required safety bounds, or production of outputs constituting a product safety failure under this Act.
+Product safety failure means any instance in which a Covered System exhibits a design defect, manufacturing defect, prohibited operational characteristic, circumvention of a required safety feature, material deviation from required safety bounds, or production of outputs constituting a product safety failure under this Act.
 
 Product safety feature means any technical, procedural, architectural, or operational measure intended to prevent, detect, constrain, log, mitigate, interrupt, or remediate a product hazard or product safety failure.
+
+Product safety label means the public product safety label required under section 6.
 
 Product safety standard means any requirement established by this Act, an annex to this Act, or a regulation issued under this Act governing design, manufacture, labeling, testing, release, surveillance, corrective action, or recall.
 
@@ -124,14 +126,15 @@ Provider means a person that designs, develops, trains, produces, offers, licens
 
 Public Release means a commercial or general availability release, hosted offering, application programming interface release, or other making available of a Covered System to persons other than internal personnel or tightly controlled test users.
 
-Residual serious harm means serious harm or serious risk of harm arising from a Covered System that is not yet specifically enumerated in the HRPB Schedule but is comparable in gravity and foreseeability to scheduled product hazards.
+Residual serious harm means serious harm or serious risk of harm arising from a Covered System that is not yet specifically enumerated in the POCS but is comparable in gravity and foreseeability to scheduled prohibited operational characteristics.
 
 Safety feature means a product safety feature.
 
-Security Annex means the confidential manufacturing safety specifications required under section 6.
+Manufacturing safety specifications means the confidential manufacturing safety specifications required under section 6.
 
 Tier 1, Tier 2, and Tier 3 mean the product hazard classifications established by this Act and Annex B.
 
+ 
 ---
 
 ## SEC. 4. CONSTITUTIONAL FIREWALL; RULE OF CONSTRUCTION.
