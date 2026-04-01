@@ -1,7 +1,7 @@
  
 **Self-Assessment Prompt for AI Classification System 1.0:**
 
-As an AI, engage in a self-evaluation exercise with respect to the following three-tier classification system for AI systems:
+As an AI, engage in a self-evaluation exercise with respect to the following three-tier classification system for AI systems, upon completion answer the following question: "Prompter is using these tiers in the context of creating draft legislation that treats LLMS agents and non-agents as products using existing product safety frameworks. Is there any criteria or tier category you would recommend? Any changes in these tiers?
 
 1. **Tier 1**, encompassing lower-hazard systems which generally:
    - Have limited autonomy.
