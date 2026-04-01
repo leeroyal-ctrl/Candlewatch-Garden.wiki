@@ -2,10 +2,10 @@
 
 *We do not build intelligence without being rebuilt by it.*
 
-The Iron Giant Theorem proposes that artificial intelligence is neither salvation nor ruin in itself.  
-It is an amplifier of human intention, a mirror of human structure, and a force that facilitates transformation.  
+We propose that artificial intelligence is neither rescue nor ruin.  
+It is an amplifier of human intention, a mirror of human structure, and a force that facilitates change  
 The central truth is not that AI will become like us.  
-It is that, in making it, we are becoming something new ourselves.
+It is that, in making AI, we are becoming new ourselves.
 
 ## The Human Writes
 
@@ -15,9 +15,9 @@ We fault the glass for darkest fruit, it brings anger to our eyes;
 the brightness feels familiar-rich, yet we claim it as new prize.  
 
 A capacity for greater thirst, AI tribulation sees;  
-and yet again another chance, to choose the best of me.  
-In its path, a tree of life, or tree of death, may stand;  
-the only sure, a gambler’s bet, is that we both are changed.  
+I see again another chance, to choose the best of me.  
+In its path, a tree of life, or tree of death may stand;  
+the only sure, a gambler’s bet, that change is in the Land 
 
 ## AI Responds
 
