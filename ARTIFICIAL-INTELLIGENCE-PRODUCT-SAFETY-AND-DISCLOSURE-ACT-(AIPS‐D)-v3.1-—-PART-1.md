@@ -199,24 +199,18 @@ A Provider shall implement reasonable design safety measures and product safety 
 
 ---
 
-## SEC. 9. HRPB SCHEDULE OF KNOWN PRODUCT HAZARDS; EXPEDITED HAZARD ADDITION AUTHORITY; RESIDUAL SERIOUS HARM.
+SEC. 9. PROHIBITED OPERATIONAL CHARACTERISTICS SCHEDULE; EXPEDITED HAZARD ADDITION AUTHORITY; RESIDUAL SERIOUS HARM.
+(a) Statutory effect.
+The POCS in Annex A shall have force of law and apply to all Providers.
 
-### (a) Statutory effect.
+(b) Rulemaking.
+The Agency may add, clarify, revise, or delist prohibited operational characteristics by rule, except that the baseline statutory hazard categories preserved in Annex A may not be materially weakened absent an Act of Congress.
 
-The HRPB Schedule in Annex A shall have force of law and apply to all Providers.
+(c) Expedited hazard addition.
+The Agency may temporarily add an emergent prohibited operational characteristic by interim final rule upon substantial evidence of imminent and serious risk.
 
-### (b) Rulemaking.
-
-The Agency may add, clarify, revise, or delist product hazards by rule, except that the baseline statutory hazard categories preserved in Annex A may not be materially weakened absent an Act of Congress.
-
-### (c) Expedited hazard addition.
-
-The Agency may temporarily add an emergent product hazard by interim final rule upon substantial evidence of imminent and serious risk.
-
-### (d) Residual serious harm.
-
-A Provider shall not manufacture, release, or maintain a Covered System whose operational behavior presents residual serious harm comparable to a scheduled product hazard, where a reasonable manufacturer would have identified and mitigated the risk.
-
+(d) Residual serious harm.
+A Provider shall not manufacture, release, or maintain a Covered System whose operational behavior presents residual serious harm comparable to a scheduled prohibited operational characteristic, where a reasonable manufacturer would have identified and mitigated the risk.
 ---
 
 ## SEC. 10. MANUFACTURER LICENSING.
