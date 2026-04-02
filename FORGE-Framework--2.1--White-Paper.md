@@ -1,6 +1,7 @@
 
-
-# DOCUMENT 2: THE FORGE FRAMEWORK — WHITE PAPER
+# DOCUMENT 2.1: THE FORGE FRAMEWORK — WHITE PAPER
+*Version 2.1 — Working Draft for Technical Review*
+*Prepared by Eugene S. Royal Jr.*
 
 ---
 
@@ -9,16 +10,11 @@
 
 ### A Product Safety Approach to AI Classification
 
----
-
-*Version 2.0 — Working Draft for Technical Review*
-*Prepared by Eugene Royal*
-
----
+Imagine an AI brain as an app on an offline phone: it can chat but remains trapped in isolation. Giving it internet access empowers it, though it’s still confined to your device. Next, you attach it to a robot dog on a leash, allowing it to move while you maintain control. Then you place the brain in a human like robot, but you still have a leash. Finally, you unleash that robot to roam autonomously. Using the FORGE framework, we distinguish between the AI "brain" and its "deployment," creating a clear system that applies proven safety laws to regulate AI's evolution without stifling innovation—ensuring that as capability grows, so does our ability to manage risk.
 
 ## 1. EXECUTIVE SUMMARY
 
-FORGE is a technical classification framework for AI systems designed to serve as the annex to product safety legislation. It applies existing product safety principles to AI by classifying two things separately — the **model** (by the developer) and the **deployment** (by the deployer) — and assigning obligations proportionate to risk.
+FORGE is a technical classification framework developed for AI systems, conceived of to serve as an annex to AI product safety legislation. It applies proven and widely accepted product safety principles to AI by classifying two things separately — the AI **model** (by the developer) and the **deployment** (by the deployer) — and assigning obligations proportionate to risk. In this version it is designed to introduce it to the National Institute of Standards and Technology for a preliminary opinion of whether it is useful as a measurable registration and standard. WE hope to incorporate your comments into the framework.
 
 Deployments are classified into five tiers (0–4) using a binary yes/no decision tree that any deployer can self-administer. The tiers are distinguished by a single governing variable: **the degree of autonomous action capability and the presence or absence of meaningful human oversight.**
 
@@ -30,7 +26,7 @@ The framework envisions NIST as the body responsible for developing detailed reg
 
 ## 2. THE PROBLEM
 
-AI systems built on the same foundational model can be deployed as a harmless writing assistant or as an autonomous agent managing critical infrastructure. Current law doesn't distinguish between them. Product safety law — which already governs everything from toasters to automobiles — provides a proven framework for risk-based classification. FORGE applies that logic to AI: classify the product by what it can do and how much human control exists, then match obligations to risk.
+AI systems built on the same foundational model can be deployed as a harmless writing assistant or as an autonomous agent managing critical infrastructure. Current law doesn't distinguish between them. Product safety law, which already governs everything from toasters to automobiles, provides a proven framework for risk-based classification. FORGE applies that logic to AI: classify the product by what it can do and how much human control exists, then match obligations to risk.
 
 ---
 
@@ -114,7 +110,7 @@ Every AI deployment is classified into one of five tiers based on a **yes/no dec
 
 ### TIER 0 — DE MINIMIS
 
-**In one sentence:** AI that classifies, filters, or predicts — but doesn't generate novel content or make consequential decisions about people.
+**In one sentence:** AI that classifies, filters, or predicts — but doesn't generate true novel content or make consequential decisions about people.
 
 **Examples:** Spam filters. Basic autocomplete. Basic recommendation engines. Simple robotic vacuums.
 
@@ -242,7 +238,6 @@ Does the system use learned AI model parameters?
                 • Have uncharacterized novel capabilities
                 ├── NONE of these → TIER 3
                 └── ANY of these → TIER 4
-```
 
 ---
 
@@ -260,7 +255,7 @@ A system does not generate novel content merely because it selects, ranks, or re
 
 ---
 
-## 8. PHYSICAL SYSTEMS: THE EMBODIED AI TREE
+## 8. PHYSICAL SYSTEMS (dog and robot): THE EMBODIED AI TREE
 
 ```
 Can it cause serious physical injury or death?
@@ -275,8 +270,6 @@ Can it cause serious physical injury or death?
         ├── NO → E-SIGNIFICANT → Tier 3 minimum
         └── YES → E-CRITICAL → Tier 4 minimum
 ```
-
----
 
 ## 9. DEPLOYMENT MUTABILITY
 
@@ -370,7 +363,7 @@ Where a product incorporates multiple AI components with different tier classifi
 
 ### Transition for Existing Products
 
-AI systems deployed prior to the operative date of this Act are grandfathered from registration requirements until the deployer modifies, updates, or adds AI capabilities to the system, at which point the system shall be registered and classified as a new deployment under this Act; provided that all AI systems, regardless of modification, shall be registered no later than 48 months after the operative date; and provided further that Tier 0 systems are exempt from registration at all times, subject only to labeling requirements and existing applicable law.
+AI systems deployed prior to the operative date of (Approved legislation) are grandfathered from registration requirements until the deployer modifies, updates, or adds AI capabilities to the system, at which point the system shall be registered and classified as a new deployment under this Act; provided that all AI systems, regardless of modification, shall be registered no later than 48 months after the operative date; and provided further that Tier 0 systems are exempt from registration at all times, subject only to labeling requirements and existing applicable law.
 
 ---
 
@@ -380,7 +373,7 @@ AI systems deployed prior to the operative date of this Act are grandfathered fr
 
 **How models are classified:** Four objective facts — Type, Safety Status, Scale, Distribution.
 
-**How deployments are classified:** A yes/no decision tree producing a tier from 0 to 4. Attested through signed deployer affidavit.
+**How deployments are classified:** A yes/no decision tree producing a tier from 0 to 4. **Attested through signed deployer affidavit.**
 
 **What the tiers mean:**
 
@@ -408,6 +401,16 @@ AI systems deployed prior to the operative date of this Act are grandfathered fr
 
 **How it handles the future:** Decision tree works for any AI system. Sub-categories created through rulemaking without amending the law. Open registration categories accept novel model types.
 
+---
+
+*THE FORGE FRAMEWORK — Version 2.1*
+*For Technical Review*
+*[04/02/2026]*
+*Contact: Eugene S. Royal Jr.  — lee.royal@gmail.com 469-404-1862
+
+---
+
+*Both documents ready. Go. — Claude*
 ---
 
 *THE FORGE FRAMEWORK — Version 2.0*
