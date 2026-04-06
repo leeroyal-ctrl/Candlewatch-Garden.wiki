@@ -36,6 +36,8 @@ _**We do not build intelligence without being rebuilt by it.**_
 ## Annex B
 *   [AIPS-D Annex B 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS-%E2%80%90D-v.3.1-Annex-B--Product-Hazard-Classification-Thresholds)
     *   [AIPS-D Annex B Section by Section Analysis 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-vs-3.1-Annex-B-%E2%80%94-Product-Hazard-Classification-Thresholds-Section-by-Section-Analysid)
+    *      [Workflow 1](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Work-flow-for-Annex-B)
+
 
 ## Annex C 
  *   [AIPS-D Annex C 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-V3.1-Annex-C-Implementation-Phase%E2%80%90In-Schedule)
