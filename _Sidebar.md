@@ -28,6 +28,8 @@ _**We do not build intelligence without being rebuilt by it.**_
 
 ## Annex A
 *   [AIPS-D Annex A 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Annex-A-3.1-PROHIBITED-OPERATIONAL-CHARACTERISTICS-SCHEDULE)
+*   [AIPS-D Annex A- Claude 2.3](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Claude's-Annex-A-2.3)
+
     *   [AIPS-D Annex A 3.1 Section by Section Analysis](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-v-3.1-Annex-C-Section%E2%80%90by%E2%80%90Section-Explanation)
 
 
