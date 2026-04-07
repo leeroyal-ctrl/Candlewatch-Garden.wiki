@@ -50,9 +50,11 @@ Annex B-1 (FORGE): Provides the technical method for classifying covered AI syst
 
 
 ## Annex C 
- *   [AIPS-D Annex C 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-V3.1-Annex-C-Implementation-Phase%E2%80%90In-Schedule)
-     *   [AIPS-D Annex C Section by Section Analysis 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-vs-3.1-Annex-B-%E2%80%94-Product-Hazard-Classification-Thresholds-Section-by-Section-Analysid)
 
+Annex C: Establishes the Act’s implementation schedule, including phase-in timing, sequencing, and transitional rules for core compliance and administrative functions.
+
+ *   [AIPS-D Annex C 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-V3.1-Annex-C-Implementation-Phase%E2%80%90In-Schedule)
+ 
 ------
 
 ### (LAITSA)
