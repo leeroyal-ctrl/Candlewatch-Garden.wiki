@@ -43,7 +43,7 @@ Annex B is the controlling legal framework for product hazard classification. It
     *   [AIPS-D Annex B Section by Section Analysis 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-vs-3.1-Annex-B-%E2%80%94-Product-Hazard-Classification-Thresholds-Section-by-Section-Analysid)
     *   [Workflow 1](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Work-flow-for-Annex-B)
 
-Annex B-1 contains the FORGE Framework: the technical method for actually classifying Covered Systems. B-1 supplies the model/deployment distinction, decision tree, tier criteria, definitions, and reclassification rules. Together, they separate legal authority from technical methodology, making the classification system enforceable, administrable, and adaptable to technological change.
+Annex B-1 (FORGE): Provides the technical method for classifying covered AI systems, including the model/deployment distinction, tier criteria, decision rules, definitions, and reclassification standards.
 
 *   [AIPS-D Annex B, B-1](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Annex-B%E2%80%901-v3.2%E2%80%90d2)
 
