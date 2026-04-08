@@ -16,6 +16,8 @@ _**We do not build intelligence without being rebuilt by it.**_
 ---
 
 ###  🏛️Governance
+*   [4-8-26 Congressional Demands on AI](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%908%E2%80%9026-Congressional-demands)
+
 
 ### (AIPS-D) AI Product Safety and Disclosure Act     
 *   [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
