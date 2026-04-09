@@ -117,6 +117,9 @@ FORGE is a technical classification framework for AI systems that became an Anne
 *   [NIST Review Request 2.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/NIST-Cover-Letter-2.0)
 
 
+*   [AI/Contet creaetion Nexis 1.0 ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-AI-Content-Creation-regulatory-Nexis-1.0)
+
+
 
 ### 🗺️ 🏛️ Tools
  
