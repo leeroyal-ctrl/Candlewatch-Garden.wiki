@@ -25,7 +25,7 @@ _**We do not build intelligence without being rebuilt by it.**_
 
 Purpose: To establish a national product safety framework for advanced AI systems, applying the strongest safeguards to the highest-risk systems while preserving lower barriers for experimental designs, startups, and smaller innovators.
 
-##  Core Documents
+##  AIPS-D Core Documents
 
 *   [AIPS-D Act Purpose & Summary v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
     *   [AIPS-D 3.1 Part 3 Purpose and Summary](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-3-Purpose-and-Summary)
@@ -33,7 +33,7 @@ Purpose: To establish a national product safety framework for advanced AI system
 
 *   [AIPS-D Core Draft 3.2 The Bill ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-DISCLOSURE-ACT-(AIPS%E2%80%90D)-v3.2)
  
-##  AUIPS-D Section by Section Analysis 
+##  AIPS-D Section by Section Analysis 
 
 *   [AIPS-D 3.2 Section by Section Analysis ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Section-by-Section-Analysis-3.2)
     *   [AIPS-D Core Draft 3.1 The Bill ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-DISCLOSURE-ACT-(AIPS%E2%80%90D)-v3.1-%E2%80%94-PART-1)
