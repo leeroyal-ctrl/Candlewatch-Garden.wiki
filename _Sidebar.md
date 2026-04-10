@@ -20,7 +20,7 @@ _**We do not build intelligence without being rebuilt by it.**_
 *   [4-8-26 Congressional Demands on AI](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%908%E2%80%9026-Congressional-demands)
 *   [4-8-26 Congressional Demands on AI v1.2](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Coverage-Analysis-of-Active-Congressional-AI-Demands-V1.2)
 
-### (AIPS-D) AI Product Safety and Disclosure Act     
+###  AIPS-D AI Product Safety and Disclosure Act     
 *   [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
 
 Purpose: To establish a national product safety framework for advanced AI systems, applying the strongest safeguards to the highest-risk systems while preserving lower barriers for experimental designs, startups, and smaller innovators.
@@ -35,7 +35,6 @@ Purpose: To establish a national product safety framework for advanced AI system
 *   [AIPS-D Core Draft 3.2 The Bill ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-DISCLOSURE-ACT-(AIPS%E2%80%90D)-v3.2)
     *   [AIPS-D Core Draft 3.1 The Bill ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-DISCLOSURE-ACT-(AIPS%E2%80%90D)-v3.1-%E2%80%94-PART-1)
 
- 
 ##  AIPS-D Section by Section Analysis 
 
 *   [AIPS-D 3.2 Section by Section Analysis ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Section-by-Section-Analysis-3.2)
@@ -43,6 +42,8 @@ Purpose: To establish a national product safety framework for advanced AI system
 
      *   [AIPS-D 3.1 Section by Section Analysis ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-2-Section-by-Section)
      *   [AIPS-D 3.0 Section by Section Analysis ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.0-Part-2-Section-by-Section)
+
+##  AIPS-D Other Documents
 
 *   [AIPS-D Core Draft 3.1 Constitutional Authority](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-4)
 
