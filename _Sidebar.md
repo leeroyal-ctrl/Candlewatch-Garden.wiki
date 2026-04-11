@@ -25,7 +25,10 @@ _**We do not build intelligence without being rebuilt by it.**_
 
 Purpose: To establish a national product safety framework for advanced AI systems, applying the strongest safeguards to the highest-risk systems while preserving lower barriers for experimental designs, startups, and smaller innovators.
 
+*   [AIPS-D Act Purpose & Summary v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%9011%E2%80%9026-Engineered-Prompt-for-Next-AIPS%E2%80%90D-steps)
 ##  AIPS-D Purpose & Summary
+
+
 
 *   [AIPS-D Act Purpose & Summary v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
     *   [AIPS-D 3.1 Part 3 Purpose and Summary](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-3-Purpose-and-Summary)
