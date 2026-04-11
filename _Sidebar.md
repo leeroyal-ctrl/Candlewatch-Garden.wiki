@@ -41,7 +41,8 @@ Purpose: To establish a national product safety framework for advanced AI system
 
 ##  AIPS-D Section by Section Analysis 
 
-*   [AIPS-D 3.2 Section by Section Analysis ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Section-by-Section-Analysis-3.2)
+*   [AIPS-D 3.3 Section by Section Analysis ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Section-by-Section-Analysis-V.3.3)
+    *   [AIPS-D 3.2 Section by Section Analysis ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Section-by-Section-Analysis-3.2)
 
 
      *   [AIPS-D 3.1 Section by Section Analysis ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-2-Section-by-Section)
