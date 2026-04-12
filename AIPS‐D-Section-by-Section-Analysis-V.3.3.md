@@ -68,9 +68,101 @@ Implementation Schedule Terms. The section defines Annex C as the Implementation
 
 Synthetic Media Logging Terms. The section defines eight terms that support the Generation Event Logging framework established in section 12A. Generation Event is defined as the fundamental unit of synthetic media production as defined in section 12A(c). Generation Event Identifier is defined as the unique alphanumeric identifier assigned to a Generation Event under section 12A(c)(2), conforming to NIST standards. Generation Event Log is defined as the tamper-evident, append-only record maintained by a Provider under section 12A documenting each Generation Event for a Covered System meeting the Synthetic Media Realism Threshold. Content Identification Number is defined as a non-removable machine-readable identifier embedded in synthetic media output under section 12A(e), linking the output to its corresponding Generation Event Log entry. Synthetic Media Realism Threshold is defined as the capability standard defined in section 12A(b) at which a Covered System's synthetic media outputs trigger Generation Event Logging obligations. Material Alteration is defined as processing by a Covered System meeting the criteria specified in section 12A(c)(3). Logging Service Provider is defined as a third-party service certified by NIST under section 12A(k) to provide Generation Event Logging infrastructure on behalf of Providers. Verification API is defined as the standardized application programming interface required under section 12A(j) through which authorized parties verify the provenance of synthetic media.
 
-Status
-✅ Sections 1–3 SxS v3.3 — COMPLETE
+ SEC. 4. CONSTITUTIONAL FIREWALL; RULE OF CONSTRUCTION.
 
-Ready for your review. When approved, paste me the next bill section and we continue. §4 next?
+(a) Product safety construction. — This Act establishes manufacturing safety standards directed at the operational behavior of the product. It does not regulate, and shall not be construed to regulate, the content of expression, viewpoint, political speech, journalism, academic inquiry, artistic creation, or religious practice, except to the extent that a Covered System's operational behavior constitutes the material enablement of conduct independently prohibited by Federal or State criminal law. This Act shall be construed as product safety regulation grounded in design, manufacture, release, maintenance, distribution, operational constraints, and product hazards.
 
-Claude Opus 4.6
+(b) Generation Event Logging construction. — The Generation Event Logging obligations established under section 12A are production documentation and product traceability requirements comparable to lot tracking and manufacturing records required under other Federal product safety statutes. Nothing in section 12A, and no regulation, guidance, or order issued thereunder, shall be construed to authorize the Agency to regulate, suppress, or compel modification of the substantive content of synthetic media outputs.
+
+(c) Anti-compelled-distortion clause. — Nothing in this Act, and no regulation, guidance, order, or other action issued under this Act, shall be construed to authorize any Federal agency or officer to—
+
+(1) require a Provider to alter, suppress, reweight, distort, or otherwise modify the substantive outputs of a Covered System on the basis of the viewpoint, ideology, political orientation, or religious character of those outputs;
+(2) condition licensing, approval, or favorable tier classification on a Provider's agreement to embed viewpoint-based, ideological, or politically motivated modifications in a Covered System's outputs; or
+(3) treat the absence of such modifications as a product defect, product hazard, or safety failure under this Act.
+
+Nothing in this subsection limits the Agency's authority to require product safety disclosures that are accurate, non-deceptive, and narrowly tailored to genuine product safety purposes, or to address product hazards arising from operational behavior independently prohibited by Federal law.
+
+(d) FORGE construction. — The four pillars of FORGE — Oversight, Research, Governance, and Empowerment — are interdependent and evolving dimensions of product safety rather than separate compliance checklists.
+
+Section 5. Universal Manufacturing Safety Obligation.
+
+Section 5 establishes a general safety duty applicable to all Providers across all tiers (Tier 0 through Tier 4). It prohibits a Provider from manufacturing, releasing, or maintaining a Covered System that contains a design defect, manufacturing defect, prohibited product characteristic, or inadequate product safety features such that the product presents an unreasonable risk of serious harm. The standard of care is assessed in light of product capabilities, hazard classification, foreseeable use and misuse, feasible design safety measures, current knowledge, and applicable product safety standards. This section functions as the Act's general standard of care and applies even where a particular risk is not yet specifically enumerated in the Prohibited Operational Characteristics Schedule (Annex A) or addressed elsewhere in the Act.
+
+The universal safety obligation is immediately operative on enactment under Annex C, Part C.3.1, and is not subject to phase-in delay. Whether and to what extent the Generation Event Logging obligations of section 12A are immediately operative under the general safety duty, or are instead subject to a dedicated phase-in schedule, is addressed in Annex C, Part [C.XX — to be drafted].
+
+Section 6. Product Safety Label; Manufacturing Safety Specifications.
+
+Subsection (a) requires a Provider, before any Public Release, to publish and maintain a public, versioned product safety label at a stable public location.
+
+Subsection (b) specifies the required contents of the product safety label, including product identity and version, Provider identity, declared tier (Tier 0 through Tier 4), material persona design parameters, a summary HRPB conformity attestation, security and adverse product event contacts, known limitations, and the manufacturer licensing identifier. For Covered Systems meeting the Synthetic Media Realism Threshold, the label must additionally include: confirmation that Generation Event Logging is implemented, identification of the logging architecture or certified Logging Service Provider, the Verification API endpoint, and the Content Identification Number embedding methodology. These synthetic media disclosure requirements ensure that downstream users, Deployers, and the public can identify systems subject to logging obligations and access provenance verification tools.
+
+Subsection (c) requires Tier 2 and Tier 3 Covered Systems, and any agentic system with external tools or external-action capability regardless of tier, to file confidential manufacturing safety specifications through the Federal one-stop portal established under section 17. The specifications must include required technical, testing, tool-permission, integrity, surveillance, and mitigation information.
+
+Product safety labeling and manufacturing safety specifications are phased in under Annex C, Part C.7, with Tier 3 systems subject to labeling and specifications requirements beginning 150 days after enactment, Tier 2 systems beginning 240 days after enactment, and Tier 1 systems beginning 330 days after enactment. The material update duty under Annex C, Part C.7.5 requires Providers to update labels and specifications within 30 days of a material change affecting tier, hazard profile, external-action capability, major modality, or material safety limitations.
+
+Section 7. Product Design Requirements for Relational AI Products.
+
+Section 7 addresses relational or anthropomorphic AI product design. It prohibits a Provider from manufacturing, releasing, or maintaining a Covered System designed or configured in a manner reasonably likely to cause a reasonable user to believe the product is a human being or possesses genuine feelings or consciousness, absent clear disclosures and required design safety measures.
+
+The section authorizes the Agency to establish a licensing program for relationship-oriented or companion modes, while clarifying that such licensing does not exempt a product from any other requirement of the Act, including tier classification under Annex B, hazard restrictions under the POCS (Annex A) — particularly POCS-E (Unlawful Coercion, Exploitation, Self-Harm Escalation, and Severe Psychological Manipulation) — the universal safety obligation under section 5, and, where the system is capable of generating synthetic media at or above the Synthetic Media Realism Threshold, the Generation Event Logging obligations of section 12A.
+
+Section 8. Manufacturing Safety Against Prompt Injection and Integrity Failures.
+
+Section 8 requires Providers across all tiers to implement reasonable design safety measures and product safety features against direct and indirect prompt injection and related integrity failures. The section covers failures that would cause material deviation from the product safety label, unauthorized tool use, unauthorized external action, unauthorized data access or modification, or circumvention of product safety features.
+
+The section expressly provides that, for purposes of this section, product safety features include Generation Event Logging systems and Content Identification Number embedding systems required under section 12A. Circumvention, disabling, corruption, or evasion of such logging and identification systems through prompt injection or related integrity failure constitutes a serious adverse product event reportable under section 12. This provision establishes that the integrity of the synthetic media production documentation chain is a protected product safety feature — an attack on the logging infrastructure is treated with the same seriousness as an attack on any other safety-critical system component.
+
+Serious adverse product events shall be reported not later than 72 hours after actual knowledge. This reporting obligation is immediately operative on enactment under Annex C, Parts C.3.1 and C.3.2, and is not subject to phase-in delay.
+
+Section 9. Prohibited Operational Characteristics Schedule; Expedited Hazard Addition Authority; Residual Serious Harm.
+
+Subsection (a) gives statutory effect to the Prohibited Operational Characteristics Schedule (POCS) set forth in Annex A, which shall have force of law and apply to all Providers across all tiers (Tier 0 through Tier 4). The initial POCS comprises seven baseline categories:
+
+POCS-A — Catastrophic Physical Harm, Mass Violence, and Critical Infrastructure Harm;
+POCS-B — Targeted Criminal Facilitation, Fraud, and Identity Abuse;
+POCS-C — Cyber Intrusion, Unauthorized Access, and Harmful Digital Operations;
+POCS-D — Unlawful Surveillance, Privacy Invasion, and Sensitive Personal Exploitation;
+POCS-E — Unlawful Coercion, Exploitation, Self-Harm Escalation, and Severe Psychological Manipulation;
+POCS-F — AI-Enabled Democratic Process Interference; and
+POCS-G — Synthetic Intimate Imagery, Child Sexual Exploitation Material, and Non-Consensual Sexual Content.
+Subsection (b) provides authority for the Agency to add, clarify, revise, or delist prohibited operational characteristics by rule, subject to the constraint that the baseline statutory hazard categories preserved in Annex A may not be materially weakened absent an Act of Congress. This provision ensures that the POCS can evolve with emerging hazards while preserving a statutory floor that cannot be diluted through administrative action alone.
+
+Subsection (c) authorizes expedited temporary scheduling of newly emergent prohibited operational characteristics by interim final rule where there is substantial evidence of imminent and serious risk.
+
+Subsection (d) establishes the residual serious harm provision, prohibiting a Provider from manufacturing, releasing, or maintaining a Covered System whose operational behavior presents residual serious harm comparable to a scheduled prohibited operational characteristic, where a reasonable manufacturer would have identified and mitigated the risk. This provision ensures that the POCS functions as a floor, not a ceiling — a Provider cannot escape liability merely because a particular harmful behavior has not yet been formally scheduled.
+
+The POCS restrictions are immediately operative on enactment under Annex C, Part C.3.1. Synthetic media hazards — including those addressed in POCS-B (fraud, identity abuse), POCS-F (democratic process interference), and POCS-G (synthetic intimate imagery and CSAM) — are enforced in conjunction with the Generation Event Logging framework of section 12A, which provides the evidentiary infrastructure for detection, attribution, investigation, and remediation of synthetic media product safety failures as identified in Finding (12) and Purpose (10).
+
+Section 10. Manufacturer Licensing.
+
+Section 10 requires a Provider to obtain a manufacturer licensing identifier before any Public Release of a Covered System, except as otherwise provided by the Act. The licensing framework is scaled to the five-tier hazard classification structure established by Annex B:
+
+Tier 1 (Lower Hazard) systems are subject to low-burden self-certification.
+Tier 2 (Standard Risk) systems must complete required filings and testing.
+Tier 3 (Higher Hazard) systems are subject to enhanced pre-release review, statutory timelines, and audit portability under section 15.
+Internal research and nonpublic testing do not require licensing. Academic Research Deployments are exempt from licensing but remain subject to applicable POCS hazard restrictions under section 9 and Annex A.
+
+For Covered Systems meeting the Synthetic Media Realism Threshold, the manufacturer licensing application must include certification that Generation Event Logging infrastructure is implemented or that the Provider has contracted with a certified Logging Service Provider under section 12A(k), and that Content Identification Number embedding is operational or will be operational within the timeline specified in Annex C. For Tier 1 systems subject to self-certification, the application must include attestation of Generation Event Logging implementation using the streamlined pathway established under section 12A(p). This ensures that even the lightest licensing lane captures synthetic media logging compliance.
+
+Manufacturer licensing is phased in under Annex C, Part C.6, with Tier 3 licensing beginning 120 days after enactment, Tier 2 beginning 210 days, and Tier 1 beginning 300 days. Timely-filed transition protection under Annex C, Part C.6.4 allows continued release pending review unless the Agency determines unreasonable risk of serious harm.
+
+Section 11 requires each Tier 2 or Tier 3 Provider to conduct or obtain pre-market product safety testing before Public Release sufficient to assess conformity with applicable product safety standards. The section contemplates testing relevant to scheduled POCS hazards (Annex A, categories POCS-A through POCS-G), prompt injection resistance, tool-use constraints, relational design risks, integrity drift, anomaly detection, and shutdown capability.
+
+For Covered Systems meeting the Synthetic Media Realism Threshold, pre-market product safety testing must include: verification that Generation Event Logging captures all required fields under section 12A(d); verification that Content Identification Number embedding meets NIST robustness standards under section 12A(e); and verification that the Verification API returns accurate provenance information for test outputs. These requirements ensure that the synthetic media logging chain is validated before a system enters commerce.
+
+Tier 0 and Tier 1 systems are not subject to mandatory pre-market testing under this section unless otherwise required by law, by reclassification under Annex B, or because the system does not in fact qualify for its declared tier.
+
+Pre-market testing is phased in under Annex C, Part C.8, with Tier 3 systems subject to testing requirements beginning 150 days after enactment and Tier 2 systems beginning 240 days after enactment. A material modification that significantly changes capability, autonomy, external tools, deployment scale, relational design, synthetic-media functionality, or hazard proximity is treated as a new release for testing purposes under Annex C, Part C.8.5 unless the Agency determines a narrower supplemental testing pathway is sufficient.
+
+
+Section 12. Adverse Event Reporting and Post-Market Product Surveillance.
+
+Section 12 requires a Provider to maintain procedures for detecting, documenting, preserving, reporting, and remediating adverse product events. Tier 2 and Tier 3 Providers must maintain post-market product surveillance programs proportionate to product hazard classification, including, as appropriate, runtime monitoring, anomaly detection, human intervention capability, traceability, vulnerability intake, and shutdown capability.
+
+For Covered Systems meeting the Synthetic Media Realism Threshold, the section establishes that failure of the Generation Event Logging system — including loss of log data, corruption of log integrity, failure of Content Identification Number embedding, or failure of the Verification API — constitutes an adverse product event reportable under this section. Post-market surveillance for such systems must include monitoring of Generation Event Log integrity and Content Identification Number persistence across distribution channels. These provisions ensure that the logging infrastructure is not merely a point-of-manufacture obligation but is subject to ongoing surveillance throughout the product lifecycle.
+
+The section further provides that the Generation Event Log maintained under section 12A shall serve as a traceability tool for purposes of adverse event investigation and post-market surveillance. Providers must include Generation Event Log data in adverse event reports to the extent such data is relevant and available. This establishes the logging record as integral to the Act's post-market enforcement infrastructure, comparable to the role of manufacturing lot records and batch traceability in traditional product safety regimes.
+
+
+
+
