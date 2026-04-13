@@ -1,5 +1,5 @@
 ###  🏛️ Candlewatch Garden
-A project for cultivating artificial intelligence safety ideas. Here, ideas become seeds, seeds become theoretical projects, and theoretical projects may grow into practical work. The garden has three plots: 
+A project for cultivating artificial intelligence safety ideas. Here, ideas become seeds, seeds become theoretical projects, and theoretical projects often grow into practical work. The garden has three plots: 
 * Governance
 * Initiatives
 * Tools
