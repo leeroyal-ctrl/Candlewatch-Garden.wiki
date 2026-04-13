@@ -1,4 +1,4 @@
-# DRAFT — Updated Ceren Letter
+# DRAFT — Updated Ceren Letter 1.1
 ### *Pre-Publication — Not For Distribution — Hold For Post-Annex C Reharmonization*
 
 ---
@@ -6,9 +6,9 @@
 Eugene S. Royal Jr.
 3908 Appleton Lane
 Flower Mound, TX 75022
-[469-404-1862]
-[lee.royal@gmail.com]
-[4-13-2026]
+469-404-1862
+lee.royal@gmail.com
+04-13-2026
 
 Omri Ceren
 Senior Advisor for Policy and Communications
@@ -18,7 +18,7 @@ Washington, D.C. 20510
 
 Dear Mr. Ceren,
 
-I am a Texas constituent and the author of a federal legislative framework currently in pre-publication review — the AI Product Safety and Deployment Act, or AIPS-D. I am writing to Senator Cruz's office first and deliberately, and I want to be direct about why.
+I am a Texas constituent and the author of a federal legislative framework currently in pre-publication review — the AI Product Safety and Disclosure Act, or AIPS-D. I am writing to Senator Cruz's office first and deliberately, and I want to be direct about why.
 
 The SANDBOX Act (S. 2750) is the right instinct applied to the right problem at the right stage of the AI product lifecycle. It creates regulatory flexibility where innovation needs room to move — at the experimental and development frontier. I support that instinct. AIPS-D was built to complete it.
 
@@ -95,8 +95,8 @@ Respectfully,
 Eugene S. Royal Jr.
 3908 Appleton Lane
 Flower Mound, TX 75022
-[Phone]
-[Email]
+469-404-1862]
+lee.royal@gmail.com
 
 ---
 
