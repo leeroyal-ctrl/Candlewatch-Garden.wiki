@@ -280,4 +280,4 @@ You are evaluating how AIPS-D compares to other national frameworks — includin
 
 ---
 
-*This guide will be updated as the framework evolves. For questions or to request a specific document, contact: [Point of Contact Information]*
+*This guide will be updated as the framework evolves. For questions or to request a specific document, contact: [Eugene S Royal Jr.]*
