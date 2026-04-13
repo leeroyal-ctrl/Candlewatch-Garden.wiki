@@ -581,7 +581,7 @@ The access levels established by this subsection are distinct from the product h
 
 ## SEC. 13. PRODUCT HAZARD CLASSIFICATION.
 
-The product hazard classification thresholds set forth in Annex B shall have force of law. Tier 1 shall operate as a lower-hazard safe harbor. Tier 3 shall be subject to heightened obligations. Tier 2 shall be the default category. The Agency may refine thresholds by rule, consistent with statutory protections for Tier 1 and Tier 3. Tier assignments shall be appealable under section 20.
+The product hazard classification thresholds set forth in Annex B shall have force of law. Tier 0 systems operating within the De Minimis parameters established in Annex B-1 shall be exempt from obligations applicable to Tier 1 through Tier 3 systems and shall not be subject to the Tier 2 default rule. Tier 1 shall operate as a lower-hazard safe harbor. Tier 2 shall be the default category. Tier 3 shall be subject to heightened obligations. Tier 4 systems shall be subject to all obligations applicable to Tier 3 systems and such additional requirements as the Agency may impose by order or rule based on the specific operational characteristics of the system. The Agency may refine thresholds by rule, consistent with statutory protections for Tier 1 and Tier 3, provided that the Agency's authority to impose heightened requirements on Tier 4 systems shall not be limited by those protections. Tier assignments shall be appealable under section 20.
 
 ## SEC. 14. PRODUCT SAFETY REGULATORY AUTHORITY.
 
