@@ -24,7 +24,11 @@ _**We do not build intelligence without being rebuilt by it.**_
 *   [AIPS-D Act Purpose & Summary v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%9011%E2%80%9026-Engineered-Prompt-for-Next-AIPS%E2%80%90D-steps)
 
 
-###  AIPS-D AI Product Safety and Disclosure Act     
+###  AIPS-D AI Product Safety and Disclosure Act    
+
+*   [Pre-publication: First Read, Overview, and A reader's Guide]v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/First-Read,-Overview-,-A-Reader's-Guide-:-prepublication-1.0)
+
+
 *   [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
 
 Purpose: To establish a national product safety framework for advanced AI systems, applying the strongest safeguards to the highest-risk systems while preserving lower barriers for experimental designs, startups, and smaller innovators.
