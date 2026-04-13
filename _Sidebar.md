@@ -29,6 +29,7 @@ _**We do not build intelligence without being rebuilt by it.**_
 
 Purpose: To establish a national product safety framework for advanced AI systems, applying the strongest safeguards to the highest-risk systems while preserving lower barriers for experimental designs, startups, and smaller innovators.
 
+Concept: 
 
 ##  AIPS-D Purpose & Summary
 
