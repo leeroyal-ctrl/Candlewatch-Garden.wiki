@@ -26,22 +26,9 @@ _**We do not build intelligence without being rebuilt by it.**_
 
 ###  AIPS-D AI Product Safety and Disclosure Act    
 
-*   [Pre-publication: First Read, Overview, and A reader's Guide]v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/First-Read,-Overview-,-A-Reader's-Guide-:-prepublication-1.0)
-
-
-*   [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
-
 Purpose: To establish a national product safety framework for advanced AI systems, applying the strongest safeguards to the highest-risk systems while preserving lower barriers for experimental designs, startups, and smaller innovators.
 
-Concept: 
-
-##  AIPS-D Purpose & Summary
-
-[Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS-%E2%80%90D-Outline-%E2%80%90Index)
-
-
-*   [AIPS-D Act Purpose & Summary v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
-    *   [AIPS-D 3.1 Part 3 Purpose and Summary](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-3-Purpose-and-Summary)
+*   [Pre-publication: First Read, Overview, and A reader's Guide](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/First-Read,-Overview-,-A-Reader's-Guide-:-prepublication-1.0)
 
 ##  AIPS-D The Bill (core)
 
@@ -53,21 +40,8 @@ Concept:
 
 *   [AIPS-D 3.3 Section by Section Analysis ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Section-by-Section-Analysis-V.3.3)
     *   [AIPS-D 3.2 Section by Section Analysis ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Section-by-Section-Analysis-3.2)
-
-
      *   [AIPS-D 3.1 Section by Section Analysis ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-2-Section-by-Section)
      *   [AIPS-D 3.0 Section by Section Analysis ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.0-Part-2-Section-by-Section)
-
-##  AIPS-D Other Documents
-
-*   [AIPS-D Core Draft 3.1 Constitutional Authority](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-4)
-
-*   [AIPS-D and the NIST Risk Management Framework](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Act-and-the-NIST-AI-Risk-Management-Framework)
-*   [AIPS-D Core Draft 3.1 Sponsor cover letter 3.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Cover-letter--3.0)
-
-*   [AIPS-D Core A Reader's Guide](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Act:-Where-to-Start,-A-Reader's-Guide)
-
-
 ## Annex A
 Annex A (POCS): Establishes the initial schedule of prohibited operational characteristics, dangerous product states, and product safety failures that may not be manufactured, released, or maintained under this Act.
 
@@ -93,6 +67,17 @@ Annex C: Establishes the Act’s implementation schedule, including phase-in tim
 
  *   [AIPS-D Annex C 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-V3.1-Annex-C-Implementation-Phase%E2%80%90In-Schedule)
  
+##  AIPS-D Other Documents
+
+*   [AIPS-D Core Draft 3.1 Constitutional Authority](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-4)
+*   [AIPS-D and the NIST Risk Management Framework](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Act-and-the-NIST-AI-Risk-Management-Framework)
+*   [AIPS-D Core Draft 3.1 Sponsor cover letter 3.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Cover-letter--3.0)
+*   [AIPS-D Core A Reader's Guide](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Act:-Where-to-Start,-A-Reader's-Guide)
+*   [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
+*   [AIPS-D Act Purpose & Summary v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
+    *   [AIPS-D 3.1 Part 3 Purpose and Summary](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Part-3-Purpose-and-Summary)
+
+
 ------
 
 ### (LAITSA)
