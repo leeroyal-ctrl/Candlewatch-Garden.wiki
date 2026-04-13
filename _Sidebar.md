@@ -58,7 +58,10 @@ Concept:
 
 *   [AIPS-D Core Draft 3.1 Constitutional Authority](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-4)
 
+*   [AIPS-D and the NIST Risk Management Framework](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Act-and-the-NIST-AI-Risk-Management-Framework)
 *   [AIPS-D Core Draft 3.1 Sponsor cover letter 3.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Cover-letter--3.0)
+
+
 
 ## Annex A
 Annex A (POCS): Establishes the initial schedule of prohibited operational characteristics, dangerous product states, and product safety failures that may not be manufactured, released, or maintained under this Act.
