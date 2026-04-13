@@ -61,6 +61,7 @@ Concept:
 *   [AIPS-D and the NIST Risk Management Framework](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Act-and-the-NIST-AI-Risk-Management-Framework)
 *   [AIPS-D Core Draft 3.1 Sponsor cover letter 3.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Cover-letter--3.0)
 
+*   [AIPS-D Core A Reader's Guide](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Act:-Where-to-Start,-A-Reader's-Guide)
 
 
 ## Annex A
