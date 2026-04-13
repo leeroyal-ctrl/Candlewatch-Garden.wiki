@@ -71,7 +71,9 @@ Annex C: Establishes the Act’s implementation schedule, including phase-in tim
 
 *   [AIPS-D Core Draft 3.1 Constitutional Authority](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-4)
 *   [AIPS-D and the NIST Risk Management Framework](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Act-and-the-NIST-AI-Risk-Management-Framework)
-*   [AIPS-D Core Draft 3.1 Sponsor cover letter 3.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Cover-letter--3.0)
+
+*   [AIPS-D Core Draft 3.1 Sponsor cover letter 4.0 -Senate](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Updated-Ceren-Letter)
+    *   [AIPS-D Core Draft 3.1 Sponsor cover letter 3.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Cover-letter--3.0)
 *   [AIPS-D Core A Reader's Guide](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Act:-Where-to-Start,-A-Reader's-Guide)
 *   [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
 *   [AIPS-D Act Purpose & Summary v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
