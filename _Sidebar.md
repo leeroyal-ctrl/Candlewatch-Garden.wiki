@@ -4,8 +4,6 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 * Initiatives
 * Tools
 
-https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS-%E2%80%90D-Outline-%E2%80%90Index
-
 [The Iron Giant Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
 
 _**We do not build intelligence without being rebuilt by it.**_
@@ -34,6 +32,7 @@ Purpose: To establish a national product safety framework for advanced AI system
 
 ##  AIPS-D Purpose & Summary
 
+[Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS-%E2%80%90D-Outline-%E2%80%90Index)
 
 
 *   [AIPS-D Act Purpose & Summary v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V4.0-Purpose-and-Summary)
