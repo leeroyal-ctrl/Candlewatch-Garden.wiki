@@ -32,19 +32,19 @@ Purpose: To establish a national product safety framework for advanced AI system
 
 ##Final Documents
  
-*[First Read, Overview, and A reader's Guide Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
+*   [First Read, Overview, and A reader's Guide Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
+*   [AIPS-D Core Bill Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
+*   [AIPS-D Core Section By Section Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22) 
+*   [AIPS-D Annex A  POCs Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
+*   [AIPS-D Annex A  POCs Section By Section Final(https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22) 
+*   [AIPS-D Annex B  Registration Framework](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
+*   [AIPS-D Annex B-1 FORGE Framework Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
+*   [AIPS-D Annex B, B-1 Section by Section Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22) 
+*   [AIPS-D Annex C Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
+*   [AIPS-D Annex C Section by Section Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22) 
 
-*[AIPS-D Core Bill Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22 )
-*[AIPS-D Core Section By Section Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22 ) 
-*[AIPS-D Annex A  POCs Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22 )
-*[AIPS-D Annex A  POCs Section By Section Final(https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22) 
-*[AIPS-D Annex B  Registration Framework](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
-*[AIPS-D Annex B-1 FORGE Framework Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
-*[AIPS-D Annex B, B-1 Section by Section Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22) 
-*[AIPS-D Annex C Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
-*[AIPS-D Annex C Section by Section Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22) 
 
-
+##Draft Documents
 *   [Pre-publication: First Read, Overview, and A reader's Guide](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/First-Read,-Overview-,-A-Reader's-Guide-:-prepublication-1.0)
 
 ##  AIPS-D The Bill (core)
