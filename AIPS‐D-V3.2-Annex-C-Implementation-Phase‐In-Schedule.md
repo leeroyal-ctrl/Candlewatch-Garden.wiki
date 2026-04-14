@@ -245,7 +245,7 @@ Recurring serious adverse product events, repeated Annex A proximity, repeated m
 C.11. Independent Product Safety Inspection and Inspector Accreditation Under Section 15
 C.11.1. Accreditation program launch
 
-Not later than 150 days after enactment, the Agency shall establish and publish standards and procedures for accreditation of independent product safety inspectors under section 15, including conflict-of-interest safeguards, confidentiality protections, and tier-appropriate technical competency standards. Accreditation standards shall include competency requirements for inspection of Generation Event Logging systems, Content Identification Number embedding, Verification API functionality, and Generation Event Log integrity for inspectors assigned to systems meeting the Synthetic Media Realism Threshold.
+Not later than 150 days after enactment, the Agency shall establish and publish standards and procedures for accreditation of independent product safety inspectors under section 15, including conflict-of-interest safeguards, confidentiality protections, and tier-appropriate technical competency standards. Accreditation may be administered through the NIST National Voluntary Laboratory Accreditation Program or a comparable NIST accreditation mechanism. Laboratories accredited for Logging Service Provider certification under section C.20.6 may also be accredited to conduct Generation Event Logging compliance audits under section C.11.8, provided they meet applicable competency and independence requirements.
 
 C.11.2. Interim high-hazard inspection authority
 Beginning 150 days after enactment, the Agency may conduct, direct, or recognize interim inspections for Tier 4 and Tier 3 systems and for any system reasonably believed to present serious hazard, whether or not full accreditation rollout has been completed. Interim inspections of systems meeting the Synthetic Media Realism Threshold may include assessment of Generation Event Logging readiness where the system's logging obligations have taken effect under Part C.20.
@@ -270,7 +270,8 @@ Beginning on the date on which Generation Event Logging obligations take effect 
 (f) Retention obligation compliance under section 12A.
 
 C.11.8. Third-party audit timeline
-Not later than 1 year after the date on which a Provider's Generation Event Logging obligations take effect under Part C.20, and periodically thereafter at intervals not to exceed 2 years, Providers of Tier 4, Tier 3, and Tier 2 systems meeting the Synthetic Media Realism Threshold shall obtain an independent third-party audit of Generation Event Logging compliance, including log integrity, Content Identification Number persistence, and Verification API accuracy. The Agency shall publish third-party audit standards and approved auditor qualifications not later than 270 days after enactment.
+
+Not later than 1 year after the date on which a Provider's Generation Event Logging obligations take effect under Part C.20, and periodically thereafter at intervals not to exceed 2 years, Providers of Tier 4, Tier 3, and Tier 2 systems meeting the Synthetic Media Realism Threshold shall obtain an independent third-party audit of Generation Event Logging compliance conducted by a laboratory or conformity assessment body accredited under section C.11.1, including assessment of log integrity, Content Identification Number persistence, and Verification API accuracy. The Agency shall publish audit standards not later than 270 days after enactment.
 
 C.11.9. Audit-once portability
 The Agency shall implement section 15's audit-once portability principle to the maximum extent practicable beginning with the launch of the accreditation program. Where a Provider has obtained a qualifying third-party audit under section C.11.8, the results shall be accepted for purposes of the next periodic inspection to the maximum extent consistent with public safety.
@@ -413,6 +414,8 @@ The Agency shall maintain compliance assistance for small and midsize entities d
 
 (e) simplified guidance on Content Identification Number embedding and Verification API compliance for lower-tier and lower-volume systems.
 
+The Agency shall ensure that compliance guidance clearly communicates that Providers may satisfy Generation Event Logging obligations through in-house implementation using the NIST open-source reference implementation at no licensing cost, and that use of a certified Logging Service Provider is one compliance pathway, not a requirement.
+
 C.17.3. Cost impact and burden review
 The product conformity cost analysis required by section 23 shall include assessment of whether Tier 0 and Tier 1 continue to function as genuine lower-burden lanes, whether Tier 2 and Tier 3 obligations remain proportionate to hazard, whether Tier 4 obligations are calibrated to exceptional-hazard characteristics, and whether Generation Event Logging obligations across all tiers are proportionate to the safety objectives identified in Finding (12) and Purpose (10). The cost analysis shall specifically address:
 
@@ -427,6 +430,7 @@ The product conformity cost analysis required by section 23 shall include assess
 (e) whether the volume tier thresholds established under section 12A remain appropriate.
 
 C.17.4. Cost analysis publication timeline
+
 The Agency shall publish the initial product conformity cost analysis not later than 18 months after enactment, with updates at intervals not to exceed 2 years thereafter. Each update shall include assessment of Generation Event Logging costs and the items identified in section C.17.3.
 
  C.17.5. Congressional briefing on §12A implementation
@@ -503,13 +507,16 @@ C.20.5. NIST technical standards publication
 Not later than 90 days after enactment, NIST shall publish initial technical standards for the eleven categories identified in section 12A(n)(1) as specified in section C.4.5. The standards necessary for Tier 4 and Tier 3 compliance — including Generation Event Log format, Generation Event Identifier standards, Content Identification Number robustness standards, and Verification API specification — shall be prioritized for publication within the first 60 days.
 
 C.20.6. Logging Service Provider certification
-(a) Not later than 120 days after enactment, NIST shall publish certification standards for Logging Service Providers under section 12A(k), including technical requirements, security standards, audit obligations, data protection requirements, and conflict-of-interest safeguards.
 
-(b) Not later than 150 days after enactment, NIST shall begin accepting and processing Logging Service Provider certification applications.
+(a) Not later than 120 days after enactment, NIST shall publish certification standards for Logging Service Providers under section 12A(k), including technical requirements, security standards, data protection requirements, and conflict-of-interest safeguards.
 
-(c) Not later than 180 days after enactment, NIST shall have completed review and issued certification determinations for at least the first cohort of Logging Service Provider applications, sufficient to provide market availability of certified providers before the Tier 4 and Tier 3 logging compliance date in section C.20.10.
+(b) Logging Service Provider certification evaluations shall be conducted by laboratories or conformity assessment bodies accredited by NIST through the National Voluntary Laboratory Accreditation Program or a comparable NIST accreditation mechanism. NIST shall publish accreditation criteria for LSP certification evaluations not later than 120 days after enactment.
 
-(d) NIST shall process subsequent certification applications on a rolling basis. The Agency shall monitor certified Logging Service Provider market availability and shall report to Congress if the number of certified providers is insufficient to support compliance, along with recommendations for remediation.
+(c) Not later than 150 days after enactment, accredited laboratories shall begin accepting Logging Service Provider certification applications.
+
+(d) NIST shall maintain a public registry of certified Logging Service Providers. NIST retains authority over certification standards, recognition of certifications issued by accredited laboratories, suspension or revocation of certifications, and resolution of disputes.
+
+(e) The dangling reference in section 12A(k)(5) to certification standards shall be understood to refer to the standards published under this subsection.
 
 (e) The dangling reference in section 12A(k)(5) to certification standards shall be understood to refer to the standards published under this subsection.
 
