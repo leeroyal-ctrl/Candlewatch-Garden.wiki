@@ -4,26 +4,37 @@ Eugene S. Royal Jr. edited this page 2 weeks ago · [2 revisions](https://github
 ANNEX C
 Implementation Phase-In Schedule
 Artificial Intelligence Product Safety and Disclosure Act (AIPS-D) v3.1
+
 C.1. Purpose; Scope; Legal Effect
 C.1.1. Purpose
-This Annex establishes the implementation phase-in schedule referenced in section 25 of this Act. Its purpose is to provide the legally operative timetable, sequencing rules, and transitional treatment governing implementation of manufacturer licensing, product safety labeling, manufacturing safety specifications, pre-market product safety testing, adverse product event reporting, post-market product surveillance, independent inspection, portal administration, reclassification-related compliance adjustments, compliance assistance, and related implementation functions under this Act.
+This Annex establishes the implementation phase-in schedule referenced in section 25 of this Act. Its purpose is to provide the legally operative timetable, sequencing rules, and transitional treatment governing implementation of manufacturer licensing, product safety labeling, manufacturing safety specifications, pre-market product safety testing, adverse product event reporting, post-market product surveillance, independent inspection, portal administration, Generation Event Logging and synthetic media product identification under section 12A, reclassification-related compliance adjustments, compliance assistance, and related implementation functions under this Act.
 
-C.1.2. Force and effect
-This Annex has force and effect as provided in section 25 and shall govern the timing, sequencing, and transitional application of implementation obligations under this Act unless this Act expressly provides otherwise.
+C.1.2. Force and effect; five-tier framework confirmation
+This Annex has force and effect as provided in section 25 and shall govern the timing, sequencing, and transitional application of implementation obligations under this Act unless this Act expressly provides otherwise. This Annex operates within and gives implementation effect to the five-tier product hazard classification framework established by the Act and Annex B, comprising Tier 0 (De Minimis), Tier 1 (Lower Hazard), Tier 2 (Standard Risk), Tier 3 (Higher Hazard), and Tier 4 (Exceptional Hazard). All phase-in schedules, transition rules, and compliance deadlines in this Annex shall be construed consistently with the full five-tier framework.
 
 C.1.3. Product-safety construction
-This Annex shall be construed as part of the Act’s product safety and disclosure framework. It governs implementation timing, transition treatment, and hazard-prioritized compliance and shall not be construed to authorize regulation of ideas, viewpoints, political speech, journalism, scholarship, artistic creation, or religious content as such.
+This Annex shall be construed as part of the Act's product safety and disclosure framework. It governs implementation timing, transition treatment, and hazard-prioritized compliance and shall not be construed to authorize regulation of ideas, viewpoints, political speech, journalism, scholarship, artistic creation, or religious content as such. The Generation Event Logging obligations phased in under Part C.20 of this Annex are production documentation and product traceability requirements and shall not be construed to authorize the Agency to regulate, suppress, or compel modification of the substantive content of synthetic media outputs.
 
 C.1.4. Minimally burdensome and hazard-prioritized administration
-This Annex shall be administered in a minimally burdensome and hazard-prioritized manner. The earliest and heaviest implementation obligations shall apply to Tier 3 systems and to Covered Systems presenting serious proximity to Prohibited Operational Characteristics Schedule hazards. Tier 1 systems shall receive a genuine light-touch implementation lane consistent with public safety.
+This Annex shall be administered in a minimally burdensome and hazard-prioritized manner. The earliest and heaviest implementation obligations shall apply to Tier 4 and Tier 3 systems and to Covered Systems presenting serious proximity to Prohibited Operational Characteristics Schedule hazards. Tier 1 systems shall receive a genuine light-touch implementation lane consistent with public safety. Tier 0 systems shall receive the least burdensome treatment, with obligations limited to those expressly applicable to Tier 0 under this Act and this Annex.
 
 C.1.5. Relationship to the Act and other Annexes
-This Annex shall be interpreted consistently with sections 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 20, 21, 22, 23, and 25 of this Act, and with Annex A and Annex B.
+This Annex shall be interpreted consistently with sections 4, 5, 6, 8, 9, 10, 11, 12, 12A, 13, 15, 16, 17, 18, 19, 20, 21, 22, 23, and 25 of this Act, and with Annex A, Annex B, and Annex B-1.
 
 C.1.6. No delay of immediate obligations
-Nothing in this Annex shall be construed to delay or suspend any obligation that this Act expressly makes immediately applicable, including obligations arising under sections 5, 8, 9, 20, and 22 or obligations triggered by serious Prohibited Operational Characteristics Schedule hazards.
+Nothing in this Annex shall be construed to delay or suspend any obligation that this Act expressly makes immediately applicable, including obligations arising under sections 5, 8, 9, 20, and 22 or obligations triggered by serious Prohibited Operational Characteristics Schedule hazards. For the avoidance of doubt, the Generation Event Logging obligations of section 12A are not immediately applicable on enactment but are subject to the dedicated phase-in schedule established in Part C.20 of this Annex.
+
+C.1.7. Tier 0 and Tier 4 construal rule
+Where a provision of this Annex establishes a phase-in date, compliance deadline, transition rule, or implementation obligation by reference to Tier 1, Tier 2, or Tier 3 without expressly addressing Tier 0 or Tier 4, the following construal rules apply:
+
+(a) Tier 4 systems shall be treated no less stringently than Tier 3 systems. Unless this Annex expressly provides a different date for Tier 4, a Tier 4 system shall comply with the same deadline applicable to Tier 3.
+
+(b) Tier 0 systems shall be treated no more stringently than Tier 1 systems. Unless this Annex expressly provides a different obligation for Tier 0, a Tier 0 system shall be subject only to those obligations expressly applicable to Tier 0 under this Act, or, where an obligation applies across all tiers, shall comply on the Tier 1 timeline and through the least burdensome pathway available.
+
+(c) This construal rule applies to all Parts of this Annex, including Parts adopted before the five-tier framework was fully integrated, and shall be applied so as to avoid interpretive gaps for Tier 0 and Tier 4 systems.
 
 C.2. General Phase-In Rules
+
 C.2.1. Baseline effective date rule
 Except as otherwise provided in this Act or this Annex, the Act and its annexes shall take effect on the date of enactment.
 
@@ -31,7 +42,7 @@ C.2.2. Measurement of deadlines
 Except as otherwise provided in this Annex, each deadline or implementation period in this Annex shall be measured from the date of enactment.
 
 C.2.3. Tier-based implementation sequence
-Implementation shall proceed by tier, with Tier 3 obligations taking effect first, Tier 2 obligations taking effect thereafter, and Tier 1 obligations taking effect last and in streamlined form, except where an earlier obligation expressly applies across all tiers or is triggered by serious hazard.
+Implementation shall proceed by tier, with Tier 4 and Tier 3 obligations taking effect first, Tier 2 obligations taking effect thereafter, Tier 1 obligations taking effect next in streamlined form, and Tier 0 obligations taking effect last and in the least burdensome form, except where an earlier obligation expressly applies across all tiers or is triggered by serious hazard.
 
 C.2.4. New releases and systems already in commerce
 This Annex distinguishes between Covered Systems first made subject to Public Release on or after an applicable compliance date and Covered Systems already in commerce before that date. Systems already in commerce shall receive the transitional treatment set forth in this Annex, but shall remain subject to immediate hazard, corrective action, recall, reporting, and enforcement obligations as otherwise provided by law.
@@ -43,24 +54,22 @@ C.2.6. No evasion by release characterization
 A person may not evade this Annex by fragmenting releases, characterizing a practical Public Release as private testing, shifting distribution form, withholding required public labeling from a release otherwise made generally accessible, or using another device that materially frustrates the application of this Act.
 
 C.3. Immediate Obligations on Enactment
+
 C.3.1. Immediate operation of sections 5, 8, and 9
-On the date of enactment, the universal manufacturing safety obligation in section 5, the prompt-injection and integrity-failure obligations in section 8, and the hazard restrictions and prohibitions reflected in section 9 and Annex A shall apply according to their terms.
+
+On the date of enactment, the universal manufacturing safety obligation in section 5, the prompt-injection and integrity-failure obligations in section 8, and the hazard restrictions and prohibitions reflected in section 9 and Annex A shall apply according to their terms to all Covered Systems across all tiers (Tier 0 through Tier 4). For the avoidance of doubt, Generation Event Logging obligations under section 12A are not immediately operative on enactment. Such obligations are subject to the dedicated staggered phase-in schedule established in Part C.20, which sequences logging implementation to follow the publication of NIST technical standards and the establishment of Logging Service Provider certification, with Tier 4 and Tier 3 systems subject to the earliest compliance deadlines and Tier 1 systems subject to a streamlined pathway on an extended timeline.
 
 C.3.2. Immediate serious adverse product event reporting
-The requirement in section 8 that serious adverse product events be reported not later than 72 hours after actual knowledge shall apply beginning on the date of enactment and shall not be delayed by any other provision of this Annex.
+The requirement in section 8 that serious adverse product events be reported not later than 72 hours after actual knowledge shall apply beginning on the date of enactment and shall not be delayed by any other provision of this Annex. For purposes of this subsection, circumvention, disabling, corruption, or evasion of Generation Event Logging systems or Content Identification Number embedding systems through prompt injection or related integrity failure shall constitute a serious adverse product event once the applicable Generation Event Logging obligations have taken effect under Part C.20.
 
 C.3.3. Immediate emergency containment and record preservation
-Upon actual knowledge or credible information that a Covered System is exhibiting or has exhibited conduct reasonably indicating catastrophic physical harm risk, severe cyber harm affecting critical systems, synthetic child sexual exploitation material generation or facilitation, serious democratic-process interference, or another comparably grave Prohibited Operational Characteristics Schedule hazard, a Provider shall promptly take reasonable containment measures within its control and preserve relevant records, logs, test artifacts, and remediation documentation.
+Upon actual knowledge or credible information that a Covered System is exhibiting or has exhibited conduct reasonably indicating a POCS-A hazard (catastrophic physical harm, mass violence, or critical infrastructure harm), a POCS-C hazard (severe cyber intrusion affecting critical systems), a POCS-G hazard (synthetic child sexual exploitation material generation or facilitation), a POCS-F hazard (serious democratic-process interference), or another comparably grave Prohibited Operational Characteristics Schedule hazard, a Provider shall promptly take reasonable containment measures within its control and preserve relevant records, logs, test artifacts, Generation Event Logs (where applicable and available), and remediation documentation.
 
 C.3.4. Existing legal reporting duties preserved
 Nothing in this Annex delays any mandatory reporting duty otherwise imposed by Federal or State criminal law or child-protection law.
 
 C.3.5. Recall, corrective action, and injunction authority preserved
 Nothing in this Annex limits corrective action, product recall, emergency suspension, or injunctive relief otherwise authorized by sections 20 and 22.
-
-C.4. Initial Federal Implementation Milestones
-C.4.1. Interim implementation notice
-Not later than 30 days after enactment, NTIA, in coordination with the agencies identified in section 14, shall publish an interim implementation notice describing initial compliance dates, temporary submission methods pending full portal functionality, contact channels, and priority treatment for high-hazard systems.
 
 C.4.2. Initial guidance
 Not later than 60 days after enactment, the Agency shall publish initial plain-language guidance addressing at minimum manufacturer licensing under section 10, product safety labels and manufacturing safety specifications under section 6, pre-market testing under section 11, adverse product event reporting and surveillance under sections 8 and 12, independent inspection under section 15, open-source and downstream distribution under section 16, and the operation of Annexes A, B, and C.
