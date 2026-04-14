@@ -30,6 +30,21 @@ _**We do not build intelligence without being rebuilt by it.**_
 
 Purpose: To establish a national product safety framework for advanced AI systems, applying the strongest safeguards to the highest-risk systems while preserving lower barriers for experimental designs, startups, and smaller innovators.
 
+##Final Documents
+ 
+*[First Read, Overview, and A reader's Guide Final]( )
+
+*[AIPS-D Core Bill Final]( )
+*[AIPS-D Core Section By Section Final]( ) 
+*[AIPS-D Annex A  POCs Final]( )
+*[AIPS-D Annex A  POCs Section By Section Final( ) 
+*[AIPS-D Annex B  Registration Framework]( )
+*[AIPS-D Annex B-1 FORGE Framework Final]( )
+*[AIPS-D Annex B, B-1 Section by Section Final]( ) 
+*[AIPS-D Annex C Final]( )
+*[AIPS-D Annex C Section by Section Final]( ) 
+
+
 *   [Pre-publication: First Read, Overview, and A reader's Guide](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/First-Read,-Overview-,-A-Reader's-Guide-:-prepublication-1.0)
 
 ##  AIPS-D The Bill (core)
