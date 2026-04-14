@@ -1,6 +1,7 @@
-AIPS‐D V3.1 Annex C Implementation Phase‐In Schedule
+AIPS‐D V3.2 Annex C Implementation Phase‐In Schedule
  
 Eugene S. Royal Jr. edited this page 2 weeks ago · [2 revisions](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V3.1-Annex-C-Implementation-Phase%E2%80%90In-Schedule/_history)
+
 ANNEX C
 Implementation Phase-In Schedule
 Artificial Intelligence Product Safety and Disclosure Act (AIPS-D) v3.1
@@ -139,68 +140,86 @@ C.5.5. Agency nonreadiness
 If compliance with a filing obligation would be impossible solely because the portal, required form, designated submission channel, or NIST technical standard is not yet available, the obligation shall attach upon the earlier of the Agency's or NIST's provision of the necessary mechanism or a reasonable interim alternative designated by the Agency. This subsection does not delay obligations under section 8, Part C.3, or other immediate hazard-response duties.
 
 C.6. Manufacturer Licensing Phase-In Under Section 10
-C.6.1. Tier 3 licensing start date
-Beginning 120 days after enactment, no Provider may make a Public Release of a new Tier 3 Covered System unless the Provider has obtained or timely applied for the manufacturer licensing identifier required by section 10, subject to the transition rules for systems already in commerce.
+
+C.6.1. Tier 4 and Tier 3 licensing start date
+Beginning 120 days after enactment, no Provider may make a Public Release of a new Tier 4 or Tier 3 Covered System unless the Provider has obtained or timely applied for the manufacturer licensing identifier required by section 10, subject to the transition rules for systems already in commerce. For Covered Systems meeting the Synthetic Media Realism Threshold, the licensing application shall include the Generation Event Logging certification and Content Identification Number attestation required by section 10.
 
 C.6.2. Tier 2 licensing start date
-Beginning 210 days after enactment, no Provider may make a Public Release of a new Tier 2 Covered System unless the Provider has obtained or timely applied for the manufacturer licensing identifier required by section 10.
+Beginning 210 days after enactment, no Provider may make a Public Release of a new Tier 2 Covered System unless the Provider has obtained or timely applied for the manufacturer licensing identifier required by section 10. For Covered Systems meeting the Synthetic Media Realism Threshold, the licensing application shall include the Generation Event Logging certification and Content Identification Number attestation required by section 10.
 
 C.6.3. Tier 1 licensing start date
-Beginning 300 days after enactment, no Provider may make a Public Release of a new Tier 1 Covered System unless the Provider has complied with the low-burden Tier 1 licensing lane under section 10, including any self-certification process established by this Act or by lawful implementing guidance.
+Beginning 300 days after enactment, no Provider may make a Public Release of a new Tier 1 Covered System unless the Provider has complied with the low-burden Tier 1 licensing lane under section 10, including any self-certification process established by this Act or by lawful implementing guidance. For Covered Systems meeting the Synthetic Media Realism Threshold, self-certification shall include the Generation Event Logging attestation required by section 10, utilizing the streamlined pathway established under section 12A(p).
 
-C.6.4. Timely-filed transition protection
+C.6.4. Tier 0 licensing treatment
+Tier 0 systems shall be subject to the least burdensome licensing pathway available under section 10. A Tier 0 system that does not generate novel content and does not meet the Synthetic Media Realism Threshold may satisfy licensing through minimal notification or registration as established by the Agency. Tier 0 licensing obligations shall take effect beginning 300 days after enactment, concurrent with the Tier 1 licensing start date, unless the Agency establishes an earlier date by rule.
+
+C.6.5. Timely-filed transition protection
 A Provider that submits a materially complete license filing by the applicable deadline may continue the covered release pending review unless the Agency determines that continued release would present an unreasonable risk of serious harm.
 
-C.6.5. Internal research and academic research
-Nothing in this Annex shall be construed to narrow the internal research and Academic Research Deployment treatment provided in section 10.
+C.6.6. Internal research and academic research
+Nothing in this Annex shall be construed to narrow the internal research and Academic Research Deployment treatment provided in section 10. Academic Research Deployments remain exempt from licensing but are not exempt from applicable POCS hazard restrictions under section 9 and Annex A. For Academic Research Deployments involving Covered Systems meeting the Synthetic Media Realism Threshold, the exemption from licensing does not exempt the deployment from Generation Event Logging obligations once such obligations have taken effect under Part C.20, except to the extent that the Agency establishes a research-specific logging pathway or exemption by rule.
 
 C.7. Product Safety Label and Manufacturing Safety Specifications Phase-In Under Section 6
-C.7.1. Tier 3 new-release labeling and specifications
-Beginning 150 days after enactment, no new Tier 3 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b) and filed the manufacturing safety specifications required by section 6(c), as applicable.
+
+C.7.1. Tier 4 and Tier 3 new-release labeling and specifications
+Beginning 150 days after enactment, no new Tier 4 or Tier 3 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b) and filed the manufacturing safety specifications required by section 6(c), as applicable. For Covered Systems meeting the Synthetic Media Realism Threshold, the product safety label shall include the synthetic media disclosures required by section 6(b), including confirmation of Generation Event Logging implementation, identification of the logging architecture or certified Logging Service Provider, the Verification API endpoint, and the Content Identification Number embedding methodology.
 
 C.7.2. Tier 2 new-release labeling and specifications
-Beginning 240 days after enactment, no new Tier 2 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b) and filed the manufacturing safety specifications required by section 6(c), as applicable.
+
+Beginning 240 days after enactment, no new Tier 2 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b) and filed the manufacturing safety specifications required by section 6(c), as applicable. For Covered Systems meeting the Synthetic Media Realism Threshold, the product safety label shall include the synthetic media disclosures required by section 6(b).
 
 C.7.3. Tier 1 new-release labeling
-Beginning 330 days after enactment, no new Tier 1 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b). Tier 1 systems shall not be required to file manufacturing safety specifications unless otherwise required by section 6(c) because the system is agentic and has external tools or external-action capability.
+Beginning 330 days after enactment, no new Tier 1 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b). Tier 1 systems shall not be required to file manufacturing safety specifications unless otherwise required by section 6(c) because the system is agentic and has external tools or external-action capability. For Covered Systems meeting the Synthetic Media Realism Threshold, the product safety label shall include the synthetic media disclosures required by section 6(b).
 
 C.7.4. Existing systems already in commerce
-A Covered System already in commerce on the date of enactment shall not be deemed unlawfully released solely because the section 6 product safety label or manufacturing safety specifications were not published or filed before enactment, provided that the Provider complies with the transition deadlines in Part XII of this Annex and addresses serious hazards in the interim.
+Beginning 330 days after enactment, concurrent with the Tier 1 labeling start date, no new Tier 0 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b). Tier 0 systems shall not be required to file manufacturing safety specifications unless the system is agentic and has external tools or external-action capability. Where a Tier 0 system does not generate novel content and does not meet the Synthetic Media Realism Threshold, the product safety label may be satisfied through a simplified format established by the Agency.
 
 C.7.5. Material update duty
-After initial publication or filing, a Provider shall update the product safety label or manufacturing safety specifications within a reasonable time, not to exceed 30 days after the Provider knew or should have known of a material change affecting tier, hazard profile, external-action capability, major modality, or material safety limitations.
+A Covered System already in commerce on the date of enactment shall not be deemed unlawfully released solely because the section 6 product safety label or manufacturing safety specifications were not published or filed before enactment, provided that the Provider complies with the transition deadlines in Part C.12 of this Annex and addresses serious hazards in the interim.
+
+C.7.6. Material update duty
+After initial publication or filing, a Provider shall update the product safety label or manufacturing safety specifications within a reasonable time, not to exceed 30 days after the Provider knew or should have known of a material change affecting tier, hazard profile, external-action capability, major modality, material safety limitations, logging architecture, Logging Service Provider, Verification API endpoint, or Content Identification Number embedding methodology.
 
 C.8. Pre-Market Product Safety Testing Phase-In Under Section 11
-C.8.1. Tier 3 testing start date
-Beginning 150 days after enactment, each Provider making a new Tier 3 Public Release shall complete pre-market product safety testing under section 11 sufficient to assess conformity with applicable product safety standards.
+
+C.8.1. Tier 4 and Tier 3 testing start date
+Beginning 150 days after enactment, each Provider making a new Tier 4 or Tier 3 Public Release shall complete pre-market product safety testing under section 11 sufficient to assess conformity with applicable product safety standards. For Covered Systems meeting the Synthetic Media Realism Threshold, pre-market testing shall include validation of the Generation Event Logging chain as specified in section 11, including verification that Generation Event Logging captures all required fields under section 12A(d), that Content Identification Number embedding meets NIST robustness standards under section 12A(e), and that the Verification API returns accurate provenance information for test outputs.
 
 C.8.2. Tier 2 testing start date
-Beginning 240 days after enactment, each Provider making a new Tier 2 Public Release shall complete pre-market product safety testing under section 11.
+Beginning 240 days after enactment, each Provider making a new Tier 2 Public Release shall complete pre-market product safety testing under section 11. For Covered Systems meeting the Synthetic Media Realism Threshold, pre-market testing shall include validation of the Generation Event Logging chain as specified in section 11.
 
 C.8.3. Tier 1 testing treatment
 Tier 1 systems shall not be subject to mandatory pre-market testing under section 11 unless otherwise required by law, by reclassification, or because the system does not in fact qualify for Tier 1 treatment.
 
-C.8.4. Existing systems
+C.8.4. Tier 0 testing treatment
+Tier 0 systems shall not be subject to mandatory pre-market testing under section 11. Nothing in this subsection limits the Agency's authority to require testing upon reclassification or upon credible evidence that a system classified as Tier 0 does not in fact qualify for Tier 0 treatment.
+
+C.8.5. Existing systems
 A Covered System already in commerce on the date of enactment need not undergo full new-release testing solely because of enactment, but shall be subject to transition testing, targeted testing upon material modification, and post-market surveillance to the extent provided in this Annex and section 12.
 
-C.8.5. Material modification treated as new release
-A material modification that significantly changes capability, autonomy, external tools, deployment scale, relational design, synthetic-media functionality, or hazard proximity shall be treated as a new release for purposes of section 11 unless the Agency determines that a narrower supplemental testing pathway is sufficient.
+C.8.6. Material modification treated as new release
+A material modification that significantly changes capability, autonomy, external tools, deployment scale, relational design, synthetic-media functionality, logging architecture, Content Identification Number embedding methodology, Verification API configuration, or hazard proximity shall be treated as a new release for purposes of section 11 unless the Agency determines that a narrower supplemental testing pathway is sufficient.
 
 C.9. Adverse Product Event Reporting and Post-Market Product Surveillance Phase-In Under Sections 8 and 12
-C.9.1. Immediate serious-event rule preserved
-Nothing in this Part delays the 72-hour serious adverse product event reporting requirement in section 8.
+
+C.9.1.C.9.1. Immediate serious-event rule preserved
+
+Nothing in this Part delays the 72-hour serious adverse product event reporting requirement in section 8. For purposes of section 8, circumvention, disabling, corruption, or evasion of Generation Event Logging systems or Content Identification Number embedding systems shall constitute a serious adverse product event reportable under the 72-hour rule beginning on the date on which the Provider's Generation Event Logging obligations take effect under the tier-specific schedule established in Part C.20.
 
 C.9.2. Tier 3 section 12 surveillance start date
-Beginning 150 days after enactment, Tier 3 Providers shall maintain the section 12 procedures and post-market product surveillance program required for their systems.
+Beginning 150 days after enactment, Tier 4 and Tier 3 Providers shall maintain the section 12 procedures and post-market product surveillance program required for their systems. For Covered Systems meeting the Synthetic Media Realism Threshold, post-market surveillance shall include monitoring of Generation Event Log integrity and Content Identification Number persistence across distribution channels as required by section 12, beginning on the date on which the Provider's Generation Event Logging obligations take effect under Part C.20.
 
 C.9.3. Tier 2 section 12 surveillance start date
-Beginning 240 days after enactment, Tier 2 Providers shall maintain the section 12 procedures and post-market product surveillance program required for their systems.
+Beginning 240 days after enactment, Tier 2 Providers shall maintain the section 12 procedures and post-market product surveillance program required for their systems. For Covered Systems meeting the Synthetic Media Realism Threshold, post-market surveillance shall include monitoring of Generation Event Log integrity and Content Identification Number persistence beginning on the date on which the Provider's Generation Event Logging obligations take effect under Part C.20.
 
 C.9.4. Tier 1 section 12 procedures
-Beginning 330 days after enactment, Tier 1 Providers shall maintain at least baseline procedures for detecting, documenting, preserving, reporting, and remediating adverse product events. Tier 1 systems shall not be subject to the full Tier 2 or Tier 3 surveillance expectations unless reclassified or otherwise required by law.
+Beginning 330 days after enactment, Tier 1 Providers shall maintain at least baseline procedures for detecting, documenting, preserving, reporting, and remediating adverse product events. Tier 1 systems shall not be subject to the full Tier 2 or Tier 3 surveillance expectations unless reclassified or otherwise required by law. For Tier 1 Covered Systems meeting the Synthetic Media Realism Threshold, baseline procedures shall include monitoring of Generation Event Logging system functionality beginning on the date on which the Provider's logging obligations take effect under the streamlined pathway in Part C.20.
 
 C.9.5. Existing systems baseline monitoring
-Beginning 150 days after enactment, any Provider of a Tier 2 or Tier 3 system already in commerce shall maintain at least baseline complaint intake, incident review, escalation, and record-preservation procedures for serious product hazards and adverse product events.
+Beginning 330 days after enactment, concurrent with the Tier 1 start date, Tier 0 Providers shall maintain at minimum complaint intake and record-preservation procedures for serious adverse product events. Tier 0 systems shall not be subject to post-market surveillance programs unless reclassified or otherwise required by law.
+
+C.9.6. Existing systems baseline monitoring
+Beginning 150 days after enactment, any Provider of a Tier 4, Tier 3, or Tier 2 system already in commerce shall maintain at least baseline complaint intake, incident review, escalation, and record-preservation procedures for serious product hazards and adverse product events. For existing systems meeting the Synthetic Media Realism Threshold, baseline monitoring shall include Generation Event Log integrity monitoring beginning on the date on which the Provider's logging obligations take effect under Part C.20.
 
 C.10. Product Hazard Classification and Reclassification Implementation Under Section 13
 C.10.1. Provisional classification on enactment
