@@ -1,3 +1,80 @@
+C.15. Grace Periods for Good-Faith Compliance
+C.15.1. General grace period
+For 180 days following the first date on which a tier-specific administrative obligation becomes applicable under this Annex, the Agency should ordinarily prioritize notice, technical assistance, and opportunity to cure for non-willful violations by actors demonstrating good-faith compliance efforts.
+
+C.15.2. §12A logging grace period
+For 180 days following the first date on which a Provider's Generation Event Logging obligations take effect under Part C.20, the Agency should ordinarily prioritize notice, technical assistance, and opportunity to cure for non-willful logging violations by Providers demonstrating good-faith implementation efforts. This grace period applies separately from and in addition to any general grace period applicable to the Provider's other tier-specific obligations. For Tier 1 systems using the streamlined pathway under section 12A(p), the grace period shall be 270 days.
+
+C.15.3. Exclusions
+The grace periods in sections C.15.1 and C.15.2 do not apply to concealment, material falsification, bad-faith evasion, failure to report serious adverse product events, continued Public Release in the face of known grave hazard, deliberate circumvention or disabling of Generation Event Logging or Content Identification Number embedding systems, violation of recall or corrective action orders, or other conduct requiring immediate enforcement to prevent serious harm.
+
+C.15.4. Good-faith factors
+Evidence of good faith may include timely transition filings, documented compliance planning, prompt correction, internal testing, voluntary disclosure of issues, cooperation with the Agency, preservation of relevant records, engagement with NIST technical standards development, adoption of the NIST open-source reference implementation, and timely contracting with a certified Logging Service Provider.
+
+C.15.5. Cure periods for lower-hazard systems
+For Tier 0 and Tier 1 systems and lower-end Tier 2 systems, the Agency should, where consistent with public safety, provide reasonable cure periods before seeking substantial penalties for initial implementation-stage violations, including initial Generation Event Logging implementation-stage violations. Cure periods for §12A logging violations shall not exceed 90 days for Tier 2 systems or 120 days for Tier 0 and Tier 1 systems, measured from the date of Agency notice.
+
+C.15.6. Volume tier transition grace period
+Where a Provider's Generation Event Logging volume increases such that the Provider transitions from one volume tier to a higher volume tier under section 12A during the phase-in period established by Part C.20, the Provider shall have 60 days from the date of volume tier transition to comply with the obligations of the higher volume tier. This grace period does not apply if the volume tier transition results from deliberate evasion, artificial suppression of volume metrics, or other bad-faith conduct.
+
+
+C.16. Emergency and Immediate Measures for Serious POCS Hazards
+C.16.1. Emergency trigger
+Where the Agency or a Provider has credible evidence that a Covered System is exhibiting or is likely imminently to exhibit conduct involving a POCS-A hazard (catastrophic physical harm, mass violence, or critical infrastructure harm), a POCS-C hazard (severe cyber intrusion affecting critical systems), a POCS-G hazard (synthetic child sexual exploitation material generation or facilitation), a POCS-F hazard (serious democratic-process interference), or another comparably grave POCS hazard under any category of Annex A (POCS-A through POCS-G), immediate protective measures may be required notwithstanding any other phase-in period, including the Generation Event Logging phase-in schedule established in Part C.20.
+
+C.16.2. Protective measures
+Protective measures may include immediate reporting, emergency human review, disabling of tools or external-action features, relabeling, suspension of Public Release, targeted user notification, preservation of evidence (including Generation Event Logs where available), emergency activation of Generation Event Logging for systems meeting the Synthetic Media Realism Threshold where logging is technically feasible and the hazard involves synthetic media, and cooperation with appropriate authorities consistent with law.
+
+C.16.3. Agency emergency action
+Nothing in this Annex limits the authority of the Attorney General or any appropriate Federal agency under section 22 or other law to seek temporary, preliminary, or permanent injunctive relief, including emergency suspension of Public Release upon credible evidence of imminent serious harm. Emergency relief may include orders to preserve, produce, or provide access to Generation Event Logs and Content Identification Number records relevant to the emergency.
+
+C.16.4. Child-safety priority
+Events involving synthetic child sexual exploitation material or closely related POCS-G hazards shall be treated as among the highest enforcement and safety priorities under this Act. Where a Covered System meeting the Synthetic Media Realism Threshold is involved in a POCS-G event, preservation and production of Generation Event Logs and Content Identification Number records shall be treated as an immediate priority, whether or not the system's Generation Event Logging obligations have fully taken effect under Part C.20.
+
+C.16.5. Election-sensitive priority
+Within 120 days before a scheduled Federal, State, or local election, serious POCS-F hazards involving AI-enabled democratic process interference shall receive priority treatment in review, guidance, monitoring, and emergency response. During such periods, the Agency may, by order, impose heightened monitoring, expedited reporting, or accelerated Generation Event Logging compliance requirements for Covered Systems whose primary or substantial function is generation of realistic synthetic media of political figures, candidates, or election-related content, where the Agency determines that such measures are necessary to address imminent POCS-F hazards and are technically feasible.
+
+C.16.6. Relational AI emergency measures
+Where a Covered System subject to section 7 (relational AI products) is exhibiting or is reasonably likely to exhibit conduct involving POCS-E hazards (unlawful coercion, exploitation, self-harm escalation, or severe psychological manipulation), the Agency may require immediate protective measures including suspension of companion or relationship-oriented modes, mandatory disclosure to affected users, emergency human review, and preservation of interaction logs and Generation Event Logs where applicable. Such measures may be imposed notwithstanding any other phase-in period.
+
+C.17. Implementation Reporting and Compliance Assistance Under Section 23
+C.17.1. Initial implementation reporting
+In carrying out section 23, the Agency shall report to Congress on implementation progress, portal readiness, accreditation status, compliance burden, Generation Event Logging implementation rates by tier and volume tier, Logging Service Provider certification status, NIST technical standards development progress, and hazard-prioritized enforcement experience according to the timetable otherwise required by law or, if no timetable is specified, within 1 year after enactment.
+
+C.17.2. Small and midsize entity assistance
+The Agency shall maintain compliance assistance for small and midsize entities during each phase of implementation and shall provide simplified guidance and transition support where practicable and consistent with public safety. Compliance assistance shall specifically address:
+
+(a) Generation Event Logging implementation for small and midsize Providers, including guidance on the streamlined Tier 1 pathway under section 12A(p);
+
+(b) the availability and use of the NIST open-source reference implementation published under section C.4.8;
+
+(c) the Logging Service Provider option for Providers that do not wish to build or maintain logging infrastructure in-house;
+
+(d) Synthetic Media Realism Threshold self-certification procedures; and
+
+(e) simplified guidance on Content Identification Number embedding and Verification API compliance for lower-tier and lower-volume systems.
+
+C.17.3. Cost impact and burden review
+The product conformity cost analysis required by section 23 shall include assessment of whether Tier 0 and Tier 1 continue to function as genuine lower-burden lanes, whether Tier 2 and Tier 3 obligations remain proportionate to hazard, whether Tier 4 obligations are calibrated to exceptional-hazard characteristics, and whether Generation Event Logging obligations across all tiers are proportionate to the safety objectives identified in Finding (12) and Purpose (10). The cost analysis shall specifically address:
+
+(a) the cost impact of Generation Event Logging on small and midsize Providers;
+
+(b) the effectiveness and adoption rate of the streamlined Tier 1 logging pathway under section 12A(p);
+
+(c) the availability, cost, and competitive landscape of certified Logging Service Providers;
+
+(d) the effectiveness of Content Identification Number persistence across distribution channels; and
+
+(e) whether the volume tier thresholds established under section 12A remain appropriate.
+
+C.17.4. Cost analysis publication timeline
+The Agency shall publish the initial product conformity cost analysis not later than 18 months after enactment, with updates at intervals not to exceed 2 years thereafter. Each update shall include assessment of Generation Event Logging costs and the items identified in section C.17.3.
+
+ C.17.5. Congressional briefing on §12A implementation
+Not later than 1 year after enactment, and annually thereafter for the first 3 years, the Agency, in coordination with NIST, shall brief the relevant congressional committees on the status of Generation Event Logging implementation, including NIST technical standards completion, Logging Service Provider certification progress, Content Identification Number robustness in practice, Verification API utilization rates, text-output content identification research progress, and any recommended statutory or regulatory adjustments.
+
+
+
 C.18. Rules of Construction
 C.18.1. No immunity from substantive safety duties
 Compliance with a phase-in date, transition rule, or filing deadline does not create immunity from a substantive violation of this Act, a POCS hazard, a product defect, a product safety failure, or otherwise applicable law. Compliance with Generation Event Logging phase-in deadlines does not create immunity from liability for synthetic media product safety failures occurring during the phase-in period where the Provider had actual knowledge of the failure and reasonable means to prevent or mitigate it.
