@@ -71,30 +71,72 @@ Nothing in this Annex delays any mandatory reporting duty otherwise imposed by F
 C.3.5. Recall, corrective action, and injunction authority preserved
 Nothing in this Annex limits corrective action, product recall, emergency suspension, or injunctive relief otherwise authorized by sections 20 and 22.
 
+C.4. Initial Federal Implementation Milestones
+C.4.1. Interim implementation notice
+Not later than 30 days after enactment, NTIA, in coordination with the agencies identified in section 14, shall publish an interim implementation notice describing initial compliance dates, temporary submission methods pending full portal functionality, contact channels, priority treatment for high-hazard systems, and initial guidance on the staggered Generation Event Logging phase-in schedule established in Part C.20.
+
 C.4.2. Initial guidance
-Not later than 60 days after enactment, the Agency shall publish initial plain-language guidance addressing at minimum manufacturer licensing under section 10, product safety labels and manufacturing safety specifications under section 6, pre-market testing under section 11, adverse product event reporting and surveillance under sections 8 and 12, independent inspection under section 15, open-source and downstream distribution under section 16, and the operation of Annexes A, B, and C.
+Not later than 60 days after enactment, the Agency shall publish initial plain-language guidance addressing at minimum manufacturer licensing under section 10, product safety labels and manufacturing safety specifications under section 6, pre-market testing under section 11, adverse product event reporting and surveillance under sections 8 and 12, Generation Event Logging obligations under section 12A (including the Synthetic Media Realism Threshold, Content Identification Number embedding, Verification API, and Logging Service Provider certification), independent inspection under section 15, open-source and downstream distribution under section 16, and the operation of Annexes A, B, B-1, and C.
 
 C.4.3. Standard forms and templates
-Not later than 90 days after enactment, the Agency shall publish standard forms, required data fields, or minimum templates for licensing submissions, public product safety labels, confidential manufacturing safety specifications, adverse product event reports, tier classification submissions, inspection-related submissions, and transition filings for systems already in commerce.
+Not later than 90 days after enactment, the Agency shall publish standard forms, required data fields, or minimum templates for licensing submissions, public product safety labels, confidential manufacturing safety specifications, adverse product event reports, tier classification submissions, inspection-related submissions, transition filings for systems already in commerce, Generation Event Logging compliance attestations, Synthetic Media Realism Threshold self-certification forms, and Logging Service Provider certification applications.
 
 C.4.4. Initial technical protocols
-Not later than 120 days after enactment, the Agency, with technical support from NIST and relevant coordination from CISA and other appropriate agencies, shall publish initial testing, reporting, and inspection protocols reasonably sufficient to support compliance by Tier 3 and Tier 2 systems.
+Not later than 120 days after enactment, the Agency, with technical support from NIST and relevant coordination from CISA and other appropriate agencies, shall publish initial testing, reporting, and inspection protocols reasonably sufficient to support compliance by Tier 4, Tier 3, and Tier 2 systems, including protocols for Generation Event Logging chain validation, Content Identification Number robustness testing, and Verification API functionality testing.
 
-C.4.5. Rolling supplemental guidance
+C.4.5. NIST §12A technical standards milestone
+Not later than 90 days after enactment, NIST shall publish initial technical standards for the eleven categories identified in section 12A(n)(1), including at minimum:
+
+(a) Generation Event Log format, structure, and tamper-evidence requirements;
+(b) Generation Event Identifier format and uniqueness standards;
+(c) Content Identification Number embedding methodology and robustness standards;
+(d) Verification API specification and query-response format;
+(e) Logging Service Provider technical and security certification criteria;
+(f) Volume tier threshold definitions and measurement methodology;
+(g) Integrity commitment assessment criteria;
+(h) Retention period implementation guidance;
+(i) Text-output content identification research program parameters;
+(j) C2PA compatibility and recognition determination criteria; and
+(k) Open-source reference implementation specifications.
+
+NIST may publish standards on a rolling basis within the 90-day period, provided that standards necessary for Tier 4 and Tier 3 compliance are prioritized. Failure to publish all eleven categories within 90 days shall not delay obligations for categories whose standards have been published, but shall trigger the Agency nonreadiness provision in section C.5.4 for obligations dependent on unpublished standards.
+
+C.4.6. NIST funding contingency
+If NIST certifies to the Agency that appropriated funds are insufficient to meet the technical standards milestones in section C.4.5 within the specified timeline, NIST shall publish a revised timeline not to exceed an additional 60 days and shall identify the specific standards affected. The Agency shall adjust dependent compliance deadlines in Part C.20 accordingly, provided that no adjustment shall delay compliance by more than 60 days beyond the otherwise applicable date and that no adjustment shall affect immediate obligations under Part C.3 or emergency measures under Part C.16.
+
+C.4.7. Text-output content identification research program
+Not later than 120 days after enactment, NIST shall initiate the text-output content identification research program contemplated by section 12A, with an initial progress report due not later than 1 year after enactment and a feasibility determination due not later than 2 years after enactment.
+
+C.4.8. Open-source reference implementation
+Not later than 150 days after enactment, NIST shall publish an open-source reference implementation for Generation Event Logging, Content Identification Number embedding, and Verification API integration sufficient to enable small and midsize Providers and open-source developers to achieve compliance using publicly available tools.
+
+C.4.9. Rolling supplemental guidance
 The Agency may issue supplemental guidance, examples, model forms, and interpretive aids on a rolling basis. Failure to issue supplemental guidance shall not by itself delay an obligation otherwise effective under this Annex unless compliance would be impossible without an Agency-issued form, protocol, or accreditation mechanism not yet made available.
 
 C.5. One-Stop Portal and Submission Readiness
 C.5.1. Initial portal launch
+Not later than 120 days after enactment, NTIA shall launch the one-stop portal required by section 17 with sufficient functionality to receive, at minimum, Tier 4 and Tier 3 licensing filings, public product safety labels, confidential manufacturing safety specifications, serious adverse product event reports, transition filings, and Generation Event Logging compliance attestations.
+
 Not later than 120 days after enactment, NTIA shall launch the one-stop portal required by section 17 with sufficient functionality to receive, at minimum, Tier 3 licensing filings, public product safety labels, confidential manufacturing safety specifications, serious adverse product event reports, and transition filings.
 
 C.5.2. Staged portal functionality
-NTIA may phase in additional portal features after initial launch, including Tier 2 and Tier 1 submission workflows, public search functionality, reporting links, inspection coordination tools, and crosswalk support, provided that the core high-hazard functions described in section C.5.1 are available by the deadline stated therein.
+NTIA may phase in additional portal features after initial launch, including Tier 2, Tier 1, and Tier 0 submission workflows, public search functionality, reporting links, inspection coordination tools, crosswalk support, Synthetic Media Realism Threshold self-certification submission, Logging Service Provider certification tracking, Verification API registry, and Generation Event Log integrity monitoring dashboards, provided that the core high-hazard functions described in section C.5.1 are available by the deadline stated therein.
 
-C.5.3. Interim submissions before portal launch
+C.5.3. §12A portal functions operational dates
+The following §12A-specific portal functions shall be operational by the dates indicated:
+
+(a) Generation Event Logging compliance attestation intake — not later than 120 days after enactment (concurrent with initial portal launch);
+(b) Logging Service Provider certification application intake — not later than 150 days after enactment;
+(c) Synthetic Media Realism Threshold self-certification submission — not later than 150 days after enactment;
+(d) Verification API registry and endpoint publication — not later than 180 days after enactment;
+(e) Generation Event Log integrity monitoring dashboard — not later than 210 days after enactment;
+(f) Volume tier reporting and transition tracking — not later than 240 days after enactment.
+
+C.5.4. Interim submissions before portal launch
 Before full portal availability, the Agency shall accept secure interim submissions through methods identified in the interim implementation notice. A timely submission made through an approved interim method shall be treated as timely for purposes of this Act.
 
-C.5.4. Agency nonreadiness
-If compliance with a filing obligation would be impossible solely because the portal, required form, or designated submission channel is not yet available, the obligation shall attach upon the earlier of the Agency’s provision of the necessary mechanism or a reasonable interim alternative designated by the Agency. This subsection does not delay obligations under section 8 or other immediate hazard-response duties.
+C.5.5. Agency nonreadiness
+If compliance with a filing obligation would be impossible solely because the portal, required form, designated submission channel, or NIST technical standard is not yet available, the obligation shall attach upon the earlier of the Agency's or NIST's provision of the necessary mechanism or a reasonable interim alternative designated by the Agency. This subsection does not delay obligations under section 8, Part C.3, or other immediate hazard-response duties.
 
 C.6. Manufacturer Licensing Phase-In Under Section 10
 C.6.1. Tier 3 licensing start date
