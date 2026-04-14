@@ -223,32 +223,35 @@ Beginning 150 days after enactment, any Provider of a Tier 4, Tier 3, or Tier 2 
 
 C.10. Product Hazard Classification and Reclassification Implementation Under Section 13
 C.10.1. Provisional classification on enactment
-On and after enactment, Annex B shall govern provisional product hazard classification for implementation purposes.
+On and after enactment, Annex B and Annex B-1 shall govern provisional product hazard classification for implementation purposes across all five tiers (Tier 0 through Tier 4). The FORGE technical classification method established in Annex B-1, including the model/deployment distinction, tier criteria, decision rules, and reclassification standards, shall be the controlling methodology for provisional classification.
 
 C.10.2. Provider proposed tier for new releases
-For a Covered System first publicly released after enactment, the Provider shall identify a proposed tier in connection with the applicable filings, labels, or transition materials required by this Act.
+For a Covered System first publicly released after enactment, the Provider shall identify a proposed tier (Tier 0 through Tier 4) in connection with the applicable filings, labels, or transition materials required by this Act. For Covered Systems capable of generating synthetic media, the proposed tier submission shall indicate whether the system meets or is reasonably likely to meet the Synthetic Media Realism Threshold, and if so, shall identify the Provider's intended Generation Event Logging compliance pathway.
 
 C.10.3. Provider proposed tier for existing systems
-For a Covered System already in commerce on the date of enactment, the Provider shall submit a proposed tier not later than the applicable transition deadline in Part XII.
+For a Covered System already in commerce on the date of enactment, the Provider shall submit a proposed tier (Tier 0 through Tier 4) not later than the applicable transition deadline in Part C.12. The proposed tier submission shall include the Synthetic Media Realism Threshold self-certification required by section 12A where applicable.
 
 C.10.4. Agency review and interim treatment
-Pending Agency acceptance, modification, or rejection of a proposed tier, the system shall be treated according to the Provider’s proposed tier unless the Agency imposes interim higher-tier treatment based on credible evidence of greater hazard.
+Pending Agency acceptance, modification, or rejection of a proposed tier, the system shall be treated according to the Provider's proposed tier unless the Agency imposes interim higher-tier treatment based on credible evidence of greater hazard. Where the Agency determines that a system proposed as Tier 0, Tier 1, or Tier 2 meets the criteria for a higher tier under Annex B-1, the Agency may impose interim treatment at the higher tier pending formal reclassification, provided that the Provider receives notice and an opportunity for expedited review.
 
 C.10.5. Reclassification compliance adjustment
-Where a Covered System is reclassified upward, the Provider shall comply with newly applicable obligations not later than 30 days after final notice, unless the Agency sets a shorter period for urgent risk or a modestly longer period for specific transition steps consistent with public safety.
+Where a Covered System is reclassified upward, the Provider shall comply with newly applicable obligations not later than 30 days after final notice, unless the Agency sets a shorter period for urgent risk or a modestly longer period for specific transition steps consistent with public safety. Where reclassification to a higher tier triggers Generation Event Logging obligations that were not previously applicable, the Provider shall implement logging within the 30-day compliance adjustment period or within the applicable §12A phase-in deadline under Part C.20, whichever is later.
 
-C.10.6. Recurring-event trigger
-Recurring serious adverse product events, repeated Annex A proximity, or repeated material deviation from the product safety label may trigger prompt reclassification review.
+C.10.6. Reclassification and Synthetic Media Realism Threshold
+Where a reclassification review reveals that a Covered System meets or has come to meet the Synthetic Media Realism Threshold, the Provider shall comply with applicable Generation Event Logging obligations under section 12A within the timeline established by Part C.20 for the system's new tier, or within 30 days after the reclassification determination, whichever is later. The Synthetic Media Realism Threshold determination may serve as an independent input to reclassification review under Annex B-1.
 
+C.10.7. Recurring-event trigger
+Recurring serious adverse product events, repeated Annex A proximity, repeated material deviation from the product safety label, or repeated Generation Event Logging failures may trigger prompt reclassification review.
 C.11. Independent Product Safety Inspection and Inspector Accreditation Under Section 15
 C.11.1. Accreditation program launch
-Not later than 150 days after enactment, the Agency shall establish and publish standards and procedures for accreditation of independent product safety inspectors under section 15, including conflict-of-interest safeguards, confidentiality protections, and tier-appropriate technical competency standards.
+
+Not later than 150 days after enactment, the Agency shall establish and publish standards and procedures for accreditation of independent product safety inspectors under section 15, including conflict-of-interest safeguards, confidentiality protections, and tier-appropriate technical competency standards. Accreditation standards shall include competency requirements for inspection of Generation Event Logging systems, Content Identification Number embedding, Verification API functionality, and Generation Event Log integrity for inspectors assigned to systems meeting the Synthetic Media Realism Threshold.
 
 C.11.2. Interim high-hazard inspection authority
-Beginning 150 days after enactment, the Agency may conduct, direct, or recognize interim inspections for Tier 3 systems and for any system reasonably believed to present serious hazard, whether or not full accreditation rollout has been completed.
+Beginning 150 days after enactment, the Agency may conduct, direct, or recognize interim inspections for Tier 4 and Tier 3 systems and for any system reasonably believed to present serious hazard, whether or not full accreditation rollout has been completed. Interim inspections of systems meeting the Synthetic Media Realism Threshold may include assessment of Generation Event Logging readiness where the system's logging obligations have taken effect under Part C.20.
 
-C.11.3. Tier 3 inspection start date
-Beginning 180 days after enactment, each new Tier 3 Public Release shall be subject to the pre-release inspection requirements of section 15, and Tier 3 systems may be subject to periodic inspection thereafter according to section 15.
+C.11.3. Tier 4 and Tier 3 inspection start date
+Beginning 180 days after enactment, each new Tier 4 or Tier 3 Public Release shall be subject to the pre-release inspection requirements of section 15, and Tier 4 and Tier 3 systems may be subject to periodic inspection thereafter according to section 15. For Tier 4 systems, inspection shall include specialized assessment of exceptional-hazard characteristics, including self-modification capacity, infrastructure control interfaces, collective interaction behavior, and uncharacterized capabilities, in addition to standard inspection elements.
 
 C.11.4. Tier 2 inspection start date
 Beginning 270 days after enactment, each new Tier 2 Public Release shall be subject to the pre-release inspection requirements of section 15.
@@ -256,23 +259,54 @@ Beginning 270 days after enactment, each new Tier 2 Public Release shall be subj
 C.11.5. Tier 1 inspection treatment
 Tier 1 systems shall not require mandatory inspection before Public Release absent cause, credible evidence of serious hazard, material reclassification risk, or another specific basis authorized by this Act.
 
-C.11.6. Audit-once portability
-The Agency shall implement section 15’s audit-once portability principle to the maximum extent practicable beginning with the launch of the accreditation program.
+C.11.7. §12A expanded inspection scope effective date
+Beginning on the date on which Generation Event Logging obligations take effect for a given tier under Part C.20, independent product safety inspections under section 15 for systems of that tier meeting the Synthetic Media Realism Threshold shall include assessment of:
+
+(a) Generation Event Log completeness, accuracy, and tamper-evidence;
+(b) Content Identification Number embedding robustness and persistence;
+(c) Verification API functionality, accuracy, and availability;
+(d) Logging Service Provider certification status and compliance (where applicable);
+(e) Integrity commitment implementation and assessment results under section 12A(f)(9); and
+(f) Retention obligation compliance under section 12A.
+
+C.11.8. Third-party audit timeline
+Not later than 1 year after the date on which a Provider's Generation Event Logging obligations take effect under Part C.20, and periodically thereafter at intervals not to exceed 2 years, Providers of Tier 4, Tier 3, and Tier 2 systems meeting the Synthetic Media Realism Threshold shall obtain an independent third-party audit of Generation Event Logging compliance, including log integrity, Content Identification Number persistence, and Verification API accuracy. The Agency shall publish third-party audit standards and approved auditor qualifications not later than 270 days after enactment.
+
+C.11.9. Audit-once portability
+The Agency shall implement section 15's audit-once portability principle to the maximum extent practicable beginning with the launch of the accreditation program. Where a Provider has obtained a qualifying third-party audit under section C.11.8, the results shall be accepted for purposes of the next periodic inspection to the maximum extent consistent with public safety.
 
 C.12. Transition Rules for Systems Already in Commerce
 C.12.1. General transition rule
-A Covered System already in commerce on the date of enactment may remain in commerce during the applicable transition period if the Provider acts in good faith to comply with this Annex, timely submits required materials, and promptly addresses serious hazards.
+A Covered System already in commerce on the date of enactment may remain in commerce during the applicable transition period if the Provider acts in good faith to comply with this Annex, timely submits required materials, and promptly addresses serious hazards. For systems meeting the Synthetic Media Realism Threshold, the transition period includes preparation for Generation Event Logging compliance within the timeline established by Part C.20.
 
-C.12.2. Existing Tier 3 systems
-A Provider of a Covered System already in commerce that is proposed or determined to be Tier 3 shall, not later than 150 days after enactment, publish the product safety label, submit the proposed tier, and file applicable manufacturing safety specifications; not later than 180 days after enactment, satisfy applicable licensing and inspection intake requirements; and not later than 210 days after enactment, complete baseline transition testing or equivalent Agency-approved evidence of conformity.
+C.12.2. Existing Tier 4 and Tier 3 systems
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 4 or Tier 3 shall:
+
+(a) not later than 150 days after enactment, publish the product safety label (including synthetic media disclosures where applicable), submit the proposed tier (including the Synthetic Media Realism Threshold self-certification where applicable), and file applicable manufacturing safety specifications;
+
+(b) not later than 180 days after enactment, satisfy applicable licensing and inspection intake requirements; and
+
+(c) not later than 210 days after enactment, complete baseline transition testing or equivalent Agency-approved evidence of conformity, including Generation Event Logging chain validation for systems meeting the Synthetic Media Realism Threshold where logging obligations have taken effect under Part C.20.
 
 C.12.3. Existing Tier 2 systems
-A Provider of a Covered System already in commerce that is proposed or determined to be Tier 2 shall, not later than 240 days after enactment, publish the product safety label, submit the proposed tier, and file applicable manufacturing safety specifications; and not later than 300 days after enactment, satisfy applicable licensing and transition testing requirements.
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 2 shall:
 
+(a) not later than 240 days after enactment, publish the product safety label (including synthetic media disclosures where applicable), submit the proposed tier (including the Synthetic Media Realism Threshold self-certification where applicable), and file applicable manufacturing safety specifications; and
+
+(b) not later than 300 days after enactment, satisfy applicable licensing and transition testing requirements, including Generation Event Logging chain validation for systems meeting the Synthetic Media Realism Threshold where logging obligations have taken effect under Part C.20.
 C.12.4. Existing Tier 1 systems
+
 A Provider of a Covered System already in commerce that is proposed or determined to be Tier 1 shall, not later than 330 days after enactment, publish the required product safety label and complete any required low-burden licensing or transition filing applicable to Tier 1.
 
-C.12.5. No grandfathering of serious hazard
+C.12.4. Existing Tier 1 systems
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 1 shall, not later than 330 days after enactment, publish the required product safety label (including synthetic media disclosures where applicable) and complete any required low-burden licensing or transition filing applicable to Tier 1, including Synthetic Media Realism Threshold self-certification and Generation Event Logging attestation using the streamlined pathway under section 12A(p) where applicable.
+C.12.5. Existing Tier 0 systems
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 0 shall, not later than 330 days after enactment, concurrent with the Tier 1 transition deadline, publish the required product safety label and complete any required minimal notification or registration filing. Tier 0 systems that do not meet the Synthetic Media Realism Threshold shall not be required to submit logging-related transition materials.
+
+C.12.6. Generation Event Logging transition for existing systems
+For a Covered System already in commerce that meets the Synthetic Media Realism Threshold, the Provider shall implement Generation Event Logging in accordance with the tier-specific phase-in schedule established in Part C.20. The transition deadlines in sections C.12.2 through C.12.5 govern labeling, licensing, and classification transition; the Part C.20 deadlines govern logging infrastructure implementation. Where both deadlines apply, the Provider shall comply with each by the applicable date.
+
+C.12.7. No grandfathering of serious hazard
 Nothing in this Part creates grandfathering for a Covered System that presents an unreasonable risk of serious harm. The Agency may require corrective action, emergency restrictions, relabeling, suspension of features, recall, or withdrawal notwithstanding preexisting market status.
 
 C.13. Open-Source and Downstream Distribution Transition Under Section 16
