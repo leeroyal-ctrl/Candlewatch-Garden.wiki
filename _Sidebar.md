@@ -22,6 +22,8 @@ _**We do not build intelligence without being rebuilt by it.**_
 *   [Congressional AI Caucus Contacts ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Contact-List-for-the-main-congressional-AI-caucuses)
 *   [4-12-26 Next prompt workflow ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%9012%E2%80%90-next-prompt-patch-list)
 *   [AIPS-D Act Purpose & Summary v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%9011%E2%80%9026-Engineered-Prompt-for-Next-AIPS%E2%80%90D-steps)
+*   [4-14-26 workflow ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Next-workflow-4%E2%80%9014%E2%80%9026)
+
 
 
 ###  AIPS-D AI Product Safety and Disclosure Act    
