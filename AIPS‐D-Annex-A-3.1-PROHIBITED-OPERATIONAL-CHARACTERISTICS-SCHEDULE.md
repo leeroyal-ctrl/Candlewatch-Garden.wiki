@@ -1,4 +1,5 @@
- # ANNEX A v3.1 — PROHIBITED OPERATIONAL CHARACTERISTICS SCHEDULE
+# The Artificial Intelligence Product Safety and Deployment ( APIPS-D ) Act  
+# ANNEX A v3.1 — PROHIBITED OPERATIONAL CHARACTERISTICS SCHEDULE, 
 
 ## A.1. Purpose; Scope; Legal Effect
 
