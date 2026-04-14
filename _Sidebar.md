@@ -67,6 +67,10 @@ Annex C: Establishes the Act’s implementation schedule, including phase-in tim
 
  *   [AIPS-D Annex C 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-V3.1-Annex-C-Implementation-Phase%E2%80%90In-Schedule)
  
+##  Bill Coordination Documents
+ *   [Grantz Letter, Commerce Committee 1.3](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Gantz-Letter-1.3)
+
+
 ##  AIPS-D Other Documents
 
 *   [AIPS-D Core Draft 3.1 Constitutional Authority](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-3.1-Part-4)
