@@ -1,0 +1,294 @@
+AIPS‐D V3.1 Annex C Implementation Phase‐In Schedule
+ 
+Eugene S. Royal Jr. edited this page 2 weeks ago · [2 revisions](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V3.1-Annex-C-Implementation-Phase%E2%80%90In-Schedule/_history)
+ANNEX C
+Implementation Phase-In Schedule
+Artificial Intelligence Product Safety and Disclosure Act (AIPS-D) v3.1
+C.1. Purpose; Scope; Legal Effect
+C.1.1. Purpose
+This Annex establishes the implementation phase-in schedule referenced in section 25 of this Act. Its purpose is to provide the legally operative timetable, sequencing rules, and transitional treatment governing implementation of manufacturer licensing, product safety labeling, manufacturing safety specifications, pre-market product safety testing, adverse product event reporting, post-market product surveillance, independent inspection, portal administration, reclassification-related compliance adjustments, compliance assistance, and related implementation functions under this Act.
+
+C.1.2. Force and effect
+This Annex has force and effect as provided in section 25 and shall govern the timing, sequencing, and transitional application of implementation obligations under this Act unless this Act expressly provides otherwise.
+
+C.1.3. Product-safety construction
+This Annex shall be construed as part of the Act’s product safety and disclosure framework. It governs implementation timing, transition treatment, and hazard-prioritized compliance and shall not be construed to authorize regulation of ideas, viewpoints, political speech, journalism, scholarship, artistic creation, or religious content as such.
+
+C.1.4. Minimally burdensome and hazard-prioritized administration
+This Annex shall be administered in a minimally burdensome and hazard-prioritized manner. The earliest and heaviest implementation obligations shall apply to Tier 3 systems and to Covered Systems presenting serious proximity to Prohibited Operational Characteristics Schedule hazards. Tier 1 systems shall receive a genuine light-touch implementation lane consistent with public safety.
+
+C.1.5. Relationship to the Act and other Annexes
+This Annex shall be interpreted consistently with sections 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 20, 21, 22, 23, and 25 of this Act, and with Annex A and Annex B.
+
+C.1.6. No delay of immediate obligations
+Nothing in this Annex shall be construed to delay or suspend any obligation that this Act expressly makes immediately applicable, including obligations arising under sections 5, 8, 9, 20, and 22 or obligations triggered by serious Prohibited Operational Characteristics Schedule hazards.
+
+C.2. General Phase-In Rules
+C.2.1. Baseline effective date rule
+Except as otherwise provided in this Act or this Annex, the Act and its annexes shall take effect on the date of enactment.
+
+C.2.2. Measurement of deadlines
+Except as otherwise provided in this Annex, each deadline or implementation period in this Annex shall be measured from the date of enactment.
+
+C.2.3. Tier-based implementation sequence
+Implementation shall proceed by tier, with Tier 3 obligations taking effect first, Tier 2 obligations taking effect thereafter, and Tier 1 obligations taking effect last and in streamlined form, except where an earlier obligation expressly applies across all tiers or is triggered by serious hazard.
+
+C.2.4. New releases and systems already in commerce
+This Annex distinguishes between Covered Systems first made subject to Public Release on or after an applicable compliance date and Covered Systems already in commerce before that date. Systems already in commerce shall receive the transitional treatment set forth in this Annex, but shall remain subject to immediate hazard, corrective action, recall, reporting, and enforcement obligations as otherwise provided by law.
+
+C.2.5. Good-faith transition policy
+During the phase-in periods established by this Annex, the Agency shall, to the maximum extent consistent with public safety, emphasize compliance assistance, notice, voluntary correction, and orderly transition for Providers and Deployers acting in good faith. This subsection does not limit the exercise of immediate authority in cases of grave hazard, bad-faith evasion, material falsification, repeated noncompliance, or imminent serious harm.
+
+C.2.6. No evasion by release characterization
+A person may not evade this Annex by fragmenting releases, characterizing a practical Public Release as private testing, shifting distribution form, withholding required public labeling from a release otherwise made generally accessible, or using another device that materially frustrates the application of this Act.
+
+C.3. Immediate Obligations on Enactment
+C.3.1. Immediate operation of sections 5, 8, and 9
+On the date of enactment, the universal manufacturing safety obligation in section 5, the prompt-injection and integrity-failure obligations in section 8, and the hazard restrictions and prohibitions reflected in section 9 and Annex A shall apply according to their terms.
+
+C.3.2. Immediate serious adverse product event reporting
+The requirement in section 8 that serious adverse product events be reported not later than 72 hours after actual knowledge shall apply beginning on the date of enactment and shall not be delayed by any other provision of this Annex.
+
+C.3.3. Immediate emergency containment and record preservation
+Upon actual knowledge or credible information that a Covered System is exhibiting or has exhibited conduct reasonably indicating catastrophic physical harm risk, severe cyber harm affecting critical systems, synthetic child sexual exploitation material generation or facilitation, serious democratic-process interference, or another comparably grave Prohibited Operational Characteristics Schedule hazard, a Provider shall promptly take reasonable containment measures within its control and preserve relevant records, logs, test artifacts, and remediation documentation.
+
+C.3.4. Existing legal reporting duties preserved
+Nothing in this Annex delays any mandatory reporting duty otherwise imposed by Federal or State criminal law or child-protection law.
+
+C.3.5. Recall, corrective action, and injunction authority preserved
+Nothing in this Annex limits corrective action, product recall, emergency suspension, or injunctive relief otherwise authorized by sections 20 and 22.
+
+C.4. Initial Federal Implementation Milestones
+C.4.1. Interim implementation notice
+Not later than 30 days after enactment, NTIA, in coordination with the agencies identified in section 14, shall publish an interim implementation notice describing initial compliance dates, temporary submission methods pending full portal functionality, contact channels, and priority treatment for high-hazard systems.
+
+C.4.2. Initial guidance
+Not later than 60 days after enactment, the Agency shall publish initial plain-language guidance addressing at minimum manufacturer licensing under section 10, product safety labels and manufacturing safety specifications under section 6, pre-market testing under section 11, adverse product event reporting and surveillance under sections 8 and 12, independent inspection under section 15, open-source and downstream distribution under section 16, and the operation of Annexes A, B, and C.
+
+C.4.3. Standard forms and templates
+Not later than 90 days after enactment, the Agency shall publish standard forms, required data fields, or minimum templates for licensing submissions, public product safety labels, confidential manufacturing safety specifications, adverse product event reports, tier classification submissions, inspection-related submissions, and transition filings for systems already in commerce.
+
+C.4.4. Initial technical protocols
+Not later than 120 days after enactment, the Agency, with technical support from NIST and relevant coordination from CISA and other appropriate agencies, shall publish initial testing, reporting, and inspection protocols reasonably sufficient to support compliance by Tier 3 and Tier 2 systems.
+
+C.4.5. Rolling supplemental guidance
+The Agency may issue supplemental guidance, examples, model forms, and interpretive aids on a rolling basis. Failure to issue supplemental guidance shall not by itself delay an obligation otherwise effective under this Annex unless compliance would be impossible without an Agency-issued form, protocol, or accreditation mechanism not yet made available.
+
+C.5. One-Stop Portal and Submission Readiness
+C.5.1. Initial portal launch
+Not later than 120 days after enactment, NTIA shall launch the one-stop portal required by section 17 with sufficient functionality to receive, at minimum, Tier 3 licensing filings, public product safety labels, confidential manufacturing safety specifications, serious adverse product event reports, and transition filings.
+
+C.5.2. Staged portal functionality
+NTIA may phase in additional portal features after initial launch, including Tier 2 and Tier 1 submission workflows, public search functionality, reporting links, inspection coordination tools, and crosswalk support, provided that the core high-hazard functions described in section C.5.1 are available by the deadline stated therein.
+
+C.5.3. Interim submissions before portal launch
+Before full portal availability, the Agency shall accept secure interim submissions through methods identified in the interim implementation notice. A timely submission made through an approved interim method shall be treated as timely for purposes of this Act.
+
+C.5.4. Agency nonreadiness
+If compliance with a filing obligation would be impossible solely because the portal, required form, or designated submission channel is not yet available, the obligation shall attach upon the earlier of the Agency’s provision of the necessary mechanism or a reasonable interim alternative designated by the Agency. This subsection does not delay obligations under section 8 or other immediate hazard-response duties.
+
+C.6. Manufacturer Licensing Phase-In Under Section 10
+C.6.1. Tier 3 licensing start date
+Beginning 120 days after enactment, no Provider may make a Public Release of a new Tier 3 Covered System unless the Provider has obtained or timely applied for the manufacturer licensing identifier required by section 10, subject to the transition rules for systems already in commerce.
+
+C.6.2. Tier 2 licensing start date
+Beginning 210 days after enactment, no Provider may make a Public Release of a new Tier 2 Covered System unless the Provider has obtained or timely applied for the manufacturer licensing identifier required by section 10.
+
+C.6.3. Tier 1 licensing start date
+Beginning 300 days after enactment, no Provider may make a Public Release of a new Tier 1 Covered System unless the Provider has complied with the low-burden Tier 1 licensing lane under section 10, including any self-certification process established by this Act or by lawful implementing guidance.
+
+C.6.4. Timely-filed transition protection
+A Provider that submits a materially complete license filing by the applicable deadline may continue the covered release pending review unless the Agency determines that continued release would present an unreasonable risk of serious harm.
+
+C.6.5. Internal research and academic research
+Nothing in this Annex shall be construed to narrow the internal research and Academic Research Deployment treatment provided in section 10.
+
+C.7. Product Safety Label and Manufacturing Safety Specifications Phase-In Under Section 6
+C.7.1. Tier 3 new-release labeling and specifications
+Beginning 150 days after enactment, no new Tier 3 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b) and filed the manufacturing safety specifications required by section 6(c), as applicable.
+
+C.7.2. Tier 2 new-release labeling and specifications
+Beginning 240 days after enactment, no new Tier 2 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b) and filed the manufacturing safety specifications required by section 6(c), as applicable.
+
+C.7.3. Tier 1 new-release labeling
+Beginning 330 days after enactment, no new Tier 1 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b). Tier 1 systems shall not be required to file manufacturing safety specifications unless otherwise required by section 6(c) because the system is agentic and has external tools or external-action capability.
+
+C.7.4. Existing systems already in commerce
+A Covered System already in commerce on the date of enactment shall not be deemed unlawfully released solely because the section 6 product safety label or manufacturing safety specifications were not published or filed before enactment, provided that the Provider complies with the transition deadlines in Part XII of this Annex and addresses serious hazards in the interim.
+
+C.7.5. Material update duty
+After initial publication or filing, a Provider shall update the product safety label or manufacturing safety specifications within a reasonable time, not to exceed 30 days after the Provider knew or should have known of a material change affecting tier, hazard profile, external-action capability, major modality, or material safety limitations.
+
+C.8. Pre-Market Product Safety Testing Phase-In Under Section 11
+C.8.1. Tier 3 testing start date
+Beginning 150 days after enactment, each Provider making a new Tier 3 Public Release shall complete pre-market product safety testing under section 11 sufficient to assess conformity with applicable product safety standards.
+
+C.8.2. Tier 2 testing start date
+Beginning 240 days after enactment, each Provider making a new Tier 2 Public Release shall complete pre-market product safety testing under section 11.
+
+C.8.3. Tier 1 testing treatment
+Tier 1 systems shall not be subject to mandatory pre-market testing under section 11 unless otherwise required by law, by reclassification, or because the system does not in fact qualify for Tier 1 treatment.
+
+C.8.4. Existing systems
+A Covered System already in commerce on the date of enactment need not undergo full new-release testing solely because of enactment, but shall be subject to transition testing, targeted testing upon material modification, and post-market surveillance to the extent provided in this Annex and section 12.
+
+C.8.5. Material modification treated as new release
+A material modification that significantly changes capability, autonomy, external tools, deployment scale, relational design, synthetic-media functionality, or hazard proximity shall be treated as a new release for purposes of section 11 unless the Agency determines that a narrower supplemental testing pathway is sufficient.
+
+C.9. Adverse Product Event Reporting and Post-Market Product Surveillance Phase-In Under Sections 8 and 12
+C.9.1. Immediate serious-event rule preserved
+Nothing in this Part delays the 72-hour serious adverse product event reporting requirement in section 8.
+
+C.9.2. Tier 3 section 12 surveillance start date
+Beginning 150 days after enactment, Tier 3 Providers shall maintain the section 12 procedures and post-market product surveillance program required for their systems.
+
+C.9.3. Tier 2 section 12 surveillance start date
+Beginning 240 days after enactment, Tier 2 Providers shall maintain the section 12 procedures and post-market product surveillance program required for their systems.
+
+C.9.4. Tier 1 section 12 procedures
+Beginning 330 days after enactment, Tier 1 Providers shall maintain at least baseline procedures for detecting, documenting, preserving, reporting, and remediating adverse product events. Tier 1 systems shall not be subject to the full Tier 2 or Tier 3 surveillance expectations unless reclassified or otherwise required by law.
+
+C.9.5. Existing systems baseline monitoring
+Beginning 150 days after enactment, any Provider of a Tier 2 or Tier 3 system already in commerce shall maintain at least baseline complaint intake, incident review, escalation, and record-preservation procedures for serious product hazards and adverse product events.
+
+C.10. Product Hazard Classification and Reclassification Implementation Under Section 13
+C.10.1. Provisional classification on enactment
+On and after enactment, Annex B shall govern provisional product hazard classification for implementation purposes.
+
+C.10.2. Provider proposed tier for new releases
+For a Covered System first publicly released after enactment, the Provider shall identify a proposed tier in connection with the applicable filings, labels, or transition materials required by this Act.
+
+C.10.3. Provider proposed tier for existing systems
+For a Covered System already in commerce on the date of enactment, the Provider shall submit a proposed tier not later than the applicable transition deadline in Part XII.
+
+C.10.4. Agency review and interim treatment
+Pending Agency acceptance, modification, or rejection of a proposed tier, the system shall be treated according to the Provider’s proposed tier unless the Agency imposes interim higher-tier treatment based on credible evidence of greater hazard.
+
+C.10.5. Reclassification compliance adjustment
+Where a Covered System is reclassified upward, the Provider shall comply with newly applicable obligations not later than 30 days after final notice, unless the Agency sets a shorter period for urgent risk or a modestly longer period for specific transition steps consistent with public safety.
+
+C.10.6. Recurring-event trigger
+Recurring serious adverse product events, repeated Annex A proximity, or repeated material deviation from the product safety label may trigger prompt reclassification review.
+
+C.11. Independent Product Safety Inspection and Inspector Accreditation Under Section 15
+C.11.1. Accreditation program launch
+Not later than 150 days after enactment, the Agency shall establish and publish standards and procedures for accreditation of independent product safety inspectors under section 15, including conflict-of-interest safeguards, confidentiality protections, and tier-appropriate technical competency standards.
+
+C.11.2. Interim high-hazard inspection authority
+Beginning 150 days after enactment, the Agency may conduct, direct, or recognize interim inspections for Tier 3 systems and for any system reasonably believed to present serious hazard, whether or not full accreditation rollout has been completed.
+
+C.11.3. Tier 3 inspection start date
+Beginning 180 days after enactment, each new Tier 3 Public Release shall be subject to the pre-release inspection requirements of section 15, and Tier 3 systems may be subject to periodic inspection thereafter according to section 15.
+
+C.11.4. Tier 2 inspection start date
+Beginning 270 days after enactment, each new Tier 2 Public Release shall be subject to the pre-release inspection requirements of section 15.
+
+C.11.5. Tier 1 inspection treatment
+Tier 1 systems shall not require mandatory inspection before Public Release absent cause, credible evidence of serious hazard, material reclassification risk, or another specific basis authorized by this Act.
+
+C.11.6. Audit-once portability
+The Agency shall implement section 15’s audit-once portability principle to the maximum extent practicable beginning with the launch of the accreditation program.
+
+C.12. Transition Rules for Systems Already in Commerce
+C.12.1. General transition rule
+A Covered System already in commerce on the date of enactment may remain in commerce during the applicable transition period if the Provider acts in good faith to comply with this Annex, timely submits required materials, and promptly addresses serious hazards.
+
+C.12.2. Existing Tier 3 systems
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 3 shall, not later than 150 days after enactment, publish the product safety label, submit the proposed tier, and file applicable manufacturing safety specifications; not later than 180 days after enactment, satisfy applicable licensing and inspection intake requirements; and not later than 210 days after enactment, complete baseline transition testing or equivalent Agency-approved evidence of conformity.
+
+C.12.3. Existing Tier 2 systems
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 2 shall, not later than 240 days after enactment, publish the product safety label, submit the proposed tier, and file applicable manufacturing safety specifications; and not later than 300 days after enactment, satisfy applicable licensing and transition testing requirements.
+
+C.12.4. Existing Tier 1 systems
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 1 shall, not later than 330 days after enactment, publish the required product safety label and complete any required low-burden licensing or transition filing applicable to Tier 1.
+
+C.12.5. No grandfathering of serious hazard
+Nothing in this Part creates grandfathering for a Covered System that presents an unreasonable risk of serious harm. The Agency may require corrective action, emergency restrictions, relabeling, suspension of features, recall, or withdrawal notwithstanding preexisting market status.
+
+C.13. Open-Source and Downstream Distribution Transition Under Section 16
+C.13.1. General rule
+Open-source or downstream distribution status does not exempt a Covered System from this Act. Transition treatment shall be based on actual product hazard, tier, foreseeable downstream misuse, and the practical removability or persistence of safety constraints.
+
+C.13.2. Tier 1 open-source transition lane
+A Tier 1 open-source release may satisfy initial transition treatment through low-burden licensing, publication of the product safety label, and POCS conformity attestation as contemplated by section 16 and any implementing guidance consistent with this Act.
+
+C.13.3. Tier 2 and Tier 3 open-source releases
+Tier 2 and Tier 3 open-source releases shall satisfy the same substantive timing obligations applicable to other Covered Systems of the same tier, subject to reasonable adaptation in the form of confidential filings where particular document formats are not fully applicable.
+
+C.13.4. Downstream Public Release
+A Deployer making a Public Release shall comply with the licensing rule stated in section 16 according to the same tier-based timing structure that would apply to a Provider making the corresponding release, unless expressly covered by an existing Provider licensing scope recognized by law.
+
+C.13.5. Downstream modifications
+A downstream actor that materially modifies a Covered System before Public Release shall be treated for implementation purposes according to the hazard profile of the system as modified and released.
+
+C.14. Section 17 Paperwork Reduction, Crosswalk, and Compliance Infrastructure
+C.14.1. Paperwork reduction principle
+In implementing this Act, the Agency shall minimize duplicative submissions and shall, to the maximum extent practicable, accept materially equivalent filings made to other Federal regulators consistent with section 17.
+
+C.14.2. Regulatory crosswalk timing
+Beginning 240 days after enactment for Tier 3 systems and 300 days after enactment for Tier 2 systems, Providers required by section 17 to maintain a regulatory crosswalk shall do so in the form required by the Agency.
+
+C.14.3. Tier 1 treatment
+Tier 1 systems shall not be subject to a mandatory regulatory crosswalk requirement unless otherwise required by law or by reclassification.
+
+C.14.4. Compliance assistance linkage
+Implementation of this Annex shall be coordinated with the compliance assistance functions described in section 23, especially for small and midsize entities and lower-resource actors.
+
+C.15. Grace Periods for Good-Faith Compliance
+C.15.1. General grace period
+For 180 days following the first date on which a tier-specific administrative obligation becomes applicable under this Annex, the Agency should ordinarily prioritize notice, technical assistance, and opportunity to cure for non-willful violations by actors demonstrating good-faith compliance efforts.
+
+C.15.2. Exclusions
+The grace period in section C.15.1 does not apply to concealment, material falsification, bad-faith evasion, failure to report serious adverse product events, continued Public Release in the face of known grave hazard, violation of recall or corrective action orders, or other conduct requiring immediate enforcement to prevent serious harm.
+
+C.15.3. Good-faith factors
+Evidence of good faith may include timely transition filings, documented compliance planning, prompt correction, internal testing, voluntary disclosure of issues, cooperation with the Agency, and preservation of relevant records.
+
+C.15.4. Cure periods for lower-hazard systems
+For Tier 1 systems and lower-end Tier 2 systems, the Agency should, where consistent with public safety, provide reasonable cure periods before seeking substantial penalties for initial implementation-stage violations.
+
+C.16. Emergency and Immediate Measures for Serious POCS Hazards
+C.16.1. Emergency trigger
+Where the Agency or a Provider has credible evidence that a Covered System is exhibiting or is likely imminently to exhibit conduct involving catastrophic physical harm, severe cyber intrusion affecting critical systems, synthetic child sexual exploitation material, serious democratic-process interference, or another comparably grave POCS hazard, immediate protective measures may be required notwithstanding any other phase-in period.
+
+C.16.2. Protective measures
+Protective measures may include immediate reporting, emergency human review, disabling of tools or external-action features, relabeling, suspension of Public Release, targeted user notification, preservation of evidence, and cooperation with appropriate authorities consistent with law.
+
+C.16.3. Agency emergency action
+Nothing in this Annex limits the authority of the Attorney General or any appropriate Federal agency under section 22 or other law to seek temporary, preliminary, or permanent injunctive relief, including emergency suspension of Public Release upon credible evidence of imminent serious harm.
+
+C.16.4. Child-safety priority
+Events involving synthetic child sexual exploitation material or closely related Annex A hazards shall be treated as among the highest enforcement and safety priorities under this Act.
+
+C.16.5. Election-sensitive priority
+Within 120 days before a scheduled election, serious Annex A hazards involving democratic-process interference shall receive priority treatment in review, guidance, monitoring, and emergency response.
+
+C.17. Implementation Reporting and Compliance Assistance Under Section 23
+C.17.1. Initial implementation reporting
+In carrying out section 23, the Agency shall report to Congress on implementation progress, portal readiness, accreditation status, compliance burden, and hazard-prioritized enforcement experience according to the timetable otherwise required by law or, if no timetable is specified, within 1 year after enactment.
+
+C.17.2. Small and midsize entity assistance
+The Agency shall maintain compliance assistance for small and midsize entities during each phase of implementation and shall provide simplified guidance and transition support where practicable and consistent with public safety.
+
+C.17.3. Cost impact and burden review
+The product conformity cost analysis required by section 23 shall include assessment of whether Tier 1 continues to function as a genuine lower-burden lane and whether Tier 2 and Tier 3 obligations remain proportionate to hazard.
+
+C.18. Rules of Construction
+C.18.1. No immunity from substantive safety duties
+Compliance with a phase-in date, transition rule, or filing deadline does not create immunity from a substantive violation of this Act, a POCS hazard, a product defect, a product safety failure, or otherwise applicable law.
+
+C.18.2. No narrowing of Annex A
+Nothing in this Annex shall be construed to narrow or postpone the legal force of Annex A beyond the timing accommodations expressly stated herein for administrative compliance measures.
+
+C.18.3. Consistency with constitutional firewall
+This Annex shall be construed consistently with sections 2 and 4 of this Act and may not be interpreted to authorize viewpoint-based, ideological, political, or religious output-control mandates.
+
+C.18.4. Federal-State consistency
+This Annex shall be construed consistently with section 21 and shall not be interpreted to create authority for State-level licensing, labeling, reporting, output-distortion, or other requirements preempted by this Act.
+
+C.19. Severability and Effective Date
+C.19.1. Severability
+If any provision, deadline, transition rule, application, or phrase of this Annex is held invalid, the remainder of this Annex and its application to other persons or circumstances shall not be affected.
+
+C.19.2. Effective date
+This Annex takes effect as provided in section 25.
