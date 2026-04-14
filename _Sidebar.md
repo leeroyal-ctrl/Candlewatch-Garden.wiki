@@ -3,9 +3,9 @@
 _**We do not build intelligence without being rebuilt by it.**_
 
 A project for cultivating artificial intelligence safety ideas. Here, ideas become seeds, seeds become theoretical projects, and theoretical projects often grow into practical work. The garden has three plots: 
-* Governance
-* Initiatives
-* Tools
+1.  Governance
+2.  Initiatives
+3.  Tools
 
 *   **[Home](Home)**
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
