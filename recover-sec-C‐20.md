@@ -1,3 +1,56 @@
+C.18. Rules of Construction
+C.18.1. No immunity from substantive safety duties
+Compliance with a phase-in date, transition rule, or filing deadline does not create immunity from a substantive violation of this Act, a POCS hazard, a product defect, a product safety failure, or otherwise applicable law. Compliance with Generation Event Logging phase-in deadlines does not create immunity from liability for synthetic media product safety failures occurring during the phase-in period where the Provider had actual knowledge of the failure and reasonable means to prevent or mitigate it.
+
+C.18.2. No narrowing of Annex A
+Nothing in this Annex shall be construed to narrow or postpone the legal force of Annex A beyond the timing accommodations expressly stated herein for administrative compliance measures. The Generation Event Logging phase-in schedule in Part C.20 does not postpone or limit the applicability of POCS hazard categories (POCS-A through POCS-G) to synthetic media systems.
+
+C.18.3. Consistency with constitutional firewall
+This Annex shall be construed consistently with sections 2 and 4 of this Act and may not be interpreted to authorize viewpoint-based, ideological, political, or religious output-control mandates. The Generation Event Logging obligations phased in under Part C.20 are production documentation and product traceability requirements and shall not be construed to authorize the Agency to regulate, suppress, or compel modification of the substantive content of synthetic media outputs.
+
+C.18.4. Federal-State consistency
+This Annex shall be construed consistently with section 21 and shall not be interpreted to create authority for State-level licensing, labeling, reporting, output-distortion, or other requirements preempted by this Act. During the Generation Event Logging phase-in period established by Part C.20, no State or political subdivision may impose Generation Event Logging, synthetic media identification, or content provenance requirements on Covered Systems that conflict with, are duplicative of, or are more stringent than the requirements of section 12A and this Annex, to the extent such State requirements are preempted under section 21.
+
+C.18.5. Confidentiality of §12A data
+Beginning on the date of enactment, Generation Event Log data, Content Identification Number records, Verification API query logs, and related §12A compliance documentation submitted to or maintained by the Agency, NIST, or a certified Logging Service Provider shall be subject to the confidentiality protections established by section 18. The confidentiality obligations attach to §12A data from the date of enactment regardless of whether the Provider's Generation Event Logging obligations have taken effect under Part C.20, to ensure that data generated voluntarily or in anticipation of compliance is protected.
+
+C.18.6. Responsible disclosure and §12A
+Not later than 180 days after enactment, the Agency shall publish conditions under which good-faith security researchers may access, test, or analyze Generation Event Logging systems, Content Identification Number embedding, and Verification API functionality for purposes of responsible disclosure under section 19, without incurring liability under this Act. The published conditions shall address:
+(a) permissible scope of testing;
+(b) notification and coordination requirements;
+(c) handling of Generation Event Log data encountered during research;
+(d) safe harbor protections for qualifying research; and
+(e) coordination with the NIST technical standards process.
+
+C.18.7. Corrective action for systematic §12A failures
+Where a Provider's Generation Event Logging system exhibits systematic failure — including persistent loss of log data, widespread corruption of Content Identification Numbers, chronic Verification API unavailability, or pattern failure to log Generation Events — the Agency may order corrective action under section 20 notwithstanding the Generation Event Logging phase-in schedule in Part C.20, provided that:
+
+(a) the Provider's logging obligations have taken effect under Part C.20;
+(b) the systematic failure is not attributable solely to NIST standards not yet published or Agency infrastructure not yet available; and
+(c) the Agency has provided notice and a reasonable opportunity to cure consistent with Part C.15.
+
+During the phase-in period, the Agency should ordinarily pursue corrective action through notice, technical assistance, and graduated enforcement before seeking substantial penalties for systematic logging failures, except where the failure involves deliberate circumvention, concealment, or bad-faith conduct, or where the failure is directly connected to a serious POCS hazard.
+
+C.18.8. Enforcement timing during phase-in
+The Agency's enforcement authority under section 22 applies to Generation Event Logging obligations beginning on the date on which the Provider's tier-specific logging obligations take effect under Part C.20, subject to the grace periods and cure provisions established in Part C.15. During the phase-in period:
+
+(a) enforcement actions for §12A violations shall be proportionate to the maturity of the logging ecosystem, the availability of NIST standards and certified Logging Service Providers, and the Provider's demonstrated good-faith compliance efforts;
+
+(b) the Agency shall prioritize enforcement against deliberate circumvention, bad-faith evasion, concealment of logging failures, and logging violations directly connected to serious POCS hazards (particularly POCS-B, POCS-F, and POCS-G); and
+
+(c) for Tier 0 and Tier 1 systems, the Agency should ordinarily exhaust notice, technical assistance, and cure opportunities before initiating formal enforcement proceedings for logging violations during the first year after the Provider's logging obligations take effect.
+
+C.18.9. Annex cross-reference construal
+References in this Annex to Annex A, Annex B, or Annex B-1 shall be construed to refer to the current version of those annexes as amended from time to time in accordance with the procedures established by this Act. Where a provision of this Annex cross-references a specific POCS category (POCS-A through POCS-G) or a specific tier (Tier 0 through Tier 4), the reference shall be construed to include any successor, redesignated, or expanded category or tier established by lawful amendment of the referenced annex.
+
+C.19. Severability and Effective Date
+C.19.1. Severability
+If any provision, deadline, transition rule, application, or phrase of this Annex is held invalid, the remainder of this Annex and its application to other persons or circumstances shall not be affected. If any provision of Part C.20 (Generation Event Logging Phase-In) is held invalid, the remaining provisions of Part C.20 and the Generation Event Logging obligations of section 12A shall not be affected, and the Agency shall implement the remaining provisions on the schedule most consistent with the purposes of this Act.
+
+C.19.2. Effective date
+This Annex takes effect as provided in section 25.
+
+§12A Generation Event Logging Phase-In Schedule
 C.20. Generation Event Logging Phase-In Under Section 12A
 C.20.1. Purpose and scope
 This Part establishes the dedicated staggered phase-in schedule for Generation Event Logging obligations under section 12A of this Act. The phase-in sequences logging implementation to follow the publication of NIST technical standards and the establishment of Logging Service Provider certification infrastructure, with the highest-hazard systems subject to the earliest compliance deadlines and lower-hazard systems subject to extended timelines and streamlined pathways. This Part governs the timing of all §12A obligations, including Generation Event Log creation and maintenance, Content Identification Number embedding, Verification API operation, Logging Service Provider certification, volume tier obligations, integrity commitment assessments, retention obligations, and related compliance functions.
