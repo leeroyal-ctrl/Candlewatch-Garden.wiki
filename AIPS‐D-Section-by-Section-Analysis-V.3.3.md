@@ -1,7 +1,7 @@
 v3.3 Section-by-Section Analysis — Sections 1–3
 Section 1. Short Title.
 
-Section 1 provides that the Act may be cited as the "Artificial Intelligence Product Safety and Disclosure Act" or "AIPS-D."
+Section 1 provides that the Act may be cited as the "Artificial Intelligence Product Safety and Ddeployment Act" or "AIPS-D."
 
 Section 2. Legislative Findings; Purposes; Constitutional Authority; Product Classification Declaration.
 
