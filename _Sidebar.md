@@ -36,7 +36,7 @@ Purpose: To establish a national product safety framework for advanced AI system
 *   [AIPS-D Core Bill Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
 *   [AIPS-D Core Section By Section Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22) 
 *   [AIPS-D Annex A  POCs Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
-*   [AIPS-D Annex A  POCs Section By Section Final(https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22) 
+*   [AIPS-D Annex A  POCs Section By Section Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22) 
 *   [AIPS-D Annex B  Registration Framework](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
 *   [AIPS-D Annex B-1 FORGE Framework Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
 *   [AIPS-D Annex B, B-1 Section by Section Final](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22) 
