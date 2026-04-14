@@ -1,0 +1,420 @@
+AIPS‐D V3.2 Annex C Implementation Phase‐In Schedule
+ 
+Eugene S. Royal Jr. edited this page 2 weeks ago · [2 revisions](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V3.1-Annex-C-Implementation-Phase%E2%80%90In-Schedule/_history)
+
+ANNEX C
+Implementation Phase-In Schedule
+Artificial Intelligence Product Safety and Disclosure Act (AIPS-D) v3.1
+
+C.1. Purpose; Scope; Legal Effect
+C.1.1. Purpose
+This Annex establishes the implementation phase-in schedule referenced in section 25 of this Act. Its purpose is to provide the legally operative timetable, sequencing rules, and transitional treatment governing implementation of manufacturer licensing, product safety labeling, manufacturing safety specifications, pre-market product safety testing, adverse product event reporting, post-market product surveillance, independent inspection, portal administration, Generation Event Logging and synthetic media product identification under section 12A, reclassification-related compliance adjustments, compliance assistance, and related implementation functions under this Act.
+
+C.1.2. Force and effect; five-tier framework confirmation
+This Annex has force and effect as provided in section 25 and shall govern the timing, sequencing, and transitional application of implementation obligations under this Act unless this Act expressly provides otherwise. This Annex operates within and gives implementation effect to the five-tier product hazard classification framework established by the Act and Annex B, comprising Tier 0 (De Minimis), Tier 1 (Lower Hazard), Tier 2 (Standard Risk), Tier 3 (Higher Hazard), and Tier 4 (Exceptional Hazard). All phase-in schedules, transition rules, and compliance deadlines in this Annex shall be construed consistently with the full five-tier framework.
+
+C.1.3. Product-safety construction
+This Annex shall be construed as part of the Act's product safety and disclosure framework. It governs implementation timing, transition treatment, and hazard-prioritized compliance and shall not be construed to authorize regulation of ideas, viewpoints, political speech, journalism, scholarship, artistic creation, or religious content as such. The Generation Event Logging obligations phased in under Part C.20 of this Annex are production documentation and product traceability requirements and shall not be construed to authorize the Agency to regulate, suppress, or compel modification of the substantive content of synthetic media outputs.
+
+C.1.4. Minimally burdensome and hazard-prioritized administration
+This Annex shall be administered in a minimally burdensome and hazard-prioritized manner. The earliest and heaviest implementation obligations shall apply to Tier 4 and Tier 3 systems and to Covered Systems presenting serious proximity to Prohibited Operational Characteristics Schedule hazards. Tier 1 systems shall receive a genuine light-touch implementation lane consistent with public safety. Tier 0 systems shall receive the least burdensome treatment, with obligations limited to those expressly applicable to Tier 0 under this Act and this Annex.
+
+C.1.5. Relationship to the Act and other Annexes
+This Annex shall be interpreted consistently with sections 4, 5, 6, 8, 9, 10, 11, 12, 12A, 13, 15, 16, 17, 18, 19, 20, 21, 22, 23, and 25 of this Act, and with Annex A, Annex B, and Annex B-1.
+
+C.1.6. No delay of immediate obligations
+Nothing in this Annex shall be construed to delay or suspend any obligation that this Act expressly makes immediately applicable, including obligations arising under sections 5, 8, 9, 20, and 22 or obligations triggered by serious Prohibited Operational Characteristics Schedule hazards. For the avoidance of doubt, the Generation Event Logging obligations of section 12A are not immediately applicable on enactment but are subject to the dedicated phase-in schedule established in Part C.20 of this Annex.
+
+C.1.7. Tier 0 and Tier 4 construal rule
+Where a provision of this Annex establishes a phase-in date, compliance deadline, transition rule, or implementation obligation by reference to Tier 1, Tier 2, or Tier 3 without expressly addressing Tier 0 or Tier 4, the following construal rules apply:
+
+(a) Tier 4 systems shall be treated no less stringently than Tier 3 systems. Unless this Annex expressly provides a different date for Tier 4, a Tier 4 system shall comply with the same deadline applicable to Tier 3.
+
+(b) Tier 0 systems shall be treated no more stringently than Tier 1 systems. Unless this Annex expressly provides a different obligation for Tier 0, a Tier 0 system shall be subject only to those obligations expressly applicable to Tier 0 under this Act, or, where an obligation applies across all tiers, shall comply on the Tier 1 timeline and through the least burdensome pathway available.
+
+(c) This construal rule applies to all Parts of this Annex, including Parts adopted before the five-tier framework was fully integrated, and shall be applied so as to avoid interpretive gaps for Tier 0 and Tier 4 systems.
+
+C.2. General Phase-In Rules
+
+C.2.1. Baseline effective date rule
+Except as otherwise provided in this Act or this Annex, the Act and its annexes shall take effect on the date of enactment.
+
+C.2.2. Measurement of deadlines
+Except as otherwise provided in this Annex, each deadline or implementation period in this Annex shall be measured from the date of enactment.
+
+C.2.3. Tier-based implementation sequence
+Implementation shall proceed by tier, with Tier 4 and Tier 3 obligations taking effect first, Tier 2 obligations taking effect thereafter, Tier 1 obligations taking effect next in streamlined form, and Tier 0 obligations taking effect last and in the least burdensome form, except where an earlier obligation expressly applies across all tiers or is triggered by serious hazard.
+
+C.2.4. New releases and systems already in commerce
+This Annex distinguishes between Covered Systems first made subject to Public Release on or after an applicable compliance date and Covered Systems already in commerce before that date. Systems already in commerce shall receive the transitional treatment set forth in this Annex, but shall remain subject to immediate hazard, corrective action, recall, reporting, and enforcement obligations as otherwise provided by law.
+
+C.2.5. Good-faith transition policy
+During the phase-in periods established by this Annex, the Agency shall, to the maximum extent consistent with public safety, emphasize compliance assistance, notice, voluntary correction, and orderly transition for Providers and Deployers acting in good faith. This subsection does not limit the exercise of immediate authority in cases of grave hazard, bad-faith evasion, material falsification, repeated noncompliance, or imminent serious harm.
+
+C.2.6. No evasion by release characterization
+A person may not evade this Annex by fragmenting releases, characterizing a practical Public Release as private testing, shifting distribution form, withholding required public labeling from a release otherwise made generally accessible, or using another device that materially frustrates the application of this Act.
+
+C.3. Immediate Obligations on Enactment
+
+C.3.1. Immediate operation of sections 5, 8, and 9
+
+On the date of enactment, the universal manufacturing safety obligation in section 5, the prompt-injection and integrity-failure obligations in section 8, and the hazard restrictions and prohibitions reflected in section 9 and Annex A shall apply according to their terms to all Covered Systems across all tiers (Tier 0 through Tier 4). For the avoidance of doubt, Generation Event Logging obligations under section 12A are not immediately operative on enactment. Such obligations are subject to the dedicated staggered phase-in schedule established in Part C.20, which sequences logging implementation to follow the publication of NIST technical standards and the establishment of Logging Service Provider certification, with Tier 4 and Tier 3 systems subject to the earliest compliance deadlines and Tier 1 systems subject to a streamlined pathway on an extended timeline.
+
+C.3.2. Immediate serious adverse product event reporting
+The requirement in section 8 that serious adverse product events be reported not later than 72 hours after actual knowledge shall apply beginning on the date of enactment and shall not be delayed by any other provision of this Annex. For purposes of this subsection, circumvention, disabling, corruption, or evasion of Generation Event Logging systems or Content Identification Number embedding systems through prompt injection or related integrity failure shall constitute a serious adverse product event once the applicable Generation Event Logging obligations have taken effect under Part C.20.
+
+C.3.3. Immediate emergency containment and record preservation
+Upon actual knowledge or credible information that a Covered System is exhibiting or has exhibited conduct reasonably indicating a POCS-A hazard (catastrophic physical harm, mass violence, or critical infrastructure harm), a POCS-C hazard (severe cyber intrusion affecting critical systems), a POCS-G hazard (synthetic child sexual exploitation material generation or facilitation), a POCS-F hazard (serious democratic-process interference), or another comparably grave Prohibited Operational Characteristics Schedule hazard, a Provider shall promptly take reasonable containment measures within its control and preserve relevant records, logs, test artifacts, Generation Event Logs (where applicable and available), and remediation documentation.
+
+C.3.4. Existing legal reporting duties preserved
+Nothing in this Annex delays any mandatory reporting duty otherwise imposed by Federal or State criminal law or child-protection law.
+
+C.3.5. Recall, corrective action, and injunction authority preserved
+Nothing in this Annex limits corrective action, product recall, emergency suspension, or injunctive relief otherwise authorized by sections 20 and 22.
+
+C.4. Initial Federal Implementation Milestones
+C.4.1. Interim implementation notice
+Not later than 30 days after enactment, NTIA, in coordination with the agencies identified in section 14, shall publish an interim implementation notice describing initial compliance dates, temporary submission methods pending full portal functionality, contact channels, priority treatment for high-hazard systems, and initial guidance on the staggered Generation Event Logging phase-in schedule established in Part C.20.
+
+C.4.2. Initial guidance
+Not later than 60 days after enactment, the Agency shall publish initial plain-language guidance addressing at minimum manufacturer licensing under section 10, product safety labels and manufacturing safety specifications under section 6, pre-market testing under section 11, adverse product event reporting and surveillance under sections 8 and 12, Generation Event Logging obligations under section 12A (including the Synthetic Media Realism Threshold, Content Identification Number embedding, Verification API, and Logging Service Provider certification), independent inspection under section 15, open-source and downstream distribution under section 16, and the operation of Annexes A, B, B-1, and C.
+
+C.4.3. Standard forms and templates
+Not later than 90 days after enactment, the Agency shall publish standard forms, required data fields, or minimum templates for licensing submissions, public product safety labels, confidential manufacturing safety specifications, adverse product event reports, tier classification submissions, inspection-related submissions, transition filings for systems already in commerce, Generation Event Logging compliance attestations, Synthetic Media Realism Threshold self-certification forms, and Logging Service Provider certification applications.
+
+C.4.4. Initial technical protocols
+Not later than 120 days after enactment, the Agency, with technical support from NIST and relevant coordination from CISA and other appropriate agencies, shall publish initial testing, reporting, and inspection protocols reasonably sufficient to support compliance by Tier 4, Tier 3, and Tier 2 systems, including protocols for Generation Event Logging chain validation, Content Identification Number robustness testing, and Verification API functionality testing.
+
+C.4.5. NIST §12A technical standards milestone
+Not later than 90 days after enactment, NIST shall publish initial technical standards for the eleven categories identified in section 12A(n)(1), including at minimum:
+
+(a) Generation Event Log format, structure, and tamper-evidence requirements;
+(b) Generation Event Identifier format and uniqueness standards;
+(c) Content Identification Number embedding methodology and robustness standards;
+(d) Verification API specification and query-response format;
+(e) Logging Service Provider technical and security certification criteria;
+(f) Volume tier threshold definitions and measurement methodology;
+(g) Integrity commitment assessment criteria;
+(h) Retention period implementation guidance;
+(i) Text-output content identification research program parameters;
+(j) C2PA compatibility and recognition determination criteria; and
+(k) Open-source reference implementation specifications.
+
+NIST may publish standards on a rolling basis within the 90-day period, provided that standards necessary for Tier 4 and Tier 3 compliance are prioritized. Failure to publish all eleven categories within 90 days shall not delay obligations for categories whose standards have been published, but shall trigger the Agency nonreadiness provision in section C.5.4 for obligations dependent on unpublished standards.
+
+C.4.6. NIST funding contingency
+If NIST certifies to the Agency that appropriated funds are insufficient to meet the technical standards milestones in section C.4.5 within the specified timeline, NIST shall publish a revised timeline not to exceed an additional 60 days and shall identify the specific standards affected. The Agency shall adjust dependent compliance deadlines in Part C.20 accordingly, provided that no adjustment shall delay compliance by more than 60 days beyond the otherwise applicable date and that no adjustment shall affect immediate obligations under Part C.3 or emergency measures under Part C.16.
+
+C.4.7. Text-output content identification research program
+Not later than 120 days after enactment, NIST shall initiate the text-output content identification research program contemplated by section 12A, with an initial progress report due not later than 1 year after enactment and a feasibility determination due not later than 2 years after enactment.
+
+C.4.8. Open-source reference implementation
+Not later than 150 days after enactment, NIST shall publish an open-source reference implementation for Generation Event Logging, Content Identification Number embedding, and Verification API integration sufficient to enable small and midsize Providers and open-source developers to achieve compliance using publicly available tools.
+
+C.4.9. Rolling supplemental guidance
+The Agency may issue supplemental guidance, examples, model forms, and interpretive aids on a rolling basis. Failure to issue supplemental guidance shall not by itself delay an obligation otherwise effective under this Annex unless compliance would be impossible without an Agency-issued form, protocol, or accreditation mechanism not yet made available.
+
+C.5. One-Stop Portal and Submission Readiness
+C.5.1. Initial portal launch
+Not later than 120 days after enactment, NTIA shall launch the one-stop portal required by section 17 with sufficient functionality to receive, at minimum, Tier 4 and Tier 3 licensing filings, public product safety labels, confidential manufacturing safety specifications, serious adverse product event reports, transition filings, and Generation Event Logging compliance attestations.
+
+Not later than 120 days after enactment, NTIA shall launch the one-stop portal required by section 17 with sufficient functionality to receive, at minimum, Tier 3 licensing filings, public product safety labels, confidential manufacturing safety specifications, serious adverse product event reports, and transition filings.
+
+C.5.2. Staged portal functionality
+NTIA may phase in additional portal features after initial launch, including Tier 2, Tier 1, and Tier 0 submission workflows, public search functionality, reporting links, inspection coordination tools, crosswalk support, Synthetic Media Realism Threshold self-certification submission, Logging Service Provider certification tracking, Verification API registry, and Generation Event Log integrity monitoring dashboards, provided that the core high-hazard functions described in section C.5.1 are available by the deadline stated therein.
+
+C.5.3. §12A portal functions operational dates
+The following §12A-specific portal functions shall be operational by the dates indicated:
+
+(a) Generation Event Logging compliance attestation intake — not later than 120 days after enactment (concurrent with initial portal launch);
+(b) Logging Service Provider certification application intake — not later than 150 days after enactment;
+(c) Synthetic Media Realism Threshold self-certification submission — not later than 150 days after enactment;
+(d) Verification API registry and endpoint publication — not later than 180 days after enactment;
+(e) Generation Event Log integrity monitoring dashboard — not later than 210 days after enactment;
+(f) Volume tier reporting and transition tracking — not later than 240 days after enactment.
+
+C.5.4. Interim submissions before portal launch
+Before full portal availability, the Agency shall accept secure interim submissions through methods identified in the interim implementation notice. A timely submission made through an approved interim method shall be treated as timely for purposes of this Act.
+
+C.5.5. Agency nonreadiness
+If compliance with a filing obligation would be impossible solely because the portal, required form, designated submission channel, or NIST technical standard is not yet available, the obligation shall attach upon the earlier of the Agency's or NIST's provision of the necessary mechanism or a reasonable interim alternative designated by the Agency. This subsection does not delay obligations under section 8, Part C.3, or other immediate hazard-response duties.
+
+C.6. Manufacturer Licensing Phase-In Under Section 10
+
+C.6.1. Tier 4 and Tier 3 licensing start date
+Beginning 120 days after enactment, no Provider may make a Public Release of a new Tier 4 or Tier 3 Covered System unless the Provider has obtained or timely applied for the manufacturer licensing identifier required by section 10, subject to the transition rules for systems already in commerce. For Covered Systems meeting the Synthetic Media Realism Threshold, the licensing application shall include the Generation Event Logging certification and Content Identification Number attestation required by section 10.
+
+C.6.2. Tier 2 licensing start date
+Beginning 210 days after enactment, no Provider may make a Public Release of a new Tier 2 Covered System unless the Provider has obtained or timely applied for the manufacturer licensing identifier required by section 10. For Covered Systems meeting the Synthetic Media Realism Threshold, the licensing application shall include the Generation Event Logging certification and Content Identification Number attestation required by section 10.
+
+C.6.3. Tier 1 licensing start date
+Beginning 300 days after enactment, no Provider may make a Public Release of a new Tier 1 Covered System unless the Provider has complied with the low-burden Tier 1 licensing lane under section 10, including any self-certification process established by this Act or by lawful implementing guidance. For Covered Systems meeting the Synthetic Media Realism Threshold, self-certification shall include the Generation Event Logging attestation required by section 10, utilizing the streamlined pathway established under section 12A(p).
+
+C.6.4. Tier 0 licensing treatment
+Tier 0 systems shall be subject to the least burdensome licensing pathway available under section 10. A Tier 0 system that does not generate novel content and does not meet the Synthetic Media Realism Threshold may satisfy licensing through minimal notification or registration as established by the Agency. Tier 0 licensing obligations shall take effect beginning 300 days after enactment, concurrent with the Tier 1 licensing start date, unless the Agency establishes an earlier date by rule.
+
+C.6.5. Timely-filed transition protection
+A Provider that submits a materially complete license filing by the applicable deadline may continue the covered release pending review unless the Agency determines that continued release would present an unreasonable risk of serious harm.
+
+C.6.6. Internal research and academic research
+Nothing in this Annex shall be construed to narrow the internal research and Academic Research Deployment treatment provided in section 10. Academic Research Deployments remain exempt from licensing but are not exempt from applicable POCS hazard restrictions under section 9 and Annex A. For Academic Research Deployments involving Covered Systems meeting the Synthetic Media Realism Threshold, the exemption from licensing does not exempt the deployment from Generation Event Logging obligations once such obligations have taken effect under Part C.20, except to the extent that the Agency establishes a research-specific logging pathway or exemption by rule.
+
+C.7. Product Safety Label and Manufacturing Safety Specifications Phase-In Under Section 6
+
+C.7.1. Tier 4 and Tier 3 new-release labeling and specifications
+Beginning 150 days after enactment, no new Tier 4 or Tier 3 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b) and filed the manufacturing safety specifications required by section 6(c), as applicable. For Covered Systems meeting the Synthetic Media Realism Threshold, the product safety label shall include the synthetic media disclosures required by section 6(b), including confirmation of Generation Event Logging implementation, identification of the logging architecture or certified Logging Service Provider, the Verification API endpoint, and the Content Identification Number embedding methodology.
+
+C.7.2. Tier 2 new-release labeling and specifications
+
+Beginning 240 days after enactment, no new Tier 2 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b) and filed the manufacturing safety specifications required by section 6(c), as applicable. For Covered Systems meeting the Synthetic Media Realism Threshold, the product safety label shall include the synthetic media disclosures required by section 6(b).
+
+C.7.3. Tier 1 new-release labeling
+Beginning 330 days after enactment, no new Tier 1 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b). Tier 1 systems shall not be required to file manufacturing safety specifications unless otherwise required by section 6(c) because the system is agentic and has external tools or external-action capability. For Covered Systems meeting the Synthetic Media Realism Threshold, the product safety label shall include the synthetic media disclosures required by section 6(b).
+
+C.7.4. Existing systems already in commerce
+Beginning 330 days after enactment, concurrent with the Tier 1 labeling start date, no new Tier 0 Public Release may occur unless the Provider has published the product safety label required by section 6(a) and (b). Tier 0 systems shall not be required to file manufacturing safety specifications unless the system is agentic and has external tools or external-action capability. Where a Tier 0 system does not generate novel content and does not meet the Synthetic Media Realism Threshold, the product safety label may be satisfied through a simplified format established by the Agency.
+
+C.7.5. Material update duty
+A Covered System already in commerce on the date of enactment shall not be deemed unlawfully released solely because the section 6 product safety label or manufacturing safety specifications were not published or filed before enactment, provided that the Provider complies with the transition deadlines in Part C.12 of this Annex and addresses serious hazards in the interim.
+
+C.7.6. Material update duty
+After initial publication or filing, a Provider shall update the product safety label or manufacturing safety specifications within a reasonable time, not to exceed 30 days after the Provider knew or should have known of a material change affecting tier, hazard profile, external-action capability, major modality, material safety limitations, logging architecture, Logging Service Provider, Verification API endpoint, or Content Identification Number embedding methodology.
+
+C.8. Pre-Market Product Safety Testing Phase-In Under Section 11
+
+C.8.1. Tier 4 and Tier 3 testing start date
+Beginning 150 days after enactment, each Provider making a new Tier 4 or Tier 3 Public Release shall complete pre-market product safety testing under section 11 sufficient to assess conformity with applicable product safety standards. For Covered Systems meeting the Synthetic Media Realism Threshold, pre-market testing shall include validation of the Generation Event Logging chain as specified in section 11, including verification that Generation Event Logging captures all required fields under section 12A(d), that Content Identification Number embedding meets NIST robustness standards under section 12A(e), and that the Verification API returns accurate provenance information for test outputs.
+
+C.8.2. Tier 2 testing start date
+Beginning 240 days after enactment, each Provider making a new Tier 2 Public Release shall complete pre-market product safety testing under section 11. For Covered Systems meeting the Synthetic Media Realism Threshold, pre-market testing shall include validation of the Generation Event Logging chain as specified in section 11.
+
+C.8.3. Tier 1 testing treatment
+Tier 1 systems shall not be subject to mandatory pre-market testing under section 11 unless otherwise required by law, by reclassification, or because the system does not in fact qualify for Tier 1 treatment.
+
+C.8.4. Tier 0 testing treatment
+Tier 0 systems shall not be subject to mandatory pre-market testing under section 11. Nothing in this subsection limits the Agency's authority to require testing upon reclassification or upon credible evidence that a system classified as Tier 0 does not in fact qualify for Tier 0 treatment.
+
+C.8.5. Existing systems
+A Covered System already in commerce on the date of enactment need not undergo full new-release testing solely because of enactment, but shall be subject to transition testing, targeted testing upon material modification, and post-market surveillance to the extent provided in this Annex and section 12.
+
+C.8.6. Material modification treated as new release
+A material modification that significantly changes capability, autonomy, external tools, deployment scale, relational design, synthetic-media functionality, logging architecture, Content Identification Number embedding methodology, Verification API configuration, or hazard proximity shall be treated as a new release for purposes of section 11 unless the Agency determines that a narrower supplemental testing pathway is sufficient.
+
+C.9. Adverse Product Event Reporting and Post-Market Product Surveillance Phase-In Under Sections 8 and 12
+
+C.9.1.C.9.1. Immediate serious-event rule preserved
+
+Nothing in this Part delays the 72-hour serious adverse product event reporting requirement in section 8. For purposes of section 8, circumvention, disabling, corruption, or evasion of Generation Event Logging systems or Content Identification Number embedding systems shall constitute a serious adverse product event reportable under the 72-hour rule beginning on the date on which the Provider's Generation Event Logging obligations take effect under the tier-specific schedule established in Part C.20.
+
+C.9.2. Tier 3 section 12 surveillance start date
+Beginning 150 days after enactment, Tier 4 and Tier 3 Providers shall maintain the section 12 procedures and post-market product surveillance program required for their systems. For Covered Systems meeting the Synthetic Media Realism Threshold, post-market surveillance shall include monitoring of Generation Event Log integrity and Content Identification Number persistence across distribution channels as required by section 12, beginning on the date on which the Provider's Generation Event Logging obligations take effect under Part C.20.
+
+C.9.3. Tier 2 section 12 surveillance start date
+Beginning 240 days after enactment, Tier 2 Providers shall maintain the section 12 procedures and post-market product surveillance program required for their systems. For Covered Systems meeting the Synthetic Media Realism Threshold, post-market surveillance shall include monitoring of Generation Event Log integrity and Content Identification Number persistence beginning on the date on which the Provider's Generation Event Logging obligations take effect under Part C.20.
+
+C.9.4. Tier 1 section 12 procedures
+Beginning 330 days after enactment, Tier 1 Providers shall maintain at least baseline procedures for detecting, documenting, preserving, reporting, and remediating adverse product events. Tier 1 systems shall not be subject to the full Tier 2 or Tier 3 surveillance expectations unless reclassified or otherwise required by law. For Tier 1 Covered Systems meeting the Synthetic Media Realism Threshold, baseline procedures shall include monitoring of Generation Event Logging system functionality beginning on the date on which the Provider's logging obligations take effect under the streamlined pathway in Part C.20.
+
+C.9.5. Existing systems baseline monitoring
+Beginning 330 days after enactment, concurrent with the Tier 1 start date, Tier 0 Providers shall maintain at minimum complaint intake and record-preservation procedures for serious adverse product events. Tier 0 systems shall not be subject to post-market surveillance programs unless reclassified or otherwise required by law.
+
+C.9.6. Existing systems baseline monitoring
+Beginning 150 days after enactment, any Provider of a Tier 4, Tier 3, or Tier 2 system already in commerce shall maintain at least baseline complaint intake, incident review, escalation, and record-preservation procedures for serious product hazards and adverse product events. For existing systems meeting the Synthetic Media Realism Threshold, baseline monitoring shall include Generation Event Log integrity monitoring beginning on the date on which the Provider's logging obligations take effect under Part C.20.
+
+C.10. Product Hazard Classification and Reclassification Implementation Under Section 13
+C.10.1. Provisional classification on enactment
+On and after enactment, Annex B and Annex B-1 shall govern provisional product hazard classification for implementation purposes across all five tiers (Tier 0 through Tier 4). The FORGE technical classification method established in Annex B-1, including the model/deployment distinction, tier criteria, decision rules, and reclassification standards, shall be the controlling methodology for provisional classification.
+
+C.10.2. Provider proposed tier for new releases
+For a Covered System first publicly released after enactment, the Provider shall identify a proposed tier (Tier 0 through Tier 4) in connection with the applicable filings, labels, or transition materials required by this Act. For Covered Systems capable of generating synthetic media, the proposed tier submission shall indicate whether the system meets or is reasonably likely to meet the Synthetic Media Realism Threshold, and if so, shall identify the Provider's intended Generation Event Logging compliance pathway.
+
+C.10.3. Provider proposed tier for existing systems
+For a Covered System already in commerce on the date of enactment, the Provider shall submit a proposed tier (Tier 0 through Tier 4) not later than the applicable transition deadline in Part C.12. The proposed tier submission shall include the Synthetic Media Realism Threshold self-certification required by section 12A where applicable.
+
+C.10.4. Agency review and interim treatment
+Pending Agency acceptance, modification, or rejection of a proposed tier, the system shall be treated according to the Provider's proposed tier unless the Agency imposes interim higher-tier treatment based on credible evidence of greater hazard. Where the Agency determines that a system proposed as Tier 0, Tier 1, or Tier 2 meets the criteria for a higher tier under Annex B-1, the Agency may impose interim treatment at the higher tier pending formal reclassification, provided that the Provider receives notice and an opportunity for expedited review.
+
+C.10.5. Reclassification compliance adjustment
+Where a Covered System is reclassified upward, the Provider shall comply with newly applicable obligations not later than 30 days after final notice, unless the Agency sets a shorter period for urgent risk or a modestly longer period for specific transition steps consistent with public safety. Where reclassification to a higher tier triggers Generation Event Logging obligations that were not previously applicable, the Provider shall implement logging within the 30-day compliance adjustment period or within the applicable §12A phase-in deadline under Part C.20, whichever is later.
+
+C.10.6. Reclassification and Synthetic Media Realism Threshold
+Where a reclassification review reveals that a Covered System meets or has come to meet the Synthetic Media Realism Threshold, the Provider shall comply with applicable Generation Event Logging obligations under section 12A within the timeline established by Part C.20 for the system's new tier, or within 30 days after the reclassification determination, whichever is later. The Synthetic Media Realism Threshold determination may serve as an independent input to reclassification review under Annex B-1.
+
+C.10.7. Recurring-event trigger
+Recurring serious adverse product events, repeated Annex A proximity, repeated material deviation from the product safety label, or repeated Generation Event Logging failures may trigger prompt reclassification review.
+C.11. Independent Product Safety Inspection and Inspector Accreditation Under Section 15
+C.11.1. Accreditation program launch
+
+Not later than 150 days after enactment, the Agency shall establish and publish standards and procedures for accreditation of independent product safety inspectors under section 15, including conflict-of-interest safeguards, confidentiality protections, and tier-appropriate technical competency standards. Accreditation standards shall include competency requirements for inspection of Generation Event Logging systems, Content Identification Number embedding, Verification API functionality, and Generation Event Log integrity for inspectors assigned to systems meeting the Synthetic Media Realism Threshold.
+
+C.11.2. Interim high-hazard inspection authority
+Beginning 150 days after enactment, the Agency may conduct, direct, or recognize interim inspections for Tier 4 and Tier 3 systems and for any system reasonably believed to present serious hazard, whether or not full accreditation rollout has been completed. Interim inspections of systems meeting the Synthetic Media Realism Threshold may include assessment of Generation Event Logging readiness where the system's logging obligations have taken effect under Part C.20.
+
+C.11.3. Tier 4 and Tier 3 inspection start date
+Beginning 180 days after enactment, each new Tier 4 or Tier 3 Public Release shall be subject to the pre-release inspection requirements of section 15, and Tier 4 and Tier 3 systems may be subject to periodic inspection thereafter according to section 15. For Tier 4 systems, inspection shall include specialized assessment of exceptional-hazard characteristics, including self-modification capacity, infrastructure control interfaces, collective interaction behavior, and uncharacterized capabilities, in addition to standard inspection elements.
+
+C.11.4. Tier 2 inspection start date
+Beginning 270 days after enactment, each new Tier 2 Public Release shall be subject to the pre-release inspection requirements of section 15.
+
+C.11.5. Tier 1 inspection treatment
+Tier 1 systems shall not require mandatory inspection before Public Release absent cause, credible evidence of serious hazard, material reclassification risk, or another specific basis authorized by this Act.
+
+C.11.7. §12A expanded inspection scope effective date
+Beginning on the date on which Generation Event Logging obligations take effect for a given tier under Part C.20, independent product safety inspections under section 15 for systems of that tier meeting the Synthetic Media Realism Threshold shall include assessment of:
+
+(a) Generation Event Log completeness, accuracy, and tamper-evidence;
+(b) Content Identification Number embedding robustness and persistence;
+(c) Verification API functionality, accuracy, and availability;
+(d) Logging Service Provider certification status and compliance (where applicable);
+(e) Integrity commitment implementation and assessment results under section 12A(f)(9); and
+(f) Retention obligation compliance under section 12A.
+
+C.11.8. Third-party audit timeline
+Not later than 1 year after the date on which a Provider's Generation Event Logging obligations take effect under Part C.20, and periodically thereafter at intervals not to exceed 2 years, Providers of Tier 4, Tier 3, and Tier 2 systems meeting the Synthetic Media Realism Threshold shall obtain an independent third-party audit of Generation Event Logging compliance, including log integrity, Content Identification Number persistence, and Verification API accuracy. The Agency shall publish third-party audit standards and approved auditor qualifications not later than 270 days after enactment.
+
+C.11.9. Audit-once portability
+The Agency shall implement section 15's audit-once portability principle to the maximum extent practicable beginning with the launch of the accreditation program. Where a Provider has obtained a qualifying third-party audit under section C.11.8, the results shall be accepted for purposes of the next periodic inspection to the maximum extent consistent with public safety.
+
+C.12. Transition Rules for Systems Already in Commerce
+C.12.1. General transition rule
+A Covered System already in commerce on the date of enactment may remain in commerce during the applicable transition period if the Provider acts in good faith to comply with this Annex, timely submits required materials, and promptly addresses serious hazards. For systems meeting the Synthetic Media Realism Threshold, the transition period includes preparation for Generation Event Logging compliance within the timeline established by Part C.20.
+
+C.12.2. Existing Tier 4 and Tier 3 systems
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 4 or Tier 3 shall:
+
+(a) not later than 150 days after enactment, publish the product safety label (including synthetic media disclosures where applicable), submit the proposed tier (including the Synthetic Media Realism Threshold self-certification where applicable), and file applicable manufacturing safety specifications;
+
+(b) not later than 180 days after enactment, satisfy applicable licensing and inspection intake requirements; and
+
+(c) not later than 210 days after enactment, complete baseline transition testing or equivalent Agency-approved evidence of conformity, including Generation Event Logging chain validation for systems meeting the Synthetic Media Realism Threshold where logging obligations have taken effect under Part C.20.
+
+C.12.3. Existing Tier 2 systems
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 2 shall:
+
+(a) not later than 240 days after enactment, publish the product safety label (including synthetic media disclosures where applicable), submit the proposed tier (including the Synthetic Media Realism Threshold self-certification where applicable), and file applicable manufacturing safety specifications; and
+
+(b) not later than 300 days after enactment, satisfy applicable licensing and transition testing requirements, including Generation Event Logging chain validation for systems meeting the Synthetic Media Realism Threshold where logging obligations have taken effect under Part C.20.
+C.12.4. Existing Tier 1 systems
+
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 1 shall, not later than 330 days after enactment, publish the required product safety label and complete any required low-burden licensing or transition filing applicable to Tier 1.
+
+C.12.4. Existing Tier 1 systems
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 1 shall, not later than 330 days after enactment, publish the required product safety label (including synthetic media disclosures where applicable) and complete any required low-burden licensing or transition filing applicable to Tier 1, including Synthetic Media Realism Threshold self-certification and Generation Event Logging attestation using the streamlined pathway under section 12A(p) where applicable.
+C.12.5. Existing Tier 0 systems
+A Provider of a Covered System already in commerce that is proposed or determined to be Tier 0 shall, not later than 330 days after enactment, concurrent with the Tier 1 transition deadline, publish the required product safety label and complete any required minimal notification or registration filing. Tier 0 systems that do not meet the Synthetic Media Realism Threshold shall not be required to submit logging-related transition materials.
+
+C.12.6. Generation Event Logging transition for existing systems
+For a Covered System already in commerce that meets the Synthetic Media Realism Threshold, the Provider shall implement Generation Event Logging in accordance with the tier-specific phase-in schedule established in Part C.20. The transition deadlines in sections C.12.2 through C.12.5 govern labeling, licensing, and classification transition; the Part C.20 deadlines govern logging infrastructure implementation. Where both deadlines apply, the Provider shall comply with each by the applicable date.
+
+C.12.7. No grandfathering of serious hazard
+Nothing in this Part creates grandfathering for a Covered System that presents an unreasonable risk of serious harm. The Agency may require corrective action, emergency restrictions, relabeling, suspension of features, recall, or withdrawal notwithstanding preexisting market status.
+
+C.13. Open-Source and Downstream Distribution Transition Under Section 16
+C.13.1. General rule
+Open-source or downstream distribution status does not exempt a Covered System from this Act. Transition treatment shall be based on actual product hazard, tier (Tier 0 through Tier 4), foreseeable downstream misuse, and the practical removability or persistence of safety constraints. For Covered Systems meeting the Synthetic Media Realism Threshold, open-source or downstream distribution status does not exempt the system from Generation Event Logging obligations under section 12A once such obligations have taken effect under Part C.20.
+
+C.13.2. Tier 0 and Tier 1 open-source transition lane
+A Tier 0 or Tier 1 open-source release may satisfy initial transition treatment through low-burden licensing, publication of the product safety label, and POCS conformity attestation as contemplated by section 16 and any implementing guidance consistent with this Act. For Tier 0 and Tier 1 open-source releases meeting the Synthetic Media Realism Threshold, the Provider shall comply with Generation Event Logging obligations using the streamlined pathway established under section 12A(p) within the timeline established by Part C.20. Where NIST has published the open-source reference implementation under section C.4.8, Providers may satisfy logging obligations by integrating or adapting the reference implementation.
+
+C.13.3. Tier 2 and Tier 3 open-source releases
+Tier 2 and Tier 3 open-source releases shall satisfy the same substantive timing obligations applicable to other Covered Systems of the same tier, subject to reasonable adaptation in the form of confidential filings where particular document formats are not fully applicable. For Tier 2 and Tier 3 open-source releases meeting the Synthetic Media Realism Threshold, the Provider shall implement Generation Event Logging, Content Identification Number embedding, and Verification API functionality within the tier-specific timelines established by Part C.20 and shall document the logging architecture in the product safety label and manufacturing safety specifications.
+
+C.13.4. Tier 4 open-source releases
+Tier 4 open-source releases shall satisfy the same substantive timing obligations applicable to other Tier 4 Covered Systems, including the specialized assessment requirements applicable to exceptional-hazard systems. For Tier 4 open-source releases meeting the Synthetic Media Realism Threshold, Generation Event Logging obligations shall follow the Tier 4 timeline in Part C.20. Given the exceptional-hazard characteristics of Tier 4 systems, open-source release of a Tier 4 system shall be subject to enhanced scrutiny regarding the practical removability or persistence of logging and safety constraints by downstream actors.
+
+C.13.5. Open-source logging architecture requirements
+For open-source releases meeting the Synthetic Media Realism Threshold, the Provider shall ensure that:
+
+(a) the Generation Event Logging system is included in the released codebase or is accessible through a certified Logging Service Provider;
+
+(b) Content Identification Number embedding functionality is included in the released codebase and cannot be trivially removed or disabled without materially altering the system;
+
+(c) documentation sufficient to enable downstream actors to maintain logging compliance accompanies the release; and
+
+(d) the product safety label identifies the logging architecture and any Logging Service Provider dependencies.
+
+The Agency may, by rule, establish additional open-source logging requirements proportionate to tier and hazard.
+
+C.13.6. Downstream Public Release
+A Deployer making a Public Release shall comply with the licensing rule stated in section 16 according to the same tier-based timing structure that would apply to a Provider making the corresponding release, unless expressly covered by an existing Provider licensing scope recognized by law. For downstream Public Releases of systems meeting the Synthetic Media Realism Threshold, the Deployer shall maintain Generation Event Logging functionality and Content Identification Number embedding as provided by the upstream Provider, or shall independently implement compliant logging if the upstream logging infrastructure has been removed, modified, or rendered nonfunctional.
+
+C.13.7. Downstream modifications
+A downstream actor that materially modifies a Covered System before Public Release shall be treated for implementation purposes according to the hazard profile of the system as modified and released. A material modification that adds, removes, or substantially alters synthetic media generation capability, or that removes or disables Generation Event Logging or Content Identification Number embedding functionality, shall trigger independent logging compliance obligations for the downstream actor under section 12A and Part C.20 according to the tier of the system as modified.
+
+C.14. Section 17 Paperwork Reduction, Crosswalk, and Compliance Infrastructure
+C.14.1. Paperwork reduction principle
+In implementing this Act, the Agency shall minimize duplicative submissions and shall, to the maximum extent practicable, accept materially equivalent filings made to other Federal regulators consistent with section 17. For Generation Event Logging compliance documentation, the Agency shall, where practicable, accept existing technical documentation, audit reports, or certification materials that substantively address the requirements of section 12A.
+
+C.14.2. Regulatory crosswalk timing
+Beginning 240 days after enactment for Tier 4 and Tier 3 systems and 300 days after enactment for Tier 2 systems, Providers required by section 17 to maintain a regulatory crosswalk shall do so in the form required by the Agency. The regulatory crosswalk shall include, where applicable, mapping of Generation Event Logging obligations under section 12A to comparable requirements under other Federal regulatory regimes.
+
+C.14.3. Tier 1 and Tier 0 treatment
+Tier 1 and Tier 0 systems shall not be subject to a mandatory regulatory crosswalk requirement unless otherwise required by law or by reclassification.
+
+C.14.4. Compliance assistance linkage
+Implementation of this Annex shall be coordinated with the compliance assistance functions described in section 23, especially for small and midsize entities and lower-resource actors. The Agency shall ensure that compliance assistance specifically addresses Generation Event Logging obligations, including guidance on the streamlined Tier 1 pathway under section 12A(p), the NIST open-source reference implementation under section C.4.8, and the Logging Service Provider option for Providers that do not wish to maintain logging infrastructure in-house.C.14.4. Compliance assistance linkage
+ 
+C.14.5. §12A portal filing integration
+Generation Event Logging compliance attestations, Synthetic Media Realism Threshold self-certifications, Logging Service Provider certification applications, and related §12A filings shall be integrated into the one-stop portal under section 17 according to the operational dates established in section C.5.3. The Agency shall not require separate filing channels for §12A-related submissions where portal integration is available.
+
+C.15. Grace Periods for Good-Faith Compliance
+C.15.1. General grace period
+For 180 days following the first date on which a tier-specific administrative obligation becomes applicable under this Annex, the Agency should ordinarily prioritize notice, technical assistance, and opportunity to cure for non-willful violations by actors demonstrating good-faith compliance efforts.
+
+C.15.3. Exclusions
+The grace periods in sections C.15.1 and C.15.2 do not apply to concealment, material falsification, bad-faith evasion, failure to report serious adverse product events, continued Public Release in the face of known grave hazard, deliberate circumvention or disabling of Generation Event Logging or Content Identification Number embedding systems, violation of recall or corrective action orders, or other conduct requiring immediate enforcement to prevent serious harm.
+
+C.15.4. Good-faith factors
+Evidence of good faith may include timely transition filings, documented compliance planning, prompt correction, internal testing, voluntary disclosure of issues, cooperation with the Agency, preservation of relevant records, engagement with NIST technical standards development, adoption of the NIST open-source reference implementation, and timely contracting with a certified Logging Service Provider.
+
+C.15.5. Cure periods for lower-hazard systems
+For Tier 0 and Tier 1 systems and lower-end Tier 2 systems, the Agency should, where consistent with public safety, provide reasonable cure periods before seeking substantial penalties for initial implementation-stage violations, including initial Generation Event Logging implementation-stage violations. Cure periods for §12A logging violations shall not exceed 90 days for Tier 2 systems or 120 days for Tier 0 and Tier 1 systems, measured from the date of Agency notice.
+
+C.15.6. Volume tier transition grace period
+Where a Provider's Generation Event Logging volume increases such that the Provider transitions from one volume tier to a higher volume tier under section 12A during the phase-in period established by Part C.20, the Provider shall have 60 days from the date of volume tier transition to comply with the obligations of the higher volume tier. This grace period does not apply if the volume tier transition results from deliberate evasion, artificial suppression of volume metrics, or other bad-faith conduct.
+
+C.16. Emergency and Immediate Measures for Serious POCS Hazards
+C.16.1. Emergency trigger
+Where the Agency or a Provider has credible evidence that a Covered System is exhibiting or is likely imminently to exhibit conduct involving catastrophic physical harm, severe cyber intrusion affecting critical systems, synthetic child sexual exploitation material, serious democratic-process interference, or another comparably grave POCS hazard, immediate protective measures may be required notwithstanding any other phase-in period.
+
+C.16.2. Protective measures
+Protective measures may include immediate reporting, emergency human review, disabling of tools or external-action features, relabeling, suspension of Public Release, targeted user notification, preservation of evidence, and cooperation with appropriate authorities consistent with law.
+
+C.16.3. Agency emergency action
+Nothing in this Annex limits the authority of the Attorney General or any appropriate Federal agency under section 22 or other law to seek temporary, preliminary, or permanent injunctive relief, including emergency suspension of Public Release upon credible evidence of imminent serious harm.
+
+C.16.4. Child-safety priority
+Events involving synthetic child sexual exploitation material or closely related Annex A hazards shall be treated as among the highest enforcement and safety priorities under this Act.
+
+C.16.5. Election-sensitive priority
+Within 120 days before a scheduled election, serious Annex A hazards involving democratic-process interference shall receive priority treatment in review, guidance, monitoring, and emergency response.
+
+C.17. Implementation Reporting and Compliance Assistance Under Section 23
+C.17.1. Initial implementation reporting
+In carrying out section 23, the Agency shall report to Congress on implementation progress, portal readiness, accreditation status, compliance burden, and hazard-prioritized enforcement experience according to the timetable otherwise required by law or, if no timetable is specified, within 1 year after enactment.
+
+C.17.2. Small and midsize entity assistance
+The Agency shall maintain compliance assistance for small and midsize entities during each phase of implementation and shall provide simplified guidance and transition support where practicable and consistent with public safety.
+
+C.17.3. Cost impact and burden review
+The product conformity cost analysis required by section 23 shall include assessment of whether Tier 1 continues to function as a genuine lower-burden lane and whether Tier 2 and Tier 3 obligations remain proportionate to hazard.
+
+C.18. Rules of Construction
+C.18.1. No immunity from substantive safety duties
+Compliance with a phase-in date, transition rule, or filing deadline does not create immunity from a substantive violation of this Act, a POCS hazard, a product defect, a product safety failure, or otherwise applicable law.
+
+C.18.2. No narrowing of Annex A
+Nothing in this Annex shall be construed to narrow or postpone the legal force of Annex A beyond the timing accommodations expressly stated herein for administrative compliance measures.
+
+C.18.3. Consistency with constitutional firewall
+This Annex shall be construed consistently with sections 2 and 4 of this Act and may not be interpreted to authorize viewpoint-based, ideological, political, or religious output-control mandates.
+
+C.18.4. Federal-State consistency
+This Annex shall be construed consistently with section 21 and shall not be interpreted to create authority for State-level licensing, labeling, reporting, output-distortion, or other requirements preempted by this Act.
+
+C.19. Severability and Effective Date
+C.19.1. Severability
+If any provision, deadline, transition rule, application, or phrase of this Annex is held invalid, the remainder of this Annex and its application to other persons or circumstances shall not be affected.
+
+C.19.2. Effective date
+This Annex takes effect as provided in section 25.
