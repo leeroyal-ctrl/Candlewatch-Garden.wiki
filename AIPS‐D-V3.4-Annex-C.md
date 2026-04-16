@@ -25,8 +25,6 @@ C.1.7. Tier 0 and Tier 4 construal rule Where a provision of this Annex establis
 
 (b) Tier 0 systems shall be treated no more stringently than Tier 1 systems. Unless this Annex expressly provides a different obligation for Tier 0, a Tier 0 system shall be subject only to those obligations expressly applicable to Tier 0 under this Act, or, where an obligation applies across all tiers, shall comply on the Tier 1 timeline and through the least burdensome pathway available.
 
-(c) This construal rule applies to all Parts of this Annex, including Parts adopted before the five-tier framework was fully integrated, and shall be applied so as to avoid interpretive gaps for Tier 0 and Tier 4 systems.
-
 C.2. General Phase-In Rules
 
 C.2.1. Baseline effective date rule Except as otherwise provided in this Act or this Annex, the Act and its annexes shall take effect on the date of enactment.
@@ -243,7 +241,7 @@ C.14. Section 17 Paperwork Reduction, Crosswalk, and Compliance Infrastructure C
 
 C.14.2. Regulatory crosswalk timing Beginning 240 days after enactment for Tier 4 and Tier 3 systems and 300 days after enactment for Tier 2 systems, Providers required by section 17 to maintain a regulatory crosswalk shall do so in the form required by the Agency. The regulatory crosswalk shall include, where applicable, mapping of Generation Event Logging obligations under section 12A to comparable requirements under other Federal regulatory regimes.
 
-C.14.3. Tier 1 and Tier 0 treatment Tier 1 and Tier 0 systems shall not be subject to a mandatory regulatory crosswalk requirement unless otherwise required by law or by reclassification
+C.14.3. Tier 1 and Tier 0 treatment Tier 1 and Tier 0 systems shall not be subject to a mandatory regulatory crosswalk requirement unless otherwise required by law or by reclassification.
 
 C.14.4. Compliance assistance linkage Implementation of this Annex shall be coordinated with the compliance assistance functions described in section 23, especially for small and midsize entities and lower-resource actors. The Agency shall ensure that compliance assistance specifically addresses Generation Event Logging obligations, including guidance on the streamlined Tier 1 pathway under section 12A(p), the NIST open-source reference implementation under section C.4.8, and the Logging Service Provider option for Providers that do not wish to maintain logging infrastructure in-house.
 
@@ -375,9 +373,11 @@ C.20.9. Verification API infrastructure
 
 (b) Not later than 210 days after enactment, the Agency shall publish interoperability requirements ensuring that Verification APIs operated by different Providers and Logging Service Providers can be queried through a unified or federated interface.
 
-(c) Not later than the Tier 4 and Tier 3 logging compliance date in section C.20.10, sufficient Verification API infrastructure shall be operational to support provenance queries for Tier 4 and Tier 3 synthetic media outputs.
+(c) Not later than the Tier 4 and Tier 3 logging compliance date in section 
 
-Subpart B — Tier-Specific Logging Compliance Dates C.20.10. Tier 4 and Tier 3 logging compliance date Beginning 210 days after enactment, each Provider of a Tier 4 or Tier 3 Covered System meeting the Synthetic Media Realism Threshold shall:
+Subpart B — Tier-Specific Logging Compliance Dates 
+
+C.20.10. Tier 4 and Tier 3 logging compliance date Beginning 210 days after enactment, each Provider of a Tier 4 or Tier 3 Covered System meeting the Synthetic Media Realism Threshold shall:
 
 (a) maintain a Generation Event Log compliant with section 12A and applicable NIST standards;
 
@@ -403,7 +403,7 @@ C.20.10. Tier 4 and Tier 3 logging compliance date Beginning 210 days after enac
 
 (d) operate or contract for a Verification API through which authorized parties may verify the provenance of synthetic media outputs as required by section 12A(j);
 
-(e) (e) comply with the retention obligations applicable to the Provider's volume tier as specified in section 12A; and
+(e) comply with the retention obligations applicable to the Provider's volume tier as specified in section 12A; and
 
 (f) file a Generation Event Logging compliance attestation through the one-stop portal.
 
@@ -465,13 +465,13 @@ Subpart E — Verification API Phase-In C.20.19. Verification API compliance dat
 
 (a) Tier 4 and Tier 3 systems: beginning 210 days after enactment; (b) Tier 2 systems: beginning 300 days after enactment; (c) Tier 1 systems: beginning 390 days after enactment (may be satisfied through a certified Logging Service Provider); and (d) Tier 0 systems meeting the Synthetic Media Realism Threshold: beginning 390 days after enactment (may be satisfied through a certified Logging Service Provider).
 
-[CP-33: Verification API phase-in date — APPLIED]
-
 C.20.20. Verification API query log retention Beginning on the date a Provider's Verification API becomes operational under sections C.20.19, the Provider or its certified Logging Service Provider shall retain Verification API query logs for the period specified in NIST standards published under section C.4.5, or for a minimum of 2 years, whichever is longer. Query logs shall record the query timestamp, the Content Identification Number queried, the query result, and the identity category of the querying party (e.g., law enforcement, journalist, platform, public) without requiring individual identification of querying parties except where required by law.
 
 Subpart F — Integrity Commitment and Assessment Phase-In
 
-C.20.21. Integrity commitment schedule (a) Not later than 150 days after enactment, the Agency, in coordination with NIST, shall publish integrity commitment standards and assessment criteria under section 12A(f)(9).
+C.20.21. Integrity commitment schedule 
+
+(a) Not later than 150 days after enactment, the Agency, in coordination with NIST, shall publish integrity commitment standards and assessment criteria under section 12A(f)(9).
 
 (b) Beginning on the applicable tier-specific logging compliance date, each Provider subject to Generation Event Logging obligations shall file an initial integrity commitment with the Agency through the one-stop portal, attesting to the Provider's commitment to maintain the integrity, completeness, and availability of Generation Event Logs, Content Identification Numbers, and Verification API functionality.
 
@@ -481,9 +481,11 @@ C.20.21. Integrity commitment schedule (a) Not later than 150 days after enactme
 
 (2) Tier 2 Providers shall file a standard integrity commitment addressing core logging integrity, CIN persistence, and Verification API availability; and
 
-(3) Tier 1 Providers shall file a streamlined integrity commitment through the section 1
+(3) Tier 1 Providers shall file a streamlined integrity commitment through the section 12A(p) streamlined pathway self-certification process.
 
-C.20.22. First assessment cycle (a) The first integrity commitment assessment cycle under section 12A(f)(9) shall begin:
+C.20.22. First assessment cycle 
+
+(a) The first integrity commitment assessment cycle under section 12A(f)(9) shall begin:
 
 (1) for Tier 4 and Tier 3 systems: not later than 1 year after the Tier 4/3 logging compliance date (approximately 575 days after enactment);
 
@@ -495,32 +497,34 @@ C.20.22. First assessment cycle (a) The first integrity commitment assessment cy
 
 (c) The Agency shall publish assessment methodology and scoring criteria not later than 270 days after enactment, concurrent with the third-party audit standards publication under section C.11.8.
 
-Subpart G — Retention Obligations C.20.23. Retention obligation start dates (a) Generation Event Log retention obligations shall take effect concurrently with the tier-specific logging compliance dates:
+Subpart G — Retention Obligations 
 
-(1) Tier 4 and Tier 3 systems: beginning 210 days after enactment; (2) Tier 2 systems: beginning 300 days after enactment; (3) Tier 1 systems: beginning 390 days after enactment; and (4) Tier 0 systems meeting the Synthetic Media Realism Threshold: beginning 390 days after enactment.
+C.20.23. Retention obligation start dates 
+
+(a) Generation Event Log retention obligations shall take effect concurrently with the tier-specific logging compliance dates:
+
+(1) Tier 4 and Tier 3 systems: beginning 210 days after enactment; 
+(2) Tier 2 systems: beginning 300 days after enactment; 
+(3) Tier 1 systems: beginning 390 days after enactment; and 
+(4) Tier 0 systems meeting the Synthetic Media Realism Threshold: beginning 390 days after enactment.
 
 (b) The minimum retention period for Generation Event Logs shall be as specified in NIST standards published under section C.4.5(h), or a minimum of 5 years from the date of the Generation Event, whichever is longer.
 
 (c) For Tier 1 systems using the streamlined pathway under section 12A(p) and for Tier 0 edge-case systems under section C.20.13, the Agency may establish a reduced minimum retention period of not less than 3 years where NIST determines that a shorter period is sufficient for the safety objectives of the Act.
 
-C.20.24. Retention penalty provisions (a) A Provider that fails to retain Generation Event Logs for the required retention period shall be subject to penalties under section 22.
+C.20.24. Retention penalty provisions 
 
+(a) A Provider that fails to retain Generation Event Logs for the required retention period shall be subject to penalties under section 22.
 (b) For purposes of calculating penalties for retention violations, an "episode" means a single continuous period of retention failure affecting a discrete set of Generation Event Log records, measured from the date of the earliest affected record to the date on which the failure is discovered or remediated, whichever is earlier.
-
 (c) The $25 million per-episode retention penalty cap established in section 12A shall apply per episode as defined in this subsection. Multiple distinct retention failures affecting different time periods, different systems, or different log repositories shall constitute separate episodes. A single systemic failure affecting records across multiple time periods or systems may constitute a single episode where the failure arises from a single root cause and is addressed through a single remediation effort.
-
 (d) During the first year after a Provider's retention obligations take effect under section C.20.23, the Agency should ordinarily pursue graduated enforcement for non-willful retention violations, consistent with the grace period and cure provisions in Part C.15.
 
-Subpart H — Tier 0 and Tier 4 Comprehensive Treatment C.20.25. Tier 4 comprehensive logging treatment In addition to the obligations established elsewhere in this Part, Tier 4 systems meeting the Synthetic Media Realism Threshold shall:
-
+Subpart H — Tier 0 and Tier 4 Comprehensive Treatment 
+C.20.25. Tier 4 comprehensive logging treatment In addition to the obligations established elsewhere in this Part, Tier 4 systems meeting the Synthetic Media Realism Threshold shall:
 (a) implement enhanced logging for outputs generated through self-modification, collective interaction, or autonomous operation, to the extent technically feasible and consistent with NIST standards;
-
 (b) maintain Generation Event Logs with enhanced tamper-evidence protections, including cryptographic integrity verification at intervals not to exceed 24 hours;
-
 (c) file a Tier 4 supplemental logging integrity report with the Agency not later than 30 days after the Tier 4 logging compliance date, and annually thereafter, describing unique logging challenges arising from exceptional-hazard characteristics and the Provider's approach to addressing them;
-
 (d) submit to specialized §12A inspection under section C.11.7 with assessment elements specific to Tier 4 capabilities; and
-
 (e) participate in the first integrity commitment assessment cycle within the timeline established in section C.20.22.
 
 C.20.26. Tier 0 comprehensive logging treatment Consistent with section C.20.13:
@@ -533,7 +537,9 @@ C.20.26. Tier 0 comprehensive logging treatment Consistent with section C.20.13:
 
 (d) Tier 0 systems shall not be subject to volume tier reporting, integrity commitment assessment cycles, or third-party audit obligations unless reclassified to a higher tier.
 
-Subpart I — Election-Sensitive and POCS-Priority Acceleration C.20.27. Election-sensitive acceleration Notwithstanding the phase-in schedule established in this Part, the Agency may, by order issued not later than 30 days before the applicable compliance action, impose accelerated Generation Event Logging obligations for Covered Systems whose primary or substantial function is generation of realistic synthetic media of political figures, candidates, or election-related content, where:
+Subpart I — Election-Sensitive and POCS-Priority Acceleration 
+
+C.20.27. Election-sensitive acceleration Notwithstanding the phase-in schedule established in this Part, the Agency may, by order issued not later than 30 days before the applicable compliance action, impose accelerated Generation Event Logging obligations for Covered Systems whose primary or substantial function is generation of realistic synthetic media of political figures, candidates, or election-related content, where:
 
 (a) a scheduled Federal, State, or local election is within 120 days;
 
@@ -543,6 +549,6 @@ Subpart I — Election-Sensitive and POCS-Priority Acceleration C.20.27. Electio
 
 (d) NIST has published sufficient technical standards to support compliance with the accelerated obligations.
 
-An acceleration order under this subsection shall be narrowly tailored to the identified POCS-F hazard and shall not impose obligations beyond those that would otherwise apply under section 12A.
+An acceleration order under this subsection shall be narrowly tailored to the identified POCS-F hazard and shall not impose obligations beyond those that would otherwise apply under section 12A. This section shall be construed in conjunction with section C.16.5, which establishes parallel election-sensitive priority provisions applicable to all emergency and immediate measures for serious POCS hazards.
 
 C.20.28. POCS-G priority acceleration Where the Agency has credible evidence that a Covered System meeting the Synthetic Media Realism Threshold is being used to generate synthetic child sexual exploitation material (POCS-G) or non-consensual sexual content (POCS-G), the Agency may, by emergency order, require immediate implementation of Generation Event Logging and Content Identification Number embedding to the extent technically feasible, notwithstanding the phase-in schedule established in this Part. Records generated pursuant to such an emergency order shall be preserved and made available to appropriate law enforcement authorities consistent with section 18 and applicable law.
