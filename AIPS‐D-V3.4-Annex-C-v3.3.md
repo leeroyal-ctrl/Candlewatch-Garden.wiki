@@ -77,9 +77,9 @@ C.4.8. Open-source reference implementation Not later than 150 days after enactm
 
 C.4.9. Rolling supplemental guidance The Agency may issue supplemental guidance, examples, model forms, and interpretive aids on a rolling basis. Failure to issue supplemental guidance shall not by itself delay an obligation otherwise effective under this Annex unless compliance would be impossible without an Agency-issued form, protocol, or accreditation mechanism not yet made available.
 
-C.5. One-Stop Portal and Submission Readiness C.5.1. Initial portal launch Not later than 120 days after enactment, NTIA shall launch the one-stop portal required by section 17 with sufficient functionality to receive, at minimum, Tier 4 and Tier 3 licensing filings, public product safety labels, confidential manufacturing safety specifications, serious adverse product event reports, transition filings, and Generation Event Logging compliance attestations.
+C.5. One-Stop Portal and Submission Readiness 
 
-Not later than 120 days after enactment, NTIA shall launch the one-stop portal required by section 17 with sufficient functionality to receive, at minimum, Tier 3 licensing filings, public product safety labels, confidential manufacturing safety specifications, serious adverse product event reports, and transition filings.
+C.5.1. Initial portal launch Not later than 120 days after enactment, NTIA shall launch the one-stop portal required by section 17 with sufficient functionality to receive, at minimum, Tier 4 and Tier 3 licensing filings, public product safety labels, confidential manufacturing safety specifications, serious adverse product event reports, transition filings, and Generation Event Logging compliance attestations.
 
 C.5.2. Staged portal functionality NTIA may phase in additional portal features after initial launch, including Tier 2, Tier 1, and Tier 0 submission workflows, public search functionality, reporting links, inspection coordination tools, crosswalk support, Synthetic Media Realism Threshold self-certification submission, Logging Service Provider certification tracking, Verification API registry, and Generation Event Log integrity monitoring dashboards, provided that the core high-hazard functions described in section C.5.1 are available by the deadline stated therein.
 
