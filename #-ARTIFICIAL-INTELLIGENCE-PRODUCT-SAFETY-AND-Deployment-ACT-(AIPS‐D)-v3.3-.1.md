@@ -135,8 +135,6 @@ Serious harm means—
 
 For purposes of this definition, "significant" means harm that is more than de minimis and that a reasonable person would regard as materially affecting the interests, welfare, rights, or safety of the persons or public concerned. The enumeration of categories in this definition does not limit the generality of subparagraph (j). This definition shall be construed consistently with the harm categories addressed in the Prohibited Operational Characteristics Schedule (Annex A) and with the serious physical injury or death standard established in Annex B-1, Section B-1.8.4.
 
-[V3.3 NEW DEFINITION — harmonized with CPSA, FDA adverse event framework, and POCS categories]
-
 Synthetic Media Realism Threshold means the capability standard defined in section 12A(b) at which a Covered System's synthetic media outputs trigger Generation Event Logging obligations.
 
 Tier 0 (De Minimis), Tier 1 (Lower Hazard), Tier 2 (Standard Risk), Tier 3 (Higher Hazard), and Tier 4 (Exceptional Hazard) mean the product hazard classifications established by this Act, Annex B, and Annex B-1.
