@@ -37,6 +37,8 @@ A Provider may not obtain or maintain a manufacturer licensing identifier at a t
 
 (11) The Federal product safety framework established by this Act is designed to be minimally burdensome consistent with its safety objectives. The heaviest obligations are reserved for the highest-hazard products. Lower-hazard and ordinary-use systems shall operate under a light-touch compliance lane. The framework shall be administered so as to preserve space for American innovation, startup growth, academic research, good-faith security research, and legitimate open development.
 
+12) Covered Systems capable of generating synthetic media produce outputs that enter interstate commerce and may cause serious harm through fraud, identity abuse, election interference, sexual exploitation, and erosion of public trust in the authenticity of media. Synthetic media outputs are digital, infinitely reproducible, and routinely stripped of identifying information during distribution. Effective product safety for synthetic media systems requires production documentation comparable to that required of manufacturers of other potentially dangerous products, including per-event generation records and non-removable product identification, to enable detection, attribution, investigation, and remediation of product safety failures involving synthetic media.
+
 SEC. 12A. GENERATION EVENT LOGGING AND CONTENT IDENTIFICATION FOR SYNTHETIC MEDIA SYSTEMS.
 (a) Generation Event Logging Obligation; Product Safety Feature Designation.
 
@@ -411,6 +413,34 @@ The access levels established by this subsection are distinct from the product h
 (4) The Agency and NIST shall provide simplified guidance, model compliance documents, and technical assistance for micro-scale and small-scale Providers, consistent with section 23 and Annex C, Section C.18.4.
 
 (5) Nothing in this subsection reduces the Content Identification Number embedding requirement of subsection (e). Regardless of volume tier, every synthetic media output of a Covered System meeting the Synthetic Media Realism Threshold shall bear a Content Identification Number.
+
+(b) Purposes. The purposes of this Act are—
+
+(1) to establish a Federal product safety framework for Covered Systems;
+
+(2) to classify Covered Systems by product hazard and capability tier;
+
+(3) to require manufacturer licensing, product safety labeling, manufacturing safety specifications, pre-market product safety testing, adverse event reporting, post-market product surveillance, and independent product safety inspection, as applicable;
+
+(4) to give statutory effect to a schedule of known product hazards;
+
+(5) to provide for corrective action, product recall, and enforcement;
+
+(6) to preserve space for academic research, good-faith security research, and proportionate compliance pathways;
+
+(7) to establish a single, nationally uniform Federal standard for AI product safety that displaces conflicting State AI product registration, licensing, labeling, reporting, and output-characteristic requirements, thereby reducing the compliance fragmentation identified in subsection (a)(9) and supplying the uniform Federal policy framework contemplated by section 8 of the Executive Order of December 11, 2025;
+
+(8) to implement the framework in a minimally burdensome manner, ensuring that compliance obligations are scaled to actual product hazard and that lower-hazard systems are subject to a genuinely light-touch compliance lane;
+
+(9) to implement an evolving FORGE-informed safety architecture; and
+
+(10) to require generation event logging and content identification for Covered Systems capable of producing synthetic media, ensuring that synthetic media outputs are traceable from point of generation through distribution, and providing the evidentiary infrastructure necessary to enforce the prohibited operational characteristics established in Annex A for synthetic media.
+
+(c) Constitutional authority statement. This Act is enacted pursuant to the power of Congress to regulate commerce among the several States and with foreign nations.
+
+(d) Product classification declaration. Each Covered System regulated under this Act shall be treated as a product introduced into interstate commerce. Each Provider shall be treated as a manufacturer. Each Deployer making a Public Release shall be treated as a distributor, remanufacturer, or downstream commercial releasor, as applicable.
+
+This Act establishes manufacturing safety standards directed at the operational behavior of the product. It does not regulate, and shall not be construed to regulate, the content of expression, viewpoint, political speech, journalism, academic inquiry, artistic creation, or religious practice, except to the extent that a Covered System's operational behavior constitutes the material enablement of conduct independently prohibited by Federal or State criminal law
 
 ## SEC. 13. PRODUCT HAZARD CLASSIFICATION.
 
