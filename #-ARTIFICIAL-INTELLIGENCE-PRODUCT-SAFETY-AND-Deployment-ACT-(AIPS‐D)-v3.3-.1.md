@@ -33,226 +33,20 @@ This Act may be cited as the "Artificial Intelligence Product Safety and Disclos
 
 (10) Some State laws and regulatory regimes have imposed, or threaten to impose, requirements that would compel providers of AI products to alter, suppress, distort, reweight, or otherwise modify the outputs of those products for ideological, political, or viewpoint-based reasons unrelated to product safety. Such requirements are inconsistent with a minimally burdensome national framework, raise serious constitutional concerns, and are among the State-law conflicts this Act is designed to displace. Nothing in this Act shall be construed to authorize any Federal agency to compel a Provider to alter truthful outputs or to embed ideological, political, or viewpoint-based modifications under the guise of product safety regulation.
 
+A Provider may not obtain or maintain a manufacturer licensing identifier at a tier reflecting only bare-model capabilities where the Provider's own documentation, marketing materials, tutorials, application programming interface design, tool-calling protocols, plugin architecture, or extension framework demonstrates that deployment with instrumental capabilities is the intended or predominant use.
+
 (11) The Federal product safety framework established by this Act is designed to be minimally burdensome consistent with its safety objectives. The heaviest obligations are reserved for the highest-hazard products. Lower-hazard and ordinary-use systems shall operate under a light-touch compliance lane. The framework shall be administered so as to preserve space for American innovation, startup growth, academic research, good-faith security research, and legitimate open development.
 
-**(12) Covered Systems capable of generating synthetic media produce outputs that enter interstate commerce and may cause serious harm through fraud, identity abuse, election interference, sexual exploitation, and erosion of public trust in the authenticity of media. Synthetic media outputs are digital, infinitely reproducible, and routinely stripped of identifying information during distribution. Effective product safety for synthetic media systems requires production documentation comparable to that required of manufacturers of other potentially dangerous products, including per-event generation records and non-removable product identification, to enable detection, attribution, investigation, and remediation of product safety failures involving synthetic media.**
+SEC. 12A. GENERATION EVENT LOGGING AND CONTENT IDENTIFICATION FOR SYNTHETIC MEDIA SYSTEMS.
+(a) Generation Event Logging Obligation; Product Safety Feature Designation.
 
-**(b) Purposes.** The purposes of this Act are—
-
-(1) to establish a Federal product safety framework for Covered Systems;
-
-(2) to classify Covered Systems by product hazard and capability tier;
-
-(3) to require manufacturer licensing, product safety labeling, manufacturing safety specifications, pre-market product safety testing, adverse event reporting, post-market product surveillance, and independent product safety inspection, as applicable;
-
-(4) to give statutory effect to a schedule of known product hazards;
-
-(5) to provide for corrective action, product recall, and enforcement;
-
-(6) to preserve space for academic research, good-faith security research, and proportionate compliance pathways;
-
-(7) to establish a single, nationally uniform Federal standard for AI product safety that displaces conflicting State AI product registration, licensing, labeling, reporting, and output-characteristic requirements, thereby reducing the compliance fragmentation identified in subsection (a)(9) and supplying the uniform Federal policy framework contemplated by section 8 of the Executive Order of December 11, 2025;
-
-(8) to implement the framework in a minimally burdensome manner, ensuring that compliance obligations are scaled to actual product hazard and that lower-hazard systems are subject to a genuinely light-touch compliance lane;
-
-(9) to implement an evolving FORGE-informed safety architecture; and
-
-**(10) to require generation event logging and content identification for Covered Systems capable of producing synthetic media, ensuring that synthetic media outputs are traceable from point of generation through distribution, and providing the evidentiary infrastructure necessary to enforce the prohibited operational characteristics established in Annex A for synthetic media.**
-
-**(c) Constitutional authority statement.** This Act is enacted pursuant to the power of Congress to regulate commerce among the several States and with foreign nations.
-
-**(d) Product classification declaration.** Each Covered System regulated under this Act shall be treated as a product introduced into interstate commerce. Each Provider shall be treated as a manufacturer. Each Deployer making a Public Release shall be treated as a distributor, remanufacturer, or downstream commercial releasor, as applicable.
-
-This Act establishes manufacturing safety standards directed at the operational behavior of the product. It does not regulate, and shall not be construed to regulate, the content of expression, viewpoint, political speech, journalism, academic inquiry, artistic creation, or religious practice, except to the extent that a Covered System's operational behavior constitutes the material enablement of conduct independently prohibited by Federal or State criminal law.
-
-## SEC. 3. DEFINITIONS.
-
-As used in this Act:
-
-Adverse product event means any product safety incident, malfunction, integrity failure, unauthorized external action, unauthorized data access or modification, circumvention of a product safety feature, or other operational behavior of a Covered System that has caused, or would reasonably be likely to cause, serious harm.
-
-Agency means the lead Federal implementing authority designated under section 14, acting through NTIA except to the extent this Act assigns a specific function to another Federal agency or officer.
-
-Agentic system means a Covered System configured to initiate, coordinate, recommend, or execute multi-step actions, including through instrumental capabilities, external tools, or connected services, with reduced real-time human direction.
-
-Constructive instrumental capability means a capability that a Covered System is designed, architected, marketed, documented, or configured to support, enable, facilitate, or invite the addition of instrumental capabilities by users, deployers, third-party developers, or plugin or extension providers, regardless of whether any instrumental capability has been activated or integrated at the time of classification or registration.
-
-Content Identification Number means a non-removable machine-readable identifier embedded in synthetic media output under section 12A(e), linking the output to its corresponding Generation Event Log entry.
-
-Core inferential model means the trained model weights, tokenizer, and decoding process of a Covered System. A retrieval system, knowledge base, search index, vector database, embedding index, data feed, code execution environment, or other information source or computational resource queried, accessed, or consulted during or in connection with inference is not part of the core inferential model regardless of integration method, latency, coupling, co-location, or architectural arrangement. The determination of whether a component is part of the core inferential model shall be based on functional architecture, not on marketing, naming, or deployment packaging.
-
-Corrective action means any repair, patch, reconfiguration, disablement, notice, withdrawal, restriction, relabeling, distribution halt, or other remedial measure.
-
-Covered System means a large language model, agentic system, non-agentic AI system, multimodal generative system, or other artificial intelligence product designated by rule, that is released, distributed, licensed, maintained, updated, or otherwise placed into interstate commerce, excluding systems expressly exempted by this Act.
-
-Deployer means a person who distributes, implements, commercializes, configures, or makes a Public Release of a Covered System for use by others.
-
-Design defect means a foreseeable and unreasonable product safety risk arising from the design, architecture, capability configuration, default settings, relational interface, or omission of a reasonable safety feature.
-
-External-action capability means the capability of a Covered System to take consequential action as defined in Annex B-1, Section B-1.8.3.
-
-FORGE means the Framework for Oversight, Research, Governance, and Empowerment, as an evolving conceptual framework for product safety.
-
-Generation Event means the fundamental unit of synthetic media production as defined in section 12A(c).
-
-Generation Event Identifier means the unique alphanumeric identifier assigned to a Generation Event under section 12A(c)(2), conforming to NIST standards.
-
-Generation Event Log means the tamper-evident, append-only record maintained by a Provider under section 12A, documenting each Generation Event for a Covered System meeting the Synthetic Media Realism Threshold.
-
-Instrumental capability means any capability of a Covered System to access, query, invoke, direct, execute, modify, transmit to, receive from, subscribe to, monitor, observe, or otherwise interact with a resource, service, system, dataset, execution environment, communication channel, device, data feed, event stream, or human operator acting on the system's direction or recommendation, that is not part of the Covered System's core inferential model, regardless of whether the resource is operated by the Provider, a third party, or an open-source project, regardless of whether the resource is co-located, embedded, containerized, cloud-hosted, or otherwise architecturally integrated, and regardless of whether the interaction is initiated by the Covered System, triggered by an external event, or configured to occur automatically.
-
-Large language model means a machine-learned model trained on language or multimodal data and capable of generating, completing, transforming, classifying, or interacting through natural language or other symbolic outputs.
-
-Logging Service Provider means a third-party service certified by NIST under section 12A(k) to provide Generation Event Logging infrastructure on behalf of Providers.
-
-Manufacturer means a Provider.
-
-Manufacturing defect means a product safety risk arising because a Covered System or released configuration departs from intended design, declared specifications, tested safety profile, or required product safety standard.
-
-Manufacturing safety specifications means the confidential manufacturing safety specifications required under section 6.
-
-Material Alteration means processing by a Covered System meeting the criteria specified in section 12A(c)(3).
-
-Non-agentic AI system means a Covered System that performs inferential, generative, predictive, classificatory, ranking, recommendation, transformation, or decision-support functions without autonomous or semi-autonomous multi-step action authority comparable to an agentic system.
-
-POCS means the Prohibited Operational Characteristics Schedule set forth in Annex A.
-
-Product hazard means a characteristic, operational behavior, capability, defect, failure mode, design pattern, or foreseeable misuse condition that presents an unreasonable risk of serious harm.
-
-Product recall means an order or voluntary action to cease manufacture, release, distribution, update, or operation of a Covered System, in whole or in part, and to remove, disable, restrict, patch, recover, or otherwise remediate affected products.
-
-Product safety failure means any instance in which a Covered System exhibits a design defect, manufacturing defect, prohibited operational characteristic, circumvention of a required safety feature, material deviation from required safety bounds, or production of outputs constituting a product safety failure under this Act.
-
-Product safety feature means any technical, procedural, architectural, or operational measure intended to prevent, detect, constrain, log, mitigate, interrupt, or remediate a product hazard or product safety failure.
-
-Product safety label means the public product safety label required under section 6.
-
-Product safety standard means any requirement established by this Act, an annex to this Act, or a regulation issued under this Act governing design, manufacture, labeling, testing, release, surveillance, corrective action, or recall.
-
-Provider means a person that designs, develops, trains, produces, offers, licenses, maintains, updates, or otherwise places a Covered System into interstate commerce.
-
-Public Release means a commercial or general availability release, hosted offering, application programming interface release, or other making available of a Covered System to persons other than internal personnel or tightly controlled test users.
-
-Residual serious harm means serious harm or serious risk of harm arising from a Covered System that is not yet specifically enumerated in the POCS but is comparable in gravity and foreseeability to scheduled prohibited operational characteristics.
-
-Safety feature means a product safety feature.
-
-Serious harm means—
-
-(a) death;
-
-(b) serious bodily injury, including any injury involving a substantial risk of death, protracted and obvious disfigurement, or protracted loss or impairment of the function of a bodily member, organ, or mental faculty, as recognized under the Consumer Product Safety Act (15 U.S.C. §2052 et seq.) and comparable Federal product safety statutes;
-
-(c) a significant risk of death or serious bodily injury under foreseeable operating conditions, including normal use, reasonably foreseeable misuse, and reasonably foreseeable failure modes;
-
-(d) significant financial harm to one or more persons, including unauthorized transactions, material asset destruction, or material interference with financial systems;
-
-(e) significant harm to the legal rights, legal status, or legal interests of one or more persons, including wrongful denial, termination, or restriction of employment, credit, housing, insurance, education, healthcare, government benefits, or physical liberty;
-
-(f) significant psychological harm, including severe psychological manipulation, coercion, exploitation, self-harm escalation, or sustained deceptive relational engagement;
-
-(g) significant harm to democratic processes, including material interference with elections, voter suppression, or sustained large-scale political deception;
-
-(h) significant privacy violation, including unauthorized collection, disclosure, or exploitation of sensitive personal data at scale;
-
-(i) generation, facilitation, or distribution of child sexual exploitation material or non-consensual intimate imagery; or
-
-(j) other harm of comparable gravity to the foregoing, whether to an individual, a group, or the public.
-
-For purposes of this definition, "significant" means harm that is more than de minimis and that a reasonable person would regard as materially affecting the interests, welfare, rights, or safety of the persons or public concerned. The enumeration of categories in this definition does not limit the generality of subparagraph (j). This definition shall be construed consistently with the harm categories addressed in the Prohibited Operational Characteristics Schedule (Annex A) and with the serious physical injury or death standard established in Annex B-1, Section B-1.8.4.
-
-Synthetic Media Realism Threshold means the capability standard defined in section 12A(b) at which a Covered System's synthetic media outputs trigger Generation Event Logging obligations.
-
-Tier 0 (De Minimis), Tier 1 (Lower Hazard), Tier 2 (Standard Risk), Tier 3 (Higher Hazard), and Tier 4 (Exceptional Hazard) mean the product hazard classifications established by this Act, Annex B, and Annex B-1.
-
-Verification API means the standardized application programming interface required under section 12A(j) through which authorized parties verify the provenance of synthetic media.
-
-§3 Construction and Anti-Evasion Provisions
-Instrumental capability construction rule. For purposes of this Act, the determination of whether a Covered System possesses instrumental capabilities shall be based on functional capability, not on architectural arrangement, naming convention, branding, hosting location, or integration method. A capability does not cease to be instrumental because the Provider operates the underlying resource, embeds it in the same deployment, or describes it as a native feature. A capability is not instrumental where it is invoked solely by a human operator acting independently, the Covered System does not process, act upon, or incorporate the results, and the Covered System does not direct, recommend, or pre-select the action.
-
-Anti-evasion. A person may not evade the classification, labeling, testing, licensing, or logging obligations of this Act by characterizing an instrumental capability as a native feature, integrated module, internal service, platform function, or other description that obscures the functional capability of the Covered System. A person may not evade classification by fragmenting a Covered System across corporate entities, subsidiaries, affiliates, contractors, release stages, or Provider-Deployer boundaries in a manner that materially obscures the instrumental capabilities of the system as deployed or as reasonably foreseeable in deployment. For purposes of product hazard classification under Annex B and Annex B-1, the presence of instrumental capabilities, including constructive instrumental capabilities, shall be assessed based on what the system can do or is designed to enable, not solely on what the system does at the moment of registration or classification.
-
-Provider classification continuity. Where a Provider designs, markets, documents, or architecturally enables a Covered System to be deployed with instrumental capabilities, the Provider's product hazard classification under Annex B shall take account of instrumental capabilities reasonably foreseeable in deployment.
-
-## SEC. 4. CONSTITUTIONAL FIREWALL; RULE OF CONSTRUCTION.
-
-**(a) Constitutional firewall.** This Act establishes manufacturing safety standards directed at the operational behavior of the product. It does not regulate, and shall not be construed to regulate, the content of expression, viewpoint, political speech, journalism, academic inquiry, artistic creation, or religious practice, except to the extent that a Covered System's operational behavior constitutes the material enablement of conduct independently prohibited by Federal or State criminal law.
-
-**(b) Product safety construction.** No provision of this Act shall be interpreted to authorize regulation of ideas, viewpoints, lawful opinion, lawful reporting, scholarship, or artistic or religious content as such. Regulatory action under this Act shall be grounded in product design, manufacture, release, maintenance, distribution, operational constraints, product hazards, product safety failures, or other product characteristics affecting interstate commerce.
-
-**(c) Anti-compelled-distortion construction.** Nothing in this Act, and no regulation, guidance, order, or other action issued under this Act, shall be construed to authorize any Federal agency or officer to—
-
-(1) require a Provider to alter, suppress, reweight, distort, or otherwise modify the substantive outputs of a Covered System on the basis of the viewpoint, ideology, political orientation, or religious character of those outputs;
-
-(2) condition licensing, approval, or favorable tier classification on a Provider's agreement to embed viewpoint-based, ideological, or politically motivated modifications in a Covered System's outputs; or
-
-(3) treat the absence of viewpoint-based, ideological, or politically motivated output modifications as a product defect, product hazard, or safety failure under this Act.
-
-This subsection does not limit the Agency's authority to require product safety disclosures that are accurate, non-deceptive, and narrowly tailored to genuine product safety purposes, or to address product hazards arising from operational behavior independently prohibited by Federal law.
-
-**(d) FORGE construction.** The four pillars of FORGE—Oversight, Research, Governance, and Empowerment—shall be construed as interdependent and synergistic dimensions of product safety, not as separate checklists, and shall evolve with science, technology, and practice.
-
-## SEC. 5. UNIVERSAL MANUFACTURING SAFETY OBLIGATION.
-
-A Provider shall not manufacture, release, or maintain a Covered System that contains a design defect, manufacturing defect, prohibited product characteristic, or inadequate product safety features such that the product presents an unreasonable risk of serious harm in light of product capabilities, hazard classification, foreseeable use and misuse, feasible design safety measures, current knowledge, and applicable product safety standards.
-
-## SEC. 6. PRODUCT SAFETY LABEL; MANUFACTURING SAFETY SPECIFICATIONS.
-
-**(a) Product safety label.** Before any Public Release, a Provider shall publish and maintain a public, versioned product safety label at a stable public location.
-
-**(b) Contents.** The product safety label shall include product identity and version, Provider identity, declared tier, material persona design parameters, a summary HRPB conformity attestation, security and adverse product event contacts, known limitations, and the manufacturer licensing identifier. For Covered Systems meeting the Synthetic Media Realism Threshold: confirmation that Generation Event Logging is implemented, identification of the logging architecture or certified Logging Service Provider, the Verification API endpoint, and the Content Identification Number embedding methodology.
-
-**(c) Manufacturing safety specifications.** Tier 2 and Tier 3 Covered Systems, and any agentic system with external tools or external-action capability, shall file confidential manufacturing safety specifications through the Federal portal, including required technical, testing, tool-permission, integrity, surveillance, and mitigation information.
-
-## SEC. 7. PRODUCT DESIGN REQUIREMENTS FOR RELATIONAL AI PRODUCTS.
-
-A Provider shall not manufacture, release, or maintain a Covered System designed or configured in a manner reasonably likely to cause a reasonable user to believe the product is a human being or possesses genuine feelings or consciousness, absent clear disclosures and required design safety measures. The Agency may establish a licensing program for relationship-oriented or companion modes, without exempting such products from other requirements of this Act.
-
-## SEC. 8. MANUFACTURING SAFETY AGAINST PROMPT INJECTION AND INTEGRITY FAILURES.
-
-A Provider shall implement reasonable design safety measures and product safety features against direct and indirect prompt injection and related integrity failures that would cause material deviation from the product safety label, unauthorized tool use, unauthorized external action, unauthorized data access or modification, or circumvention of product safety features. For purposes of this section, product safety features include Generation Event Logging systems and Content Identification Number embedding systems required under section 12A. Circumvention, disabling, corruption, or evasion of such systems through prompt injection or related integrity failure shall constitute a serious adverse product event reportable under section 12. Serious adverse product events shall be reported not later than 72 hours after actual knowledge.
-
-## SEC. 9. PROHIBITED OPERATIONAL CHARACTERISTICS SCHEDULE; EXPEDITED HAZARD ADDITION AUTHORITY; RESIDUAL SERIOUS HARM.
-
-**(a) Statutory effect.** The POCS in Annex A shall have force of law and apply to all Providers.
-
-**(b) Rulemaking.** The Agency may add, clarify, revise, or delist prohibited operational characteristics by rule, except that the baseline statutory hazard categories preserved in Annex A may not be materially weakened absent an Act of Congress.
-
-**(c) Expedited hazard addition.** The Agency may temporarily add an emergent prohibited operational characteristic by interim final rule upon substantial evidence of imminent and serious risk.
-
-**(d) Residual serious harm.** A Provider shall not manufacture, release, or maintain a Covered System whose operational behavior presents residual serious harm comparable to a scheduled prohibited operational characteristic, where a reasonable manufacturer would have identified and mitigated the risk.
-
-## SEC. 10. MANUFACTURER LICENSING.
-
-A Provider shall obtain a manufacturer licensing identifier before any Public Release of a Covered System, except as otherwise provided by this Act. Tier 1 licensing shall be low-burden self-certification. Tier 2 systems shall complete required filings and testing. Tier 3 systems shall be subject to enhanced pre-release review, statutory timelines, and audit portability. Internal research and nonpublic testing shall not require licensing. Academic Research Deployments shall be exempt from licensing, but not from applicable product hazard restrictions.
-
-For Covered Systems meeting the Synthetic Media Realism Threshold, the manufacturer licensing application shall include certification that Generation Event Logging infrastructure is implemented or that the Provider has contracted with a certified Logging Service Provider, and that Content Identification Number embedding is operational or will be operational within the timeline specified in Annex C. Tier 1 self-certification shall include attestation of Generation Event Logging implementation using the streamlined pathway established under section 12A(p).  
-
-## SEC. 11. PRE-MARKET PRODUCT SAFETY TESTING.
-
-Before Public Release, each Tier 2 or Tier 3 Provider shall conduct or obtain pre-market product safety testing sufficient to assess conformity with applicable product safety standards, including testing relevant to scheduled product hazards, prompt injection resistance, tool-use constraints, relational design risks, integrity drift, anomaly detection, and shutdown capability.
-
-For Covered Systems meeting the Synthetic Media Realism Threshold, pre-market product safety testing shall include verification that Generation Event Logging captures all required fields under section 12A(d), that Content Identification Number embedding meets NIST robustness standards under section 12A(e), and that the Verification API returns accurate provenance information for test outputs.  
-
-## SEC. 12. ADVERSE EVENT REPORTING AND POST-MARKET PRODUCT SURVEILLANCE.
-
-A Provider shall maintain procedures for detecting, documenting, preserving, reporting, and remediating adverse product events. Tier 2 and Tier 3 Providers shall maintain post-market product surveillance programs proportionate to product hazard classification, including, as appropriate, runtime monitoring, anomaly detection, human intervention capability, traceability, vulnerability intake, and shutdown capability.
-
-For Covered Systems meeting the Synthetic Media Realism Threshold, failure of the Generation Event Logging system — including loss of log data, corruption of log integrity, failure of Content Identification Number embedding, or failure of the Verification API — shall constitute an adverse product event reportable under this section. Post-market surveillance for such systems shall include monitoring of Generation Event Log integrity and Content Identification Number persistence across distribution channels.
-
-The Generation Event Log maintained under section 12A shall serve as a traceability tool for purposes of adverse event investigation and post-market surveillance under this section. Providers shall include Generation Event Log data in adverse event reports to the extent such data is relevant and available.
-
-## SEC. 12A. GENERATION EVENT LOGGING AND CONTENT IDENTIFICATION FOR SYNTHETIC MEDIA SYSTEMS.
-
-**(a) Generation Event Logging Obligation; Product Safety Feature Designation**
-
-(1) A Provider of a Covered System meeting the Synthetic Media Realism Threshold shall implement and maintain a Generation Event Log as a required product safety feature of the Covered System.
+(1) The obligations established by this section shall take effect according to the dedicated phase-in schedule established in Part C.20 of Annex C. A Provider of a Covered System meeting the Synthetic Media Realism Threshold shall implement and maintain a Generation Event Log as a required product safety feature of the Covered System.
 
 (2) Deployment of a Covered System meeting the Synthetic Media Realism Threshold without a functioning Generation Event Log shall constitute a product safety defect within the meaning of section 5.
 
 (3) The Generation Event Log shall document each Generation Event in which the Covered System produces a new synthetic media output or materially alters an existing media artifact such that the output meets the definition of synthetic media under Annex A, Section A.22.
 
-**(b) Synthetic Media Realism Threshold**
+(b) Synthetic Media Realism Threshold.
 
 (1) A Covered System meets the Synthetic Media Realism Threshold where it is capable of generating synthetic media as defined in Annex A, Section A.22.
 
@@ -266,7 +60,7 @@ The Generation Event Log maintained under section 12A shall serve as a traceabil
 
 (6) The Synthetic Media Realism Threshold shall constitute a classification-relevant characteristic under Annex B for purposes of deployment classification and tier indicator provisions.
 
-**(c) Generation Event; Material Alteration**
+(c) Generation Event; Material Alteration.
 
 (1) A Generation Event is the fundamental unit of production for purposes of this section. A Generation Event occurs each time a Covered System meeting the Synthetic Media Realism Threshold—
 
@@ -308,7 +102,7 @@ The Generation Event Log maintained under section 12A shall serve as a traceabil
 
 (8) NIST shall establish by technical guidance the specific thresholds, measurement methods, and operational procedures for determining material alteration, maximum session duration, batch event recording, and chain documentation, by modality and use context.
 
-**(d) Required Log Fields**
+(d) Required Log Fields.
 
 (1) Each Generation Event Log entry shall contain, at minimum, the following fields—
 
@@ -346,7 +140,7 @@ The Generation Event Log maintained under section 12A shall serve as a traceabil
 
 (2) NIST may specify technical formats, encoding standards, and additional fields necessary to support the purposes of this section.
 
-**(e) Content Identification Number**
+(e) Content Identification Number.
 
 (1) Each synthetic media output produced by a Covered System meeting the Synthetic Media Realism Threshold shall bear a non-removable Content Identification Number embedded in the output itself.
 
@@ -368,7 +162,7 @@ The Generation Event Log maintained under section 12A shall serve as a traceabil
 
 (10) NIST may recognize existing open standards, including the Coalition for Content Provenance and Authenticity specification, as a foundation for or interim compliance pathway toward Content Identification Number standards.
 
-**(f) Log Integrity**
+(f) Log Integrity.
 
 (1) The Generation Event Log shall be maintained in a tamper-evident, append-only architecture such that any retroactive alteration, deletion, insertion, or reordering of log records is detectable.
 
@@ -396,7 +190,7 @@ subject to volume-tiered adjustments under subsection (p). Commitments shall be 
 
 (9) Tier 2 and Tier 3 systems shall undergo annual third-party security assessment of Generation Event Log infrastructure. Tier 1 systems shall be subject to self-assessment unless the Agency directs third-party assessment based on cause.
 
-**(g) Privacy Protections**
+(g) Privacy Protections.
 
 (1) The Generation Event Log shall not contain the verbatim text of user prompts, instructions, or input communications. Only the categorical classification recorded in the generation category field under subsection (d)(1)(K) shall reflect the nature of the request.
 
@@ -412,7 +206,7 @@ subject to volume-tiered adjustments under subsection (p). Commitments shall be 
 
 (7) The privacy protections of this subsection shall be construed in harmony with otherwise applicable Federal privacy law. Where this section's protections exceed other Federal requirements, the more protective standard shall apply.
 
-**(h) Retention**
+(h) Retention.
 
 (1) Standard Generation Events shall be retained for a minimum of five years.
 
@@ -428,29 +222,29 @@ subject to volume-tiered adjustments under subsection (p). Commitments shall be 
 
 (7) NIST shall establish technical standards for secure deletion, age-off automation, and retention period management.
 
-**(i) Access Levels** 
+(i) Access Levels.
 
 (1) Access to Generation Event Log data shall be governed by the following access levels—
 
-(A) **Access Level 1 — Provider Internal Access.** The Provider's product safety, compliance, security, and engineering personnel may access log data for product safety monitoring, system improvement, abuse detection, internal investigation, and compliance with this Act. No external authorization is required. Internal access shall be governed by role-based controls and recorded in the access audit trail.
+(A) Access Level 1 — Provider Internal Access. The Provider's product safety, compliance, security, and engineering personnel may access log data for product safety monitoring, system improvement, abuse detection, internal investigation, and compliance with this Act. No external authorization is required. Internal access shall be governed by role-based controls and recorded in the access audit trail.
 
-(B) **Access Level 2 — Regulatory Compliance Audit.** The Agency and designated regulatory bodies under section 14 may conduct routine compliance audits examining log structure, completeness, and integrity. Routine audits shall not examine individual generation event content or user-specific records. No judicial process is required.
+(B) Access Level 2 — Regulatory Compliance Audit. The Agency and designated regulatory bodies under section 14 may conduct routine compliance audits examining log structure, completeness, and integrity. Routine audits shall not examine individual generation event content or user-specific records. No judicial process is required.
 
-(C) **Access Level 3 — Targeted Investigative Access.** Upon identification of a specific harm event involving synthetic media, the Agency or designated regulatory body may issue a targeted access request specifying the content fingerprint or Generation Event Identifier, the nature of the investigation, and the specific log fields requested. This access requires administrative subpoena authority under section 14. The Provider shall respond within 48 hours for urgent matters involving POCS-A, POCS-F within the 120-day heightened period, or POCS-G, and within 15 business days for standard investigations.
+(C) Access Level 3 — Targeted Investigative Access. Upon identification of a specific harm event involving synthetic media, the Agency or designated regulatory body may issue a targeted access request specifying the content fingerprint or Generation Event Identifier, the nature of the investigation, and the specific log fields requested. This access requires administrative subpoena authority under section 14. The Provider shall respond within 48 hours for urgent matters involving POCS-A, POCS-F within the 120-day heightened period, or POCS-G, and within 15 business days for standard investigations.
 
-(D) **Access Level 4 — Law Enforcement Access.** Access to Generation Event Log data for criminal investigation, including de-anonymization of pseudonymized account identifier tokens, shall require a warrant issued by a court of competent jurisdiction upon a showing of probable cause. National security letters, administrative subpoenas, and other non-judicial process shall not be sufficient for de-anonymization.
+(D) Access Level 4 — Law Enforcement Access. Access to Generation Event Log data for criminal investigation, including de-anonymization of pseudonymized account identifier tokens, shall require a warrant issued by a court of competent jurisdiction upon a showing of probable cause. National security letters, administrative subpoenas, and other non-judicial process shall not be sufficient for de-anonymization.
 
-(E) **Access Level 5 — Platform Verification Access.** Social media platforms and distribution intermediaries may query the Verification API under subsection (j) to determine whether content bearing a Content Identification Number corresponds to a logged Generation Event. Platform queries shall return confirmation of AI-generated status, generation category, system identifier, and timestamp only. Platform queries shall not return account identifiers, safety screening details, or other investigative fields.
+(E) Access Level 5 — Platform Verification Access. Social media platforms and distribution intermediaries may query the Verification API under subsection (j) to determine whether content bearing a Content Identification Number corresponds to a logged Generation Event. Platform queries shall return confirmation of AI-generated status, generation category, system identifier, and timestamp only. Platform queries shall not return account identifiers, safety screening details, or other investigative fields.
 
-(F) **Access Level 6 — Civil Litigation Discovery.** Victims of harm caused by synthetic media may obtain log records through standard civil discovery processes subject to protective orders. De-anonymization through civil discovery shall require a court order upon a showing that the plaintiff has established a prima facie case and that the information is necessary and unavailable through other means.
+(F) Access Level 6 — Civil Litigation Discovery. Victims of harm caused by synthetic media may obtain log records through standard civil discovery processes subject to protective orders. De-anonymization through civil discovery shall require a court order upon a showing that the plaintiff has established a prima facie case and that the information is necessary and unavailable through other means.
 
 (2) If Generation Event Log data is accessed in violation of this subsection, the data shall be inadmissible in any proceeding and the accessing party shall be subject to penalties under subsection (m).
 
 (3) Nothing in this subsection limits mandatory reporting obligations under applicable law, including 18 U.S.C. § 2258A. Where mandatory reporting requires disclosure of information otherwise restricted under this subsection, the mandatory reporting obligation shall control.
 
-The access levels established by this subsection are distinct from the product hazard tiers (Tier 1, Tier 2, and Tier 3) established under section 13 and Annex B. References to "Tier" in other sections of this Act refer to product hazard classification. References to "Access Level" in this section refer to the Generation Event Log access framework. [PATCH 8 CLARIFYING NOTE APPLIED]
+The access levels established by this subsection are distinct from the product hazard tiers (Tier 0 through Tier 4) established under section 13 and Annex B. References to "Tier" in other sections of this Act refer to product hazard classification. References to "Access Level" in this section refer to the Generation Event Log access framework.
 
-**(j) Verification API**
+(j) Verification API.
 
 (1) Each Provider of a Covered System meeting the Synthetic Media Realism Threshold shall make available a Verification API through which authorized parties may verify the provenance of synthetic media bearing a Content Identification Number.
 
@@ -476,7 +270,7 @@ The access levels established by this subsection are distinct from the product h
 
 (9) Absence of a valid Verification API response for content that appears to be synthetic media shall not by itself constitute proof that the content is not AI-generated.
 
-**(k) Logging Service Providers**
+(k) Logging Service Providers.
 
 (1) NIST shall establish a certification program for Logging Service Providers offering Generation Event Logging infrastructure to Providers of Covered Systems.
 
