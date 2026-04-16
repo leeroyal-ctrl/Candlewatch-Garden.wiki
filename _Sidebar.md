@@ -81,6 +81,7 @@ Annex C: Establishes the Act’s implementation schedule, including phase-in tim
 *   [4-12-26 Next prompt workflow ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%9012%E2%80%90-next-prompt-patch-list)
 *   [AIPS-D Act Purpose & Summary v4.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%9011%E2%80%9026-Engineered-Prompt-for-Next-AIPS%E2%80%90D-steps)
 *   [4-14-26 workflow ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Next-workflow-4%E2%80%9014%E2%80%9026)
+*   [Big AI Regulator Positions](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/BIG-AI-&-Government-Demand-resource-list-by-Company)
 
 
 ##  AIPS-D Other Documents
