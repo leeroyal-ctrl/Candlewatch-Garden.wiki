@@ -339,15 +339,19 @@ C.19. Severability and Effective Date C.19.1. Severability If any provision, dea
 
 C.19.2. Effective date This Annex takes effect as provided in section 25.
 
-§12A Generation Event Logging Phase-In Schedule C.20. Generation Event Logging Phase-In Under Section 12A C.20.1. Purpose and scope This Part establishes the dedicated staggered phase-in schedule for Generation Event Logging obligations under section 12A of this Act. The phase-in sequences logging implementation to follow the publication of NIST technical standards and the establishment of Logging Service Provider certification infrastructure, with the highest-hazard systems subject to the earliest compliance deadlines and lower-hazard systems subject to extended timelines and streamlined pathways. This Part governs the timing of all §12A obligations, including Generation Event Log creation and maintenance, Content Identification Number embedding, Verification API operation, Logging Service Provider certification, volume tier obligations, integrity commitment assessments, retention obligations, and related compliance functions.
+§12A Generation Event Logging Phase-In Schedule C.20. Generation Event Logging Phase-In Under Section 12A 
+
+C.20.1. Purpose and scope This Part establishes the dedicated staggered phase-in schedule for Generation Event Logging obligations under section 12A of this Act. The phase-in sequences logging implementation to follow the publication of NIST technical standards and the establishment of Logging Service Provider certification infrastructure, with the highest-hazard systems subject to the earliest compliance deadlines and lower-hazard systems subject to extended timelines and streamlined pathways. This Part governs the timing of all §12A obligations, including Generation Event Log creation and maintenance, Content Identification Number embedding, Verification API operation, Logging Service Provider certification, volume tier obligations, integrity commitment assessments, retention obligations, and related compliance functions.
 
 C.20.2. Relationship to other Parts The phase-in dates in this Part are specific to Generation Event Logging obligations under section 12A and operate independently of the general tier-based phase-in dates established in Parts C.6 through C.9 for licensing, labeling, testing, and surveillance. Where both a general phase-in date and a §12A-specific date apply to a Provider, the Provider shall comply with each by the applicable date. Nothing in this Part delays immediate obligations under Part C.3 or emergency measures under Part C.16.
 
-C.20.3. Dependency on NIST technical standards The compliance dates in this Part are sequenced to follow the NIST technical standards milestones established in section C.4.5. Where a specific §12A obligation depends on a NIST standard that has not been published by the date specified in section C.4.5, the compliance date for that obligation shall be extended day-for-day by the period of NIST delay, subject to the funding contingency provision in section C.4.6 and the overall cap of 60 additional days. The Agency shall publish notice of any such extension within 10 days of the NIST delay determination.
+C.20.3. Dependency on NIST technical standards The compliance dates in this Part are sequenced to follow the NIST technical standards milestones established in section C.4.5. Where a specific §12A obligation depends on a NIST standard that has not been published by the date specified in section C.4.5, the compliance date for that obligation shall be extended day-for-day by the period of NIST delay, subject to the funding contingency provision in section C.4.6 and the overall cap of 60 additional days. The 60-day cap is a single aggregate cap applicable to all §12A obligations under this Part; it shall not be applied separately to each obligation or construed as cumulative across multiple delayed standards. The Agency shall publish notice of any such extension within 10 days of the NIST delay determination.
 
 C.20.4. Construction This Part shall be construed consistently with section 4, including the anti-compelled-distortion clause. Generation Event Logging obligations are production documentation and product traceability requirements. Nothing in this Part authorizes the Agency to regulate, suppress, or compel modification of the substantive content of synthetic media outputs. This Part shall be administered in a minimally burdensome and hazard-prioritized manner consistent with section C.1.4.
 
-Subpart A — NIST and Infrastructure Milestones C.20.5. NIST technical standards publication Not later than 90 days after enactment, NIST shall publish initial technical standards for the eleven categories identified in section 12A(n)(1) as specified in section C.4.5. The standards necessary for Tier 4 and Tier 3 compliance — including Generation Event Log format, Generation Event Identifier standards, Content Identification Number robustness standards, and Verification API specification — shall be prioritized for publication within the first 60 days.
+Subpart A — NIST and Infrastructure Milestones 
+
+C.20.5. NIST technical standards publication Not later than 90 days after enactment, NIST shall publish initial technical standards for the eleven categories identified in section 12A(n)(1) as specified in section C.4.5. The standards necessary for Tier 4 and Tier 3 compliance — including Generation Event Log format, Generation Event Identifier standards, Content Identification Number robustness standards, and Verification API specification — shall be prioritized for publication within the first 60 days.
 
 C.20.6. Logging Service Provider certification
 
@@ -361,13 +365,13 @@ C.20.6. Logging Service Provider certification
 
 (e) The dangling reference in section 12A(k)(5) to certification standards shall be understood to refer to the standards published under this subsection.
 
-(e) The dangling reference in section 12A(k)(5) to certification standards shall be understood to refer to the standards published under this subsection.
-
 C.20.7. C2PA recognition determination Not later than 150 days after enactment, NIST shall publish a determination regarding the recognition, compatibility, or adoption of the Coalition for Content Provenance and Authenticity (C2PA) standard or successor standards for purposes of Content Identification Number embedding and Verification API interoperability under section 12A. The determination shall address whether and to what extent compliance with C2PA or a successor standard satisfies or partially satisfies the requirements of section 12A(e) and section 12A(j). Providers that implement C2PA-compliant provenance systems prior to the determination may receive credit toward compliance to the extent the determination confirms compatibility.
 
 C.20.8. Open-source reference implementation The NIST open-source reference implementation published under section C.4.8 (not later than 150 days after enactment) shall be designed to support compliance by small and midsize Providers, open-source developers, and Tier 0 and Tier 1 Providers using the streamlined pathway under section 12A(p). NIST shall maintain and update the reference implementation as standards evolve.
 
-C.20.9. Verification API infrastructure (a) Not later than 180 days after enactment, the Verification API registry and endpoint publication function shall be operational through the one-stop portal under section C.5.3(d).
+C.20.9. Verification API infrastructure 
+
+(a) Not later than 180 days after enactment, the Verification API registry and endpoint publication function shall be operational through the one-stop portal under section C.5.3(d).
 
 (b) Not later than 210 days after enactment, the Agency shall publish interoperability requirements ensuring that Verification APIs operated by different Providers and Logging Service Providers can be queried through a unified or federated interface.
 
@@ -389,9 +393,27 @@ Subpart B — Tier-Specific Logging Compliance Dates C.20.10. Tier 4 and Tier 3 
 
 For Tier 4 systems, the logging compliance obligation includes logging of outputs generated through self-modification, collective interaction, or autonomous operation to the extent technically feasible and consistent with NIST standards.
 
+C.20.10. Tier 4 and Tier 3 logging compliance date Beginning 210 days after enactment, each Provider of a Tier 4 or Tier 3 Covered System meeting the Synthetic Media Realism Threshold shall:
+
+(a) maintain a Generation Event Log compliant with section 12A and applicable NIST standards;
+
+(b) assign a Generation Event Identifier to each Generation Event as required by section 12A(c)(2);
+
+(c) embed a Content Identification Number in each synthetic media output as required by section 12A(e);
+
+(d) operate or contract for a Verification API through which authorized parties may verify the provenance of synthetic media outputs as required by section 12A(j);
+
+(e) (e) comply with the retention obligations applicable to the Provider's volume tier as specified in section 12A; and
+
+(f) file a Generation Event Logging compliance attestation through the one-stop portal.
+
+For Tier 4 systems, the logging compliance obligation includes logging of outputs generated through self-modification, collective interaction, or autonomous operation to the extent technically feasible and consistent with NIST standards.
+
+
+
 C.20.11. Tier 2 logging compliance date Beginning 300 days after enactment, each Provider of a Tier 2 Covered System meeting the Synthetic Media Realism Threshold shall comply with the obligations specified in section C.20.10(a) through (f).
 
-.20.12. Tier 1 logging compliance date Beginning 390 days after enactment, each Provider of a Tier 1 Covered System meeting the Synthetic Media Realism Threshold shall comply with Generation Event Logging obligations using the streamlined pathway established under section 12A(p). The streamlined pathway shall include at minimum:
+C.20.12. Tier 1 logging compliance date Beginning 390 days after enactment, each Provider of a Tier 1 Covered System meeting the Synthetic Media Realism Threshold shall comply with Generation Event Logging obligations using the streamlined pathway established under section 12A(p). The streamlined pathway shall include at minimum:
 
 (a) Generation Event Log maintenance (which may be satisfied through a certified Logging Service Provider or the NIST open-source reference implementation);
 
@@ -411,7 +433,9 @@ C.20.14. Existing systems — logging transition For a Covered System already in
 
 Providers of existing systems are encouraged to begin voluntary Generation Event Logging implementation in advance of the applicable compliance date. Voluntary logging data generated during the pre-compliance period shall receive the confidentiality protections established in section C.18.5.
 
-Subpart C — Volume Tier Implementation C.20.15. Volume tier definitions effective date Not later than 90 days after enactment, NIST shall publish volume tier threshold definitions and measurement methodology as part of the technical standards milestone in section C.4.5(f). The Agency shall publish initial volume tier classification guidance not later than 120 days after enactment.
+Subpart C — Volume Tier Implementation 
+
+C.20.15. Volume tier definitions effective date Not later than 90 days after enactment, NIST shall publish volume tier threshold definitions and measurement methodology as part of the technical standards milestone in section C.4.5(f). The Agency shall publish initial volume tier classification guidance not later than 120 days after enactment.
 
 C.20.16. Volume tier compliance schedule (a) Beginning on the date a Provider's tier-specific logging obligations take effect under sections C.20.10 through C.20.13, the Provider shall classify its Generation Event Logging operations into the applicable volume tier based on NIST-published thresholds and measurement methodology.
 
