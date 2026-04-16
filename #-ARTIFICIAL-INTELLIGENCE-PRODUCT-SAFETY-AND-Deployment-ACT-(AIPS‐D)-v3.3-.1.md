@@ -67,73 +67,112 @@ This Act establishes manufacturing safety standards directed at the operational 
 
 ## SEC. 3. DEFINITIONS.
 
-In this Act:
+As used in this Act:
 
-**Adverse product event** means any product safety incident, malfunction, integrity failure, unauthorized external action, unauthorized data access or modification, circumvention of a product safety feature, or other operational behavior of a Covered System that has caused, or would reasonably be likely to cause, serious harm.
+Adverse product event means any product safety incident, malfunction, integrity failure, unauthorized external action, unauthorized data access or modification, circumvention of a product safety feature, or other operational behavior of a Covered System that has caused, or would reasonably be likely to cause, serious harm.
 
-**Agency** means the lead Federal implementing authority designated under section 14, acting through NTIA except to the extent this Act assigns a specific function to another Federal agency or officer.
+Agency means the lead Federal implementing authority designated under section 14, acting through NTIA except to the extent this Act assigns a specific function to another Federal agency or officer.
 
-**Agentic system** means a Covered System configured to initiate, coordinate, recommend, or execute multi-step actions, including through external tools or connected services, with reduced real-time human direction.
+Agentic system means a Covered System configured to initiate, coordinate, recommend, or execute multi-step actions, including through instrumental capabilities, external tools, or connected services, with reduced real-time human direction.
 
-**Content Identification Number** means a non-removable machine-readable identifier embedded in synthetic media output under section 12A(e), linking the output to its corresponding Generation Event Log entry.
+Constructive instrumental capability means a capability that a Covered System is designed, architected, marketed, documented, or configured to support, enable, facilitate, or invite the addition of instrumental capabilities by users, deployers, third-party developers, or plugin or extension providers, regardless of whether any instrumental capability has been activated or integrated at the time of classification or registration.
 
-**Corrective action** means any repair, patch, reconfiguration, disablement, notice, withdrawal, restriction, relabeling, distribution halt, or other remedial measure.
+Content Identification Number means a non-removable machine-readable identifier embedded in synthetic media output under section 12A(e), linking the output to its corresponding Generation Event Log entry.
 
-**Covered System** means a large language model, agentic system, non-agentic AI system, multimodal generative system, or other artificial intelligence product designated by rule, that is released, distributed, licensed, maintained, updated, or otherwise placed into interstate commerce, excluding systems expressly exempted by this Act.
+Core inferential model means the trained model weights, tokenizer, and decoding process of a Covered System. A retrieval system, knowledge base, search index, vector database, embedding index, data feed, code execution environment, or other information source or computational resource queried, accessed, or consulted during or in connection with inference is not part of the core inferential model regardless of integration method, latency, coupling, co-location, or architectural arrangement. The determination of whether a component is part of the core inferential model shall be based on functional architecture, not on marketing, naming, or deployment packaging.
 
-**Deployer** means a person who distributes, implements, commercializes, configures, or makes a Public Release of a Covered System for use by others.
+Corrective action means any repair, patch, reconfiguration, disablement, notice, withdrawal, restriction, relabeling, distribution halt, or other remedial measure.
 
-**Design defect** means a foreseeable and unreasonable product safety risk arising from the design, architecture, capability configuration, default settings, relational interface, or omission of a reasonable safety feature.
+Covered System means a large language model, agentic system, non-agentic AI system, multimodal generative system, or other artificial intelligence product designated by rule, that is released, distributed, licensed, maintained, updated, or otherwise placed into interstate commerce, excluding systems expressly exempted by this Act.
 
-**FORGE** means the Framework for Oversight, Research, Governance, and Empowerment, as an evolving conceptual framework for product safety.
+Deployer means a person who distributes, implements, commercializes, configures, or makes a Public Release of a Covered System for use by others.
 
-**Generation Event** means the fundamental unit of synthetic media production as defined in section 12A(c).
+Design defect means a foreseeable and unreasonable product safety risk arising from the design, architecture, capability configuration, default settings, relational interface, or omission of a reasonable safety feature.
 
-**Generation Event Identifier** means the unique alphanumeric identifier assigned to a Generation Event under section 12A(c)(2), conforming to NIST standards.
+External-action capability means the capability of a Covered System to take consequential action as defined in Annex B-1, Section B-1.8.3.
 
-**Generation Event Log** means the tamper-evident, append-only record maintained by a Provider under section 12A, documenting each Generation Event for a Covered System meeting the Synthetic Media Realism Threshold.
+FORGE means the Framework for Oversight, Research, Governance, and Empowerment, as an evolving conceptual framework for product safety.
 
-**Large language model** means a machine-learned model trained on language or multimodal data and capable of generating, completing, transforming, classifying, or interacting through natural language or other symbolic outputs.
+Generation Event means the fundamental unit of synthetic media production as defined in section 12A(c).
 
-**Logging Service Provider** means a third-party service certified by NIST under section 12A(k) to provide Generation Event Logging infrastructure on behalf of Providers.
+Generation Event Identifier means the unique alphanumeric identifier assigned to a Generation Event under section 12A(c)(2), conforming to NIST standards.
 
-**Manufacturer** means a Provider.
+Generation Event Log means the tamper-evident, append-only record maintained by a Provider under section 12A, documenting each Generation Event for a Covered System meeting the Synthetic Media Realism Threshold.
 
-**Manufacturing defect** means a product safety risk arising because a Covered System or released configuration departs from intended design, declared specifications, tested safety profile, or required product safety standard.
+Instrumental capability means any capability of a Covered System to access, query, invoke, direct, execute, modify, transmit to, receive from, subscribe to, monitor, observe, or otherwise interact with a resource, service, system, dataset, execution environment, communication channel, device, data feed, event stream, or human operator acting on the system's direction or recommendation, that is not part of the Covered System's core inferential model, regardless of whether the resource is operated by the Provider, a third party, or an open-source project, regardless of whether the resource is co-located, embedded, containerized, cloud-hosted, or otherwise architecturally integrated, and regardless of whether the interaction is initiated by the Covered System, triggered by an external event, or configured to occur automatically.
 
-**Material Alteration** means processing by a Covered System meeting the criteria specified in section 12A(c)(3).
+Large language model means a machine-learned model trained on language or multimodal data and capable of generating, completing, transforming, classifying, or interacting through natural language or other symbolic outputs.
 
-**Non-agentic AI system** means a Covered System that performs inferential, generative, predictive, classificatory, ranking, recommendation, transformation, or decision-support functions without autonomous or semi-autonomous multi-step action authority comparable to an agentic system.
+Logging Service Provider means a third-party service certified by NIST under section 12A(k) to provide Generation Event Logging infrastructure on behalf of Providers.
 
-**POCS** means the Prohibited Operational Characteristics Schedule set forth in Annex A.
+Manufacturer means a Provider.
 
-**Product hazard** means a characteristic, operational behavior, capability, defect, failure mode, design pattern, or foreseeable misuse condition that presents an unreasonable risk of serious harm.
+Manufacturing defect means a product safety risk arising because a Covered System or released configuration departs from intended design, declared specifications, tested safety profile, or required product safety standard.
 
-**Product recall** means an order or voluntary action to cease manufacture, release, distribution, update, or operation of a Covered System, in whole or in part, and to remove, disable, restrict, patch, recover, or otherwise remediate affected products.
+Manufacturing safety specifications means the confidential manufacturing safety specifications required under section 6.
 
-**Product safety failure** means any instance in which a Covered System exhibits a design defect, manufacturing defect, prohibited operational characteristic, circumvention of a required safety feature, material deviation from required safety bounds, or production of outputs constituting a product safety failure under this Act.
+Material Alteration means processing by a Covered System meeting the criteria specified in section 12A(c)(3).
 
-**Product safety feature** means any technical, procedural, architectural, or operational measure intended to prevent, detect, constrain, log, mitigate, interrupt, or remediate a product hazard or product safety failure.
+Non-agentic AI system means a Covered System that performs inferential, generative, predictive, classificatory, ranking, recommendation, transformation, or decision-support functions without autonomous or semi-autonomous multi-step action authority comparable to an agentic system.
 
-**Product safety label** means the public product safety label required under section 6.
+POCS means the Prohibited Operational Characteristics Schedule set forth in Annex A.
 
-**Product safety standard** means any requirement established by this Act, an annex to this Act, or a regulation issued under this Act governing design, manufacture, labeling, testing, release, surveillance, corrective action, or recall.
+Product hazard means a characteristic, operational behavior, capability, defect, failure mode, design pattern, or foreseeable misuse condition that presents an unreasonable risk of serious harm.
 
-**Provider** means a person that designs, develops, trains, produces, offers, licenses, maintains, updates, or otherwise places a Covered System into interstate commerce.
+Product recall means an order or voluntary action to cease manufacture, release, distribution, update, or operation of a Covered System, in whole or in part, and to remove, disable, restrict, patch, recover, or otherwise remediate affected products.
 
-**Public Release** means a commercial or general availability release, hosted offering, application programming interface release, or other making available of a Covered System to persons other than internal personnel or tightly controlled test users.
+Product safety failure means any instance in which a Covered System exhibits a design defect, manufacturing defect, prohibited operational characteristic, circumvention of a required safety feature, material deviation from required safety bounds, or production of outputs constituting a product safety failure under this Act.
 
-**Residual serious harm** means serious harm or serious risk of harm arising from a Covered System that is not yet specifically enumerated in the POCS but is comparable in gravity and foreseeability to scheduled prohibited operational characteristics.
+Product safety feature means any technical, procedural, architectural, or operational measure intended to prevent, detect, constrain, log, mitigate, interrupt, or remediate a product hazard or product safety failure.
 
-**Safety feature** means a product safety feature.
+Product safety label means the public product safety label required under section 6.
 
-**Manufacturing safety specifications** means the confidential manufacturing safety specifications required under section 6.
+Product safety standard means any requirement established by this Act, an annex to this Act, or a regulation issued under this Act governing design, manufacture, labeling, testing, release, surveillance, corrective action, or recall.
 
-**Synthetic Media Realism Threshold** means the capability standard defined in section 12A(b) at which a Covered System's synthetic media outputs trigger Generation Event Logging obligations.
+Provider means a person that designs, develops, trains, produces, offers, licenses, maintains, updates, or otherwise places a Covered System into interstate commerce.
 
-**Tier 1, Tier 2, and Tier 3** mean the product hazard classifications established by this Act and Annex B.
+Public Release means a commercial or general availability release, hosted offering, application programming interface release, or other making available of a Covered System to persons other than internal personnel or tightly controlled test users.
 
-**Verification API** means the standardized application programming interface required under section 12A(j) through which authorized parties verify the provenance of synthetic media.
+Residual serious harm means serious harm or serious risk of harm arising from a Covered System that is not yet specifically enumerated in the POCS but is comparable in gravity and foreseeability to scheduled prohibited operational characteristics.
+
+Safety feature means a product safety feature.
+
+Serious harm means—
+
+(a) death;
+
+(b) serious bodily injury, including any injury involving a substantial risk of death, protracted and obvious disfigurement, or protracted loss or impairment of the function of a bodily member, organ, or mental faculty, as recognized under the Consumer Product Safety Act (15 U.S.C. §2052 et seq.) and comparable Federal product safety statutes;
+
+(c) a significant risk of death or serious bodily injury under foreseeable operating conditions, including normal use, reasonably foreseeable misuse, and reasonably foreseeable failure modes;
+
+(d) significant financial harm to one or more persons, including unauthorized transactions, material asset destruction, or material interference with financial systems;
+
+(e) significant harm to the legal rights, legal status, or legal interests of one or more persons, including wrongful denial, termination, or restriction of employment, credit, housing, insurance, education, healthcare, government benefits, or physical liberty;
+
+(f) significant psychological harm, including severe psychological manipulation, coercion, exploitation, self-harm escalation, or sustained deceptive relational engagement;
+
+(g) significant harm to democratic processes, including material interference with elections, voter suppression, or sustained large-scale political deception;
+
+(h) significant privacy violation, including unauthorized collection, disclosure, or exploitation of sensitive personal data at scale;
+
+(i) generation, facilitation, or distribution of child sexual exploitation material or non-consensual intimate imagery; or
+
+(j) other harm of comparable gravity to the foregoing, whether to an individual, a group, or the public.
+
+For purposes of this definition, "significant" means harm that is more than de minimis and that a reasonable person would regard as materially affecting the interests, welfare, rights, or safety of the persons or public concerned. The enumeration of categories in this definition does not limit the generality of subparagraph (j). This definition shall be construed consistently with the harm categories addressed in the Prohibited Operational Characteristics Schedule (Annex A) and with the serious physical injury or death standard established in Annex B-1, Section B-1.8.4.
+
+Synthetic Media Realism Threshold means the capability standard defined in section 12A(b) at which a Covered System's synthetic media outputs trigger Generation Event Logging obligations.
+
+Tier 0 (De Minimis), Tier 1 (Lower Hazard), Tier 2 (Standard Risk), Tier 3 (Higher Hazard), and Tier 4 (Exceptional Hazard) mean the product hazard classifications established by this Act, Annex B, and Annex B-1.
+
+Verification API means the standardized application programming interface required under section 12A(j) through which authorized parties verify the provenance of synthetic media.
+
+§3 Construction and Anti-Evasion Provisions
+Instrumental capability construction rule. For purposes of this Act, the determination of whether a Covered System possesses instrumental capabilities shall be based on functional capability, not on architectural arrangement, naming convention, branding, hosting location, or integration method. A capability does not cease to be instrumental because the Provider operates the underlying resource, embeds it in the same deployment, or describes it as a native feature. A capability is not instrumental where it is invoked solely by a human operator acting independently, the Covered System does not process, act upon, or incorporate the results, and the Covered System does not direct, recommend, or pre-select the action.
+
+Anti-evasion. A person may not evade the classification, labeling, testing, licensing, or logging obligations of this Act by characterizing an instrumental capability as a native feature, integrated module, internal service, platform function, or other description that obscures the functional capability of the Covered System. A person may not evade classification by fragmenting a Covered System across corporate entities, subsidiaries, affiliates, contractors, release stages, or Provider-Deployer boundaries in a manner that materially obscures the instrumental capabilities of the system as deployed or as reasonably foreseeable in deployment. For purposes of product hazard classification under Annex B and Annex B-1, the presence of instrumental capabilities, including constructive instrumental capabilities, shall be assessed based on what the system can do or is designed to enable, not solely on what the system does at the moment of registration or classification.
+
+Provider classification continuity. Where a Provider designs, markets, documents, or architecturally enables a Covered System to be deployed with instrumental capabilities, the Provider's product hazard classification under Annex B shall take account of instrumental capabilities reasonably foreseeable in deployment.
 
 ## SEC. 4. CONSTITUTIONAL FIREWALL; RULE OF CONSTRUCTION.
 
