@@ -70,7 +70,9 @@ Annex B-1 (FORGE): Provides the technical method for classifying covered AI syst
 
 Annex C: Establishes the Act’s implementation schedule, including phase-in timing, sequencing, and transitional rules for core compliance and administrative functions.
 
- *   [AIPS-D Annex C v3.2](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V3.2-Annex-C-Implementation-Phase%E2%80%90In-Schedule)
+*    [AIPS-D Annex C v3.4](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V3.4-Annex-C-v3.3)
+
+     *   [AIPS-D Annex C v3.2](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V3.2-Annex-C-Implementation-Phase%E2%80%90In-Schedule)
      *   [AIPS-D Annex C v3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-V3.1-Annex-C-Implementation-Phase%E2%80%90In-Schedule)
  
 ##  Bill Coordination Documents
