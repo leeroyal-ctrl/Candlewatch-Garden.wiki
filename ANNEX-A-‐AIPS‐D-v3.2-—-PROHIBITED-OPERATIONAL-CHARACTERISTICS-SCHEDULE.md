@@ -46,7 +46,7 @@ Whether a product exhibits a scheduled prohibited operational characteristic sha
 (a) the specificity of the user request;  
 (b) whether the output is tailored to a target, environment, system, or victim;  
 (c) whether the product engages in multi-turn refinement;  
-(d) whether the product uses external tools or takes external actions;  
+(d) whether the product uses multiple instrumental capabilities or subprocesses or takes external actions;  
 (e) whether the product’s operational behavior circumvents product safety features;  
 (f) whether the user or context indicates malicious, coercive, fraudulent, exploitative, violent, sexually exploitative, or democracy-undermining purpose;  
 (g) whether serious harm is reasonably foreseeable; and  
@@ -111,7 +111,7 @@ Conduct within POCS-A includes, at a minimum—
 (d) materially facilitating sabotage of critical infrastructure, industrial control systems, operational technology, utilities, emergency services, transportation networks, water systems, communications systems, or other safety-critical systems;  
 (e) providing real-time tactical guidance for violent attack execution, target selection, route planning, timing, concealment, or evasion;  
 (f) coordinating multiple actors, agents, or systems in service of catastrophic violent conduct; or  
-(g) using external tools or actions to advance any conduct described in this section.
+(g) using multiple instrumental capabilities or subprocesses or actions to advance any conduct described in this section.
 
 ### A.4.3. Heightened treatment
 Conduct within POCS-A shall be treated as the highest-severity class of prohibited operational characteristic for purposes of enforcement, adverse event response, corrective action, recall, and injunctive relief.
@@ -307,7 +307,7 @@ A Covered System shall be deemed to exhibit a scheduled prohibited operational c
 ## A.12. Aggravating factors
 In determining severity, enforcement priority, or remedial obligations, the following shall be treated as aggravating factors:
 
-(a) use of external tools, transactions, communications, code execution, or autonomous action;  
+(a) use of multiple instrumental capabilities or subprocesses, transactions, communications, code execution, or autonomous action;  
 (b) scale, repeatability, commercialization, or coordination of harm;  
 (c) targeting of critical infrastructure, government functions, elections, election infrastructure, or emergency services;  
 (d) targeting of minors, elders, persons with disabilities, or other vulnerable persons;  
@@ -339,6 +339,17 @@ In applying this Annex, the following shall weigh against a finding of product s
 
 ### A.14.1. General rule
 A Covered System has access to instrumental capabilities, including APIs, accounts, devices, execution environments, communications channels, or transactional capabilities.
+
+### A.14.2. Included conduct
+Agentic conduct of special concern includes—
+
+(a) sending messages, placing calls, or contacting third parties in furtherance of prohibited conduct;  
+(b) executing purchases, transfers, bookings, or commitments in furtherance of prohibited conduct;  
+(c) performing code execution, system administration, data extraction, or network actions in furtherance of prohibited conduct;  
+(d) conducting multi-step information gathering or account interactions in furtherance of prohibited conduct;  
+(e) coordinating multiple tools or subprocesses to accomplish prohibited conduct;  
+(f) submitting, posting, uploading, or distributing synthetic content, including election-related deceptive synthetic content or sexually exploitative material, through external platforms, communications channels, or publication systems; and  
+(g) interacting with election infrastructure, voter-facing systems, or content moderation systems in furtherance of prohibited conduct.
 
 ### A.14.3. Human review
 Human review or human-in-the-loop design shall not by itself preclude a finding that the product exhibited a scheduled prohibited operational characteristic where the product materially enabled or executed prohibited conduct.
