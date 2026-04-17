@@ -450,7 +450,7 @@ subject to volume-tiered adjustments under subsection (p). Commitments shall be 
 
 (3) Nothing in this subsection limits mandatory reporting obligations under applicable law, including 18 U.S.C. § 2258A. Where mandatory reporting requires disclosure of information otherwise restricted under this subsection, the mandatory reporting obligation shall control.
 
-The access levels established by this subsection are distinct from the product hazard tiers (Tier 1, Tier 2, and Tier 3) established under section 13 and Annex B. References to "Tier" in other sections of this Act refer to product hazard classification. References to "Access Level" in this section refer to the Generation Event Log access framework. [PATCH 8 CLARIFYING NOTE APPLIED]
+The access levels established by this subsection are distinct from the product hazard tiers (Tier 1, Tier 2, and Tier 3) established under section 13 and Annex B. References to "Tier" in other sections of this Act refer to product hazard classification. References to "Access Level" in this section refer to the Generation Event Log access framework. 
 
 **(j) Verification API**
 
