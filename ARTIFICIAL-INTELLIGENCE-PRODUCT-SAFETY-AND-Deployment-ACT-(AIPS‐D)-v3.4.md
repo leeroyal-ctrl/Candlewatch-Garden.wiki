@@ -71,6 +71,8 @@ In this Act:
 
 Adverse product event means any product safety incident, malfunction, integrity failure, unauthorized external action, unauthorized data access or modification, circumvention of a product safety feature, or other operational behavior of a Covered System that has caused, or would reasonably be likely to cause, serious harm.
 
+Academic Research Deployment means deployment of a Covered System by or under the direction of an accredited institution of higher education, primarily for systematic investigation designed to develop or contribute to generalizable knowledge, where the results are ordinarily published or shared within the research community without proprietary restriction. A deployment ceases to qualify as an Academic Research Deployment when the Covered System is made available for commercial use or general public access beyond the research context.
+
 Agency means the lead Federal implementing authority designated under section 14, acting through NTIA except to the extent this Act assigns a specific function to another Federal agency or officer.
 
 Agentic system means a Covered System configured to initiate, coordinate, recommend, or execute multi-step actions, including through instrumental capabilities or connected services, with reduced real-time human direction.
