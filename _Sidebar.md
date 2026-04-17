@@ -1,6 +1,7 @@
 ###  🏛️ Candlewatch Garden
 [The Iron Giant Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
-_**We do not build intelligence without being rebuilt by it.**_
+
+**We do not build intelligence without being rebuilt by it.**_
 
 A project for cultivating artificial intelligence safety ideas. Here, ideas become seeds, seeds become theoretical projects, and theoretical projects often grow into practical work. The garden has three plots: 
 1.  Governance
