@@ -203,8 +203,8 @@ A Provider shall not manufacture, release, or maintain a Covered System that con
 **(a) Product safety label.** Before any Public Release, a Provider shall publish and maintain a public, versioned product safety label at a stable public location.
 
 **(b) Contents.** The product safety label shall include product identity and version, Provider identity, declared tier, material persona design parameters, a summary HRPB conformity attestation, security and adverse product event contacts, known limitations, and the manufacturer licensing identifier. For Covered Systems meeting the Synthetic Media Realism Threshold: confirmation that Generation Event Logging is implemented, identification of the logging architecture or certified Logging Service Provider, the Verification API endpoint, and the Content Identification Number embedding methodology.
-
-**(c) Manufacturing safety specifications.** Tier 2 and Tier 3 Covered Systems, and any agentic system with external tools or external-action capability, shall file confidential manufacturing safety specifications through the Federal portal, including required technical, testing, tool-permission, integrity, surveillance, and mitigation information.
+any agentic system with extern
+**(c) Manufacturing safety specifications.** Tier 2 and Tier 3 Covered Systems, and any agentic system with instrumental capabilities or external-action capability, shall file confidential manufacturing safety specifications through the Federal portal, including required technical, testing, tool-permission, integrity, surveillance, and mitigation information.
 
 ## SEC. 7. PRODUCT DESIGN REQUIREMENTS FOR RELATIONAL AI PRODUCTS.
 
