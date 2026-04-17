@@ -7,9 +7,12 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 2.  Initiatives
 3.  Tools
 
+
 *   **[Home](Home)**
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
+
+[Next Prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%9016%E2%80%9026-Restart-promot)
 ---
 
 ###  🏛️Governance
