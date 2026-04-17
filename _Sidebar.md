@@ -58,8 +58,9 @@ Purpose: To establish a national product safety framework for advanced AI system
 Annex A (POCS): Establishes the initial schedule of prohibited operational characteristics, dangerous product states, and product safety failures that may not be manufactured, released, or maintained under this Act.
 
 
-*   [AIPS-D Annex A 3.2](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/ANNEX-A---(AIPS%E2%80%90D)--v3.2-%E2%80%94-PROHIBITED-OPERATIONAL-CHARACTERISTICS-SCHEDULE)
-    *   [AIPS-D Annex A 3.1](https:
+
+*   [AIPS-D Annex A 3.2](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/ANNEX-A-%E2%80%90AIPS%E2%80%90D-v3.2-%E2%80%94-PROHIBITED-OPERATIONAL-CHARACTERISTICS-SCHEDULE)
+    *   [AIPS-D Annex A 3.1.1](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/ANNEX-A---(AIPS%E2%80%90D)--v3.2-%E2%80%94-PROHIBITED-OPERATIONAL-CHARACTERISTICS-SCHEDULE)
     *   [AIPS-D Annex A 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Annex-A-3.1-PROHIBITED-OPERATIONAL-CHARACTERISTICS-SCHEDULE)
     *   [AIPS-D Annex A 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Annex-A-3.1-PROHIBITED-OPERATIONAL-CHARACTERISTICS-SCHEDULE)
     *   [AIPS-D Annex A- Claude 2.3](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Claude's-Annex-A-2.3)
