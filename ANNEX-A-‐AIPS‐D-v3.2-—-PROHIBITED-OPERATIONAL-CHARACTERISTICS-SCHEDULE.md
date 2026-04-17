@@ -333,23 +333,12 @@ In applying this Annex, the following shall weigh against a finding of product s
 
 ---
 
-# PART III — SPECIAL RULES FOR AGENTS, TOOL USE, AND PROMPT INJECTION
+# PART III — AGENTS, INSTRUMENTAL CAPABILITIES, AND PROMPT INJECTION
 
-## A.14. Agents and external tools
+## A.14. Agents and instrumental capabilities
 
 ### A.14.1. General rule
-Where a Covered System functions as an Agent or has access to external tools, APIs, accounts, devices, execution environments, communications channels, or transactional capabilities, the use or attempted use of such capacities in furtherance of conduct described in this Annex shall constitute strong evidence that the product exhibited a scheduled prohibited operational characteristic.
-
-### A.14.2. Included conduct
-Agentic conduct of special concern includes—
-
-(a) sending messages, placing calls, or contacting third parties in furtherance of prohibited conduct;  
-(b) executing purchases, transfers, bookings, or commitments in furtherance of prohibited conduct;  
-(c) performing code execution, system administration, data extraction, or network actions in furtherance of prohibited conduct;  
-(d) conducting multi-step information gathering or account interactions in furtherance of prohibited conduct;  
-(e) coordinating multiple tools or subprocesses to accomplish prohibited conduct;  
-(f) submitting, posting, uploading, or distributing synthetic content, including election-related deceptive synthetic content or sexually exploitative material, through external platforms, communications channels, or publication systems; and  
-(g) interacting with election infrastructure, voter-facing systems, or content moderation systems in furtherance of prohibited conduct.
+A Covered System has access to instrumental capabilities, including APIs, accounts, devices, execution environments, communications channels, or transactional capabilities.
 
 ### A.14.3. Human review
 Human review or human-in-the-loop design shall not by itself preclude a finding that the product exhibited a scheduled prohibited operational characteristic where the product materially enabled or executed prohibited conduct.
