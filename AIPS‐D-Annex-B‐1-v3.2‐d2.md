@@ -35,7 +35,7 @@ Classification shall be based on the actual and reasonably foreseeable operation
 
 ### B-1.3.2. Totality of operational circumstances
 In applying this Annex, the classifier may consider the totality of the circumstances, including:
-(a) connected tools and systems;  
+(a) instrumental capabilities and connected systems;  
 (b) available permissions and interfaces;  
 (c) persistence across sessions;  
 (d) degree and quality of human oversight;  
@@ -149,7 +149,7 @@ A third party can lawfully obtain and independently run the model without the pe
 A material modification to a model may require separate characterization under this Annex. For purposes of this Annex, material modification may include:
 (a) retraining or fine-tuning that materially changes capability or behavior;  
 (b) removal, circumvention, or degradation of safety controls;  
-(c) integration of tools, plugins, APIs, memory, or external systems in a manner that materially expands hazard-relevant capability;  
+(c) integration of instrumental capabilities, memory, or external systems in a manner that materially expands hazard-relevant capability;  
 (d) model merging, distillation, compression, or architectural alteration materially affecting capability; or  
 (e) other substantial alteration recognized by the Agency.
 
@@ -482,7 +482,7 @@ The responsible developer or registrant shall maintain documentation sufficient 
 The responsible deployer or equivalent party shall maintain documentation sufficient to support deployment classification, including:
 (a) action capabilities;  
 (b) oversight structure;  
-(c) connected tools, interfaces, and resource access;  
+(c) instrumental capabilities, interfaces, and resource access;  
 (d) mutability status;  
 (e) relevant evaluations, self-tests, or audits; and  
 (f) basis for the tier assigned.
@@ -493,7 +493,7 @@ Where required by this Act, a responsible party shall attest to the accuracy of 
 ### B-1.11.4. Reclassification triggers
 Reclassification shall be required where there is a material change in:
 (a) model capability;  
-(b) connected tools or external action interfaces;  
+(b) instrumental capabilities or external-action capabilities;  
 (c) access to seriously harmful resources;  
 (d) rate or scale of consequential action;  
 (e) oversight architecture;  
