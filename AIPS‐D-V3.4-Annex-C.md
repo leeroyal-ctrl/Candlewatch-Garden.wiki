@@ -5,7 +5,7 @@ AIPS‐D V3.2 Annex C Implementation Phase‐In Schedule
 
 Eugene S. Royal Jr. edited this page 2 weeks ago · [2 revisions](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V3.1-Annex-C-Implementation-Phase%E2%80%90In-Schedule/_history)
 
-ANNEX C Implementation Phase-In Schedule Artificial Intelligence Product Safety and Disclosure Act (AIPS-D) v3.1
+ANNEX C Implementation Phase-In Schedule Artificial Intelligence Product Safety and Disclosure Act (AIPS-D) v3.3
 
 C.1. Purpose; Scope; Legal Effect C.1.1. Purpose This Annex establishes the implementation phase-in schedule referenced in section 25 of this Act. Its purpose is to provide the legally operative timetable, sequencing rules, and transitional treatment governing implementation of manufacturer licensing, product safety labeling, manufacturing safety specifications, pre-market product safety testing, adverse product event reporting, post-market product surveillance, independent inspection, portal administration, Generation Event Logging and synthetic media product identification under section 12A, reclassification-related compliance adjustments, compliance assistance, and related implementation functions under this Act.
 
