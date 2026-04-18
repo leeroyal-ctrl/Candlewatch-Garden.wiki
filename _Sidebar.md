@@ -97,6 +97,8 @@ Annex C: Establishes the Act’s implementation schedule, including phase-in tim
 *   [4-14-26 workflow ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Next-workflow-4%E2%80%9014%E2%80%9026)
 *   [Big AI Regulator Positions](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/BIG-AI-&-Government-Demand-resource-list-by-Company)
 
+*   [AIPS=D- Annex X Sys 3.3 ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Annex-C-%E2%80%94-Implementation-Phase%E2%80%90In-Schedule--SxS)
+
 
 ##  AIPS-D Other Documents
 
