@@ -1,4 +1,4 @@
-AIPS‐D V3.2 Annex C Implementation Phase‐In Schedule
+AIPS‐D V3.4 Annex C Implementation Phase‐In Schedule
  
 Eugene S. Royal Jr. edited this page yesterday · [8 revisions](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-V3.2-Annex-C-Implementation-Phase%E2%80%90In-Schedule/_history)
 AIPS‐D V3.2 Annex C Implementation Phase‐In Schedule
