@@ -314,40 +314,23 @@ The Generation Event Log maintained under section 12A shall serve as a traceabil
 
 (1) Each Generation Event Log entry shall contain, at minimum, the following fields—
 
-(A) Generation Event Identifier;
+(A) parent Generation Event Identifier, or null for original generation, or perceptual fingerprint of input media where parent identifier is unavailable;
 
-(B) timestamp in Coordinated Universal Time to millisecond precision;
+(B) generation chain consisting of an ordered list of ancestor Generation Event Identifiers where applicable;
 
-(C) system identifier, including Provider name, product name, model version, and deployment instance;
+(C) cryptographic output fingerprint using SHA-256 or successor standard;
 
-(D) parent Generation Event Identifier, or null for original generation, or perceptual fingerprint of input media where parent identifier is unavailable;
+(D) perceptual output fingerprint using NIST-approved algorithms, by modality;
 
-(E) generation chain consisting of an ordered list of ancestor Generation Event Identifiers where applicable;
+(E) source media fingerprints for material alterations, including cryptographic and perceptual hashes of input media;
 
-(F) event type, classified as original generation, material alteration, extension, composite generation, or streaming session;
+(F) pseudonymized account identifier as specified in subsection (g)(3); and
 
-(G) output modalities, including image, audio, video, text, or multimodal, with format specifications;
+(G) access audit trail confirmation, recording that the entry has been written to the tamper-evident log.
 
-(H) cryptographic output fingerprint using SHA-256 or successor standard;
+(2) The non-personal production metadata required by this section, including provider identity, system identifier, timestamp, modality, event type, generation category, real person indicator, access channel, and safety screening result, shall be encoded in the structured Content Identification Number as specified in subsection (e). Such information need not be duplicated in the Generation Event Log entry.
 
-(I) perceptual output fingerprint using NIST-approved algorithms, by modality;
-
-(J) source media fingerprints for material alterations, including cryptographic and perceptual hashes of input media;
-
-(K) generation category, classified by content type including human likeness, human voice, real-world scene, real-world event, document, or other;
-
-(L) real person indicator, recording whether the system detected that a specific real person's likeness or voice was used, generated, or replicated;
-
-(M) pseudonymized account identifier as specified in subsection (g)(3);
-
-(N) access channel, classified as consumer application, API, enterprise integration, or internal use;
-
-(O) safety screening result, classified as passed, flagged, blocked, or overridden, with flag categories where applicable; and
-
-(P) Content Identification Number confirmation, verifying that the required Content Identification Number was successfully embedded in the output.
-
-(2) NIST may specify technical formats, encoding standards, and additional fields necessary to support the purposes of this section.
-
+(3) NIST may specify technical formats, encoding standards, and additional fields necessary to support the purposes of this section.
 **(e) Content Identification Number**
 
 (1) Each synthetic media output produced by a Covered System meeting the Synthetic Media Realism Threshold shall bear a non-removable Content Identification Number embedded in the output itself.
