@@ -1,9 +1,5 @@
 
 # ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND Deployment ACT (AIPS-D) v3.5
- 
-changes from 3.4 <html>
- | §12A(n)(1)(L) root index, §12A(n)(6) commercial verification permission, §12A(n)(7) appropriation renumbered
-
 
 To establish Federal product safety, manufacturer licensing, disclosure, hazard classification, adverse event reporting, corrective action, and recall requirements for certain artificial intelligence products introduced into interstate commerce, and for other purposes.
 
@@ -720,5 +716,3 @@ There are authorized to be appropriated such sums as may be necessary to carry o
 ## SEC. 25. EFFECTIVE DATES; PHASE-IN; ANNEXES.
 
 Except as otherwise provided in this Act or in Annex C, this Act shall take effect on the date of enactment. The implementation phase-in schedule set forth in Annex C shall have force of law and shall govern the timing, sequencing, and transitional application of licensing, labeling, manufacturing safety specifications, testing, adverse event reporting, post-market surveillance, inspection, portal implementation, reclassification-related compliance adjustments, and other implementation obligations under this Act. Annex A, Annex B, and Annex C are incorporated into this Act and shall be given effect according to their terms, except that references in such annexes shall be construed consistently with the product safety terminology and constructions established by this Act. Nothing in this section or Annex C shall be construed to delay any obligation that this Act expressly makes immediately applicable, including obligations relating to scheduled product hazards, serious adverse product events, emergency corrective action, recall, or injunctive relief.
-
- 
