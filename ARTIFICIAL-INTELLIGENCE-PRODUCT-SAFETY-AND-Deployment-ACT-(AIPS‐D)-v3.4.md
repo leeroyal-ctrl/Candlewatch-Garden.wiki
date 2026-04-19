@@ -534,6 +534,7 @@ The access levels established by this subsection are distinct from the product h
 
 (E) Failure to retain log data for the required period: up to $50,000 per identifiable lost or prematurely deleted record, subject to a cap of $25,000,000 per violation episode.
 
+
 (F) Knowing false self-certification of Synthetic Media Realism Threshold status: up to $10,000,000 per false certification, treated as material falsity under section 22.
 
 (2) Criminal penalties—
@@ -576,6 +577,8 @@ The access levels established by this subsection are distinct from the product h
 
 (K) open-source reference implementations for Content Identification Number embedding, log schemas, integrity mechanisms, and Verification API servers.
 
+(L) a public root index mapping each certified Provider and Logging Service Provider registry endpoint, enabling resolution of Content Identification Number queries through a standardized public lookup protocol
+
 (2) NIST shall publish interim standards within the timelines specified in Annex C and final standards within 365 days of the effective date. Interim standards may incorporate or recognize existing open standards where those standards meet the requirements of this section.
 
 (3) NIST may recognize standards developed by other standards bodies, including ISO, IEC, IEEE, and W3C, where materially equivalent.
@@ -584,7 +587,11 @@ The access levels established by this subsection are distinct from the product h
 
 (5) NIST shall publish open-source reference implementations freely available for use by any Provider.
 
-(6) There is authorized to be appropriated $50,000,000 for NIST to carry out this subsection over the five fiscal years following the effective date, in addition to amounts authorized under section 24.
+(6) Nothing in this section prohibits a certified Logging Service Provider, platform, or third party from offering value-added verification services building upon the infrastructure established by this section, provided that such services conform to NIST open standards and do not impair free public access to the root index
+
+(7) There is authorized to be appropriated $50,000,000 for NIST to carry out this subsection over the five fiscal years following the effective date, in addition to amounts authorized under section 24.
+
+Nothing in this section prohibits a certified Logging Service Provider, platform, or third party from offering value-added verification services building upon the infrastructure established by this section, provided that such services conform to NIST open standards and do not impair free public access to the root index
 
 **(o) Construction**
 
