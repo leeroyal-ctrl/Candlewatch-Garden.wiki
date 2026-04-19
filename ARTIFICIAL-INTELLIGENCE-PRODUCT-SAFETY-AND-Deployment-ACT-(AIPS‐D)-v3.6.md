@@ -331,27 +331,54 @@ The Generation Event Log maintained under section 12A shall serve as a traceabil
 (2) The non-personal production metadata required by this section, including provider identity, system identifier, timestamp, modality, event type, generation category, real person indicator, access channel, and safety screening result, shall be encoded in the structured Content Identification Number as specified in subsection (e). Such information need not be duplicated in the Generation Event Log entry.
 
 (3) NIST may specify technical formats, encoding standards, and additional fields necessary to support the purposes of this section.
+
 **(e) Content Identification Number**
 
 (1) Each synthetic media output produced by a Covered System meeting the Synthetic Media Realism Threshold shall bear a non-removable Content Identification Number embedded in the output itself.
 
-(2) The Content Identification Number shall contain or reference the Generation Event Identifier assigned under subsection (d)(1)(A), enabling retrieval of the corresponding Generation Event Log entry through the Verification API established under subsection (j).
+(2) The Content Identification Number shall be a structured identifier conforming to NIST standards and encoding the following non-personal production metadata in a fixed-format sequence—
 
-(3) Content Identification Numbers shall be embedded using techniques that render the identifier resilient against removal, degradation, or destruction through standard content processing, including compression, transcoding, format conversion, cropping, screenshot capture, re-recording, and platform re-upload.
+(A) provider code — the certified provider's registered identifier;
 
-(4) For images and video, Content Identification Numbers shall be embedded using steganographic watermarking techniques within the perceptual structure of the output, with multiple redundant embedding at different scales and locations.
+(B) system code — the model, version, and deployment instance identifier;
 
-(5) For audio, Content Identification Numbers shall be embedded using spectral or temporal watermarking techniques in frequency or timing domains imperceptible to human listeners and resilient against compression, format conversion, and re-recording.
+(C) tier code — the provider's hazard classification tier at the time of generation;
 
-(6) For text, Content Identification Numbers shall be embedded to the extent technically feasible using methods recognized by NIST. The Generation Event Logging obligation under subsection (d) shall apply fully to text outputs regardless of Content Identification Number feasibility. NIST shall establish a research program for text-specific content identification and shall publish updated standards as technically feasible methods are developed.
+(D) timestamp — date and time of generation to millisecond precision in Coordinated Universal Time;
 
-(7) NIST shall develop and maintain robustness standards for Content Identification Number embedding by modality, specifying minimum survival rates across defined processing conditions.
+(E) modality code — the output modality or modalities produced;
 
-(8) No person shall deliberately remove, alter, overwrite, degrade, or spoof a Content Identification Number embedded under this section.
+(F) event type code — classified as original generation, material alteration, extension, composite generation, or streaming session;
 
-(9) Content Identification Number systems shall use open, interoperable standards established by NIST. No Provider shall implement a system that is intentionally incompatible with the Verification API specifications established under subsection (j).
+(G) generation category code — classified by content type including human likeness, human voice, real-world scene, real-world event, document, or other;
 
-(10) NIST may recognize existing open standards, including the Coalition for Content Provenance and Authenticity specification, as a foundation for or interim compliance pathway toward Content Identification Number standards.
+(H) real person flag — indicating whether the system detected that a specific real person's likeness or voice was used, generated, or replicated;
+
+(I) safety screening code — classified as passed, flagged, blocked, or overridden;
+
+(J) access channel code — classified as consumer application, API, enterprise integration, or internal use; and
+
+(K) check digit — for integrity verification conforming to NIST standards.
+
+The structured Content Identification Number shall not encode any personal information, user identity, account identifier, or prompt content. The structured format shall serve as the primary manufacturer accountability record for the output, analogous to a pharmaceutical lot number or network device hardware address, identifying the producing system and circumstances of production without identifying the requesting user.
+
+(3) The Content Identification Number shall contain or reference the Generation Event Identifier assigned under subsection (d)(1)(A), enabling retrieval of the corresponding Generation Event Log entry through the Verification API established under subsection (j).
+
+(4) Content Identification Numbers shall be embedded using techniques that render the identifier resilient against removal, degradation, or destruction through standard content processing, including compression, transcoding, format conversion, cropping, screenshot capture, re-recording, and platform re-upload.
+
+(5) For images and video, Content Identification Numbers shall be embedded using steganographic watermarking techniques within the perceptual structure of the output, with multiple redundant embedding at different scales and locations.
+
+(6) For audio, Content Identification Numbers shall be embedded using spectral or temporal watermarking techniques in frequency or timing domains imperceptible to human listeners and resilient against compression, format conversion, and re-recording.
+
+(7) For text, Content Identification Numbers shall be embedded to the extent technically feasible using methods recognized by NIST. The Generation Event Logging obligation under subsection (d) shall apply fully to text outputs regardless of Content Identification Number feasibility. NIST shall establish a research program for text-specific content identification and shall publish updated standards as technically feasible methods are developed.
+
+(8) NIST shall develop and maintain robustness standards for Content Identification Number embedding by modality, specifying minimum survival rates across defined processing conditions.
+
+(9) No person shall deliberately remove, alter, overwrite, degrade, or spoof a Content Identification Number embedded under this section.
+
+(10) Content Identification Number systems shall use open, interoperable standards established by NIST. No Provider shall implement a system that is intentionally incompatible with the Verification API specifications established under subsection (j).
+
+(11) NIST may recognize existing open standards, including the Coalition for Content Provenance and Authenticity specification, as a foundation for or interim compliance pathway toward Content Identification Number standards.
 
 **(f) Log Integrity**
 
@@ -560,7 +587,9 @@ The access levels established by this subsection are distinct from the product h
 
 (K) open-source reference implementations for Content Identification Number embedding, log schemas, integrity mechanisms, and Verification API servers.
 
-(L) a public root index mapping each certified Provider and Logging Service Provider registry endpoint, enabling resolution of Content Identification Number queries through a standardized public lookup protocol
+(L)  a public root index in which each Content Identification Number is registered at the time of generation, mapping each certified Provider and Logging Service Provider registry endpoint and enabling resolution of Content Identification Number queries and structured CIN field decoding through a standardized public lookup protocol.
+
+(M) structured Content Identification Number format specifications, including field definitions, encoding standards, check digit methodology, and version control protocols, ensuring that the structured format is open, interoperable, and compatible with the root index established under subsection (L)
 
 (2) NIST shall publish interim standards within the timelines specified in Annex C and final standards within 365 days of the effective date. Interim standards may incorporate or recognize existing open standards where those standards meet the requirements of this section.
 
