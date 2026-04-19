@@ -103,13 +103,13 @@ A generation event occurs each time a covered system receives an instruction and
 
 **Section 12A(d) — Required Log Fields**
 
-Each log entry must contain at minimum sixteen fields including generation event identifier, timestamp, system identifier, parent event identifier, generation chain, event type, output modalities, cryptographic and perceptual output fingerprints, source media fingerprints, generation category, real person indicator, pseudonymized account identifier, access channel, safety screening result, and content identification number confirmation. NIST may specify additional fields and technical formats.
+Each generation event log entry must contain seven fields: parent generation event identifier, generation chain, cryptographic output fingerprint, perceptual output fingerprint, source media fingerprints for material alterations, pseudonymized account identifier, and access audit trail confirmation. Non-personal production metadata including provider identity, system identifier, timestamp, modality, event type, generation category, real person indicator, access channel, and safety screening result are encoded in the structured Content Identification Number and need not be duplicated in the log entry.
 
 ---
 
 **Section 12A(e) — Content Identification Number**
 
-Every synthetic media output must bear a non-removable content identification number embedded in the output itself, linked to its generation event log entry. Numbers must be embedded using modality-specific techniques resilient against compression, transcoding, cropping, re-recording, and platform re-upload. For text outputs, embedding is required to the extent technically feasible, with a NIST research program established for text-specific methods. Deliberate removal, alteration, or spoofing of a content identification number is prohibited. NIST may recognize existing open standards including the C2PA specification as an interim compliance pathway.
+Every synthetic media output must bear a non-removable structured Content Identification Number embedded in the output itself. The CIN encodes non-personal production metadata in a fixed-format sequence including provider identity, system identifier, hazard tier, timestamp, modality, event type, generation category, real person flag, safety screening result, access channel, and a check digit. The CIN contains no personal information, user identity, or prompt content. It functions as a manufacturer accountability record analogous to a pharmaceutical lot number or network device hardware address — identifying the producing system and circumstances of production without identifying the requesting user. Numbers must be embedded using modality-specific techniques resilient against compression, transcoding, cropping, re-recording, and platform re-upload. Deliberate removal, alteration, or spoofing of a Content Identification Number is prohibited. NIST may recognize existing open standards including the C2PA specification as an interim compliance pathway.
 
 ---
 
