@@ -179,6 +179,64 @@ NIST establishes four volume tiers. Micro-scale providers generating fewer than 
 
 ---
 
-*AIPS-D Version 3.5 — Legislative Executive Summary*
-*Sections 1 through 12A — For Senate Commerce Committee Introduction Package*
-*Draft for Staff Review*
+**Section 13. Product Hazard Classification**
+
+Section 13 gives Annex B classification thresholds force of law. Tier 0 systems within Annex B-1 De Minimis parameters are exempt from Tier 1 through Tier 3 obligations and the Tier 2 default rule. Tier 1 is a lower-hazard safe harbor. Tier 2 is the default. Tier 3 carries heightened obligations. Tier 4 is subject to all Tier 3 obligations plus additional Agency-imposed requirements based on operational characteristics. The Agency may refine thresholds by rule, but Tier 4 authority is not limited by Tier 1 or Tier 3 statutory protections. Tier assignments are appealable under Section 20.
+
+**Section 14. Product Safety Regulatory Authority**
+
+Section 14 assigns implementation responsibilities across federal agencies. NTIA leads registry operations, hazard scheduling, manufacturing safety specification intake, and portal management. The FTC enforces relational design and public label accuracy. CISA coordinates cybersecurity hazards and adverse events. NIST provides technical standards support. The FCC coordinates on matters within its jurisdiction. The AI Accountability Interagency Committee is established to support coordinated administration.
+
+For Section 12A purposes: NTIA administers Generation Event Log integrity commitment intake and maintains the Logging Service Provider registry. The FTC enforces Generation Event Logging and CIN requirements as product safety features. NIST develops Section 12A(n) technical standards and administers Logging Service Provider certification under Section 12A(k). CISA establishes Verification API security standards in consultation with NIST. The Interagency Committee coordinates cross-agency Generation Event Log access and prevents duplicative or conflicting access requests.
+
+**Section 15. Independent Product Safety Inspection**
+
+Section 15 directs the Agency to establish an accreditation program for independent product safety inspectors. Tier 1 systems require no mandatory pre-release inspection. Tier 2 systems undergo pre-release inspection. Tier 3 systems undergo pre-release and periodic inspection with audit-once portability applied to the maximum extent practicable. For Covered Systems meeting the Synthetic Media Realism Threshold, inspection must include examination of Generation Event Log infrastructure, CIN embedding quality, Verification API functionality, and compliance with Section 12A retention and access control requirements.
+
+**Section 16. Open-Source and Downstream Distribution**
+
+Section 16 sets distribution requirements by tier. Tier 1 open-source releases proceed upon manufacturer licensing, safety label publication, and hazard conformity attestation. Tier 2 and Tier 3 releases must complete applicable filing requirements and publish downstream conformity notices. A Deployer making a Public Release must obtain its own manufacturer licensing identifier unless covered by the Provider's licensing scope. Providers of open-source or open-weight systems meeting the Synthetic Media Realism Threshold must include Generation Event Logging as a standard component. Downstream Deployers are responsible for activating and maintaining Generation Event Logging under Section 12A. Removing or disabling Generation Event Logging constitutes a material modification, and the modifying party is treated as a Provider for Section 12A purposes.
+
+**Section 17. Paperwork Reduction; One-Stop Portal; Regulatory Crosswalk**
+
+Section 17 directs the Agency to minimize duplicative submissions and accept materially equivalent filings made to other federal regulators. NTIA maintains a one-stop portal for licensing filings, public labels, hazard schedule publication, research notifications, and reporting links. Tier 2 and Tier 3 Providers must maintain a regulatory crosswalk for applicable legal regimes. The portal must support submission of Generation Event Log integrity commitments, Logging Service Provider certification applications, Verification API endpoint registration, and Synthetic Media Realism Threshold self-certification filings.
+
+**Section 18. Confidentiality and Handling of Manufacturing Safety Specifications**
+
+Section 18 designates manufacturing safety specifications as confidential commercial information exempt from public disclosure except as otherwise required by law. Limited disclosure to authorized agencies, inspectors, and law enforcement is permitted on a need-to-know basis. Public disclosure must avoid operational details that would materially increase circumvention risk. Generation Event Log data and Verification API query logs under Section 12A(j)(7) are subject to the same protections. Disclosure outside the access levels in Section 12A(i) triggers penalties under this section and Section 12A(m).
+
+**Section 19. Research Safe Harbors; Good-Faith Security Research; Whistleblower Protections**
+
+Section 19 protects good-faith academic research, independent product safety testing, and security research reasonably designed to identify a product hazard, defect, or safety failure from civil or administrative liability under the Act, subject to responsible-disclosure conditions. Research on synthetic media detection, watermark robustness, CIN resilience, provenance tracking, Generation Event Log integrity, and Verification API security is expressly protected on the same terms. Providers and related entities may not retaliate against individuals who report suspected violations, hazards, falsified filings, or adverse product events to appropriate authorities.
+
+Open item: Certified educational lab standards provision — under drafter review for potential patch.
+
+**Section 20. Product Recall and Corrective Action Authority; Product Liability Framework and Defenses; Appeals**
+
+Section 20 authorizes the Agency to order corrective action or product recall where a Covered System presents a substantial risk of serious harm. Systematic Generation Event Logging failure, pervasive CIN embedding failures, or Verification API unavailability may constitute grounds for corrective action. Violation of a product safety standard may be considered evidence of defect under otherwise applicable law. Good-faith conformity efforts, prompt reporting, timely corrective action, and reasonable reliance on accredited inspection may serve as defenses or mitigating factors, except in cases of knowing falsification, willful concealment, or reckless disregard. Final agency determinations are subject to administrative appeal and judicial review.
+
+**Section 21. Jurisdictional Harmony; Preemption; Sectoral Coordination**
+
+Section 21(a) provides that compliance with the Act does not relieve any person of obligations under other federal law. The Agency must avoid duplicating regulation of Covered Systems subject to substantially equivalent requirements under another federal statute and may recognize equivalent compliance.
+
+Section 21(b) preempts state laws imposing conflicting or additional requirements on Providers or Deployers in six categories: registration and licensing; product safety labeling and disclosure; adverse event reporting, surveillance, or corrective action; compelled modification of Covered System outputs based on viewpoint, ideology, political orientation, or religious character; product classifications conflicting with the Act's tier structure; and synthetic media provenance, generation logging, watermarking, or content identification requirements inconsistent with Section 12A.
+
+Section 21(c) preserves generally applicable state contract, tort, consumer protection, privacy, civil rights, and criminal law not specifically directed at AI products; state liability laws for physical injury, death, economic harm, or property damage; and state laws expressly saved by another federal statute.
+
+Section 21(d) provides that the Act does not displace stricter sector-specific federal safety requirements and directs the Agency to coordinate with sector-specific regulators.
+
+**Section 22. Enforcement; Penalties; Injunctive Relief**
+
+Section 22 authorizes enforcement by appropriate federal agencies and the Attorney General. Civil penalties apply to unlicensed Public Release, hazard schedule violations, material falsity in required filings, failure to report serious adverse product events, and violation of recall or corrective action orders. The Attorney General may seek injunctive relief, including emergency suspension of Public Release, upon credible evidence of imminent serious harm. Generation Event Logging and CIN penalties under Section 12A(m) are in addition to penalties authorized here.
+
+**Section 23. Cost Impact, Implementation Reporting, Compliance Assistance, and International Cooperation**
+
+Section 23 directs the Agency to conduct a product conformity cost analysis, report to Congress on implementation, provide compliance assistance for small and midsize entities, and develop an international cooperation framework covering information-sharing, hazard coordination, testing methodologies, traceability, cross-border corrective action, and United States competitiveness. The cost analysis must assess Generation Event Logging compliance costs by Provider size, deployment tier, and volume tier under Section 12A(p), including cost reductions from certified Logging Service Providers and NIST open-source reference implementations. The international framework must address synthetic media provenance standards, Generation Event Log interoperability, CIN compatibility, and mutual recognition of equivalent logging requirements.
+
+**Section 24. Appropriations**
+
+Section 24 authorizes appropriation of such sums as may be necessary to carry out the Act, without specifying a fixed dollar amount.
+
+**Section 25. Effective Dates; Phase-In; Annexes**
+
+Section 25 provides that the Act takes effect on the date of enactment except as otherwise provided in the Act or Annex C. The Annex C phase-in schedule has force of law and governs timing and transitional application of all major implementation obligations. Annexes A, B, and C are incorporated into the Act and construed consistently with its product safety terminology. Nothing in this section delays obligations the Act expressly makes immediately applicable, including scheduled product hazards, serious adverse product events, emergency corrective action, recall, and injunctive relief.
