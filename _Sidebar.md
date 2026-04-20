@@ -18,7 +18,7 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 
 ###  🏛️Governance
 
-[FROM-SANDBOX-TO-PRODUCTION:-THE-REGULATORY-ONRAMP-FOR-ARTIFICIAL-INTELLIGENCE](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/FROM-SANDBOX-TO-PRODUCTION:-THE-REGULATORY-ONRAMP-FOR-ARTIFICIAL-INTELLIGENCE)
+[From Sandbox to Production Scale: The-Regulatory Onramp for Artificial Intelligence](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/FROM-SANDBOX-TO-PRODUCTION:-THE-REGULATORY-ONRAMP-FOR-ARTIFICIAL-INTELLIGENCE)
 
 ###  AIPS-D AI Product Safety and Deployment Act    
 
