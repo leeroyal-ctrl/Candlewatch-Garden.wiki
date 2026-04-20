@@ -18,6 +18,8 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 
 ###  🏛️Governance
 
+[FROM-SANDBOX-TO-PRODUCTION:-THE-REGULATORY-ONRAMP-FOR-ARTIFICIAL-INTELLIGENCE](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/FROM-SANDBOX-TO-PRODUCTION:-THE-REGULATORY-ONRAMP-FOR-ARTIFICIAL-INTELLIGENCE
+
 ###  AIPS-D AI Product Safety and Deployment Act    
 
 Purpose: To establish a national product safety framework for advanced AI systems, applying the strongest safeguards to the highest-risk systems while preserving lower barriers for experimental designs, startups, and smaller innovators.
