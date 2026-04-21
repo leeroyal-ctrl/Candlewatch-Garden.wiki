@@ -207,9 +207,11 @@ Section 18 designates manufacturing safety specifications as confidential commer
 
 **Section 19. Research Safe Harbors; Good-Faith Security Research; Whistleblower Protections**
 
-Section 19 protects good-faith academic research, independent product safety testing, and security research reasonably designed to identify a product hazard, defect, or safety failure from civil or administrative liability under the Act, subject to responsible-disclosure conditions. Research on synthetic media detection, watermark robustness, CIN resilience, provenance tracking, Generation Event Log integrity, and Verification API security is expressly protected on the same terms. Providers and related entities may not retaliate against individuals who report suspected violations, hazards, falsified filings, or adverse product events to appropriate authorities.
+Section 19 shields good-faith academic research, independent product safety testing, security research, and synthetic media/provenance research from civil or administrative liability under the Act, subject to Agency-established responsible-disclosure conditions. Researchers operating within certified environments that conform to federal standards — including the NIST Cybersecurity Framework, NIST SP 800 series, CISA performance goals, and applicable export control regulations — are deemed to satisfy those conditions automatically, with certification overseen by the Agency in consultation with NIST and CISA.
 
-Open item: Certified educational lab standards provision — under drafter review for potential patch.
+Section 19 also establishes a structured coordination framework between AIPS-D and the Federal AI Regulatory Sandbox Program (S. 1750, 119th Congress). During an active SANDBOX waiver, compliance with the written agreement satisfies corresponding AIPS-D obligations; a public crosswalk identifies where the two frameworks overlap; and incident reporting is harmonized through a unified filing pathway. 
+
+Critically, AIPS-D serves as the primary regulated exit ramp from the SANDBOX Program — upon waiver expiration, termination, or revocation, Providers and Deployers transition into the Annex C phase-in schedule based on Tier classification, with credit for substantially equivalent SANDBOX compliance. Providers and related entities may not retaliate against individuals who report suspected violations, hazards, or adverse product events to appropriate authorities.
 
 **Section 20. Product Recall and Corrective Action Authority; Product Liability Framework and Defenses; Appeals**
 
@@ -220,8 +222,8 @@ Section 20 authorizes the Agency to order corrective action or product recall wh
 Section 21(a) provides that compliance with the Act does not relieve any person of obligations under other federal law. The Agency must avoid duplicating regulation of Covered Systems subject to substantially equivalent requirements under another federal statute and may recognize equivalent compliance.
 
 Section 21(b) preempts state laws imposing conflicting or additional requirements on Providers or Deployers in six categories: registration and licensing; product safety labeling and disclosure; adverse event reporting, surveillance, or corrective action; compelled modification of Covered System outputs based on viewpoint, ideology, political orientation, or religious character; product classifications conflicting with the Act's tier structure; and synthetic media provenance, generation logging, watermarking, or content identification requirements inconsistent with Section 12A.
-
-Section 21(c) preserves generally applicable state contract, tort, consumer protection, privacy, civil rights, and criminal law not specifically directed at AI products; state liability laws for physical injury, death, economic harm, or property damage; and state laws expressly saved by another federal statute.
+ 
+Section 21(c) preserves generally applicable state contract, tort, consumer protection, privacy, civil rights, and criminal law not specifically directed at AI products; state liability laws for physical injury, death, economic harm, or property damage; and state laws expressly saved by another federal statute. products; state liability laws for physical injury, death, economic harm, or property damage; and state laws expressly saved by another federal statute.
 
 Section 21(d) provides that the Act does not displace stricter sector-specific federal safety requirements and directs the Agency to coordinate with sector-specific regulators.
 
