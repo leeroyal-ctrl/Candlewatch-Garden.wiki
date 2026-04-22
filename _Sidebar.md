@@ -24,11 +24,32 @@ sary of Terms](Glossary-of-Terms)
 
 AIPS-D: Bill is draft structure complete: making minor changes; preparing Send out supporting documents:
 
-## NIST Packet
+## pre-legislative technical feasibility review packets 
  
-*    [NIST Roles and Obligations](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D:-Summary-of-NIST-Roles-and-Obligations-Under-the-Proposed-Act)
+*    [NIST pre-legislative technical feasibility review](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D:-Summary-of-NIST-Roles-and-Obligations-Under-the-Proposed-Act)
+*    [NTIA]{(_)
+*    [CISA]{(_)
+*    [FTC]{(_)
+*    [OSTP(_)
+ 
+<!--StartFragment-->
+Content | Status
+-- | --
+Full project context | ✅
+Document series format | ✅
+Bill overview for executive summaries | ✅
+Binding terminology | ✅
+Binding tone rules | ✅
+NIST document — completed | ✅
+NTIA — known scope, extraction not begun | ✅
+CISA — known scope, extraction not begun | ✅
+FTC — known scope, extraction not begun | ✅
+OSTP
 
-## DHS-CISA-NITA  Packet
+<!--EndFragment-->
+</body>
+</html>]{(_)
+## DHS-CISA-NTIA  Packet
 
 
 [From Sandbox to Production Scale: The-Regulatory Onramp for Artificial Intelligence](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/FROM-SANDBOX-TO-PRODUCTION:-THE-REGULATORY-ONRAMP-FOR-ARTIFICIAL-INTELLIGENCE)
