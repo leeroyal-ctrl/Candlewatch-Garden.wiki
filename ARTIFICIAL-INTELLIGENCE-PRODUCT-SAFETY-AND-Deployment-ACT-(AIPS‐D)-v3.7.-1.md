@@ -1,5 +1,5 @@
 
-# ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND Deployment ACT (AIPS-D) v3.7. 
+# ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND Deployment ACT (AIPS-D) v3.7.2 
 
 _v3.7.1 — Resolved internal conflict between §12A(j)(8) and §14 ¶2 regarding Verification API security standards lead assignment. Amended §14 ¶2 CISA sentence. Added §12A(n)(1)(N)._
 
