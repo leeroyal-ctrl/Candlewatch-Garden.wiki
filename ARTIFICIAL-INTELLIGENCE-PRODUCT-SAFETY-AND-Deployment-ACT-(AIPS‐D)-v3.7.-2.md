@@ -1,6 +1,8 @@
 
 # ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND Deployment ACT (AIPS-D) v3.7.2 
 
+_v3.7.2 — Transferred Logging Service Provider certification program administration from NIST to the Agency (NTIA). NIST retains authority to develop and publish LSP certification standards under §12A(n)(1)(G). Agency administers certification applications, issuance, periodic renewal, audit, and revocation under §12A(k). Amended §12A(k)(1), §12A(k)(5), §14 ¶2 (two sentences), and §3(a) LSP definition. P-10 withdrawn; §24 general authorization covers Agency costs. Annex C milestone assignments pending review in separate session._
+
 _v3.7.1 — Resolved internal conflict between §12A(j)(8) and §14 ¶2 regarding Verification API security standards lead assignment. Amended §14 ¶2 CISA sentence. Added §12A(n)(1)(N)._
 
 To establish Federal product safety, manufacturer licensing, disclosure, hazard classification, adverse event reporting, corrective action, and recall requirements for certain artificial intelligence products introduced into interstate commerce, and for other purposes.
@@ -107,7 +109,7 @@ Instrumental capability means any capability of a Covered System to access, quer
 
 Large language model means a machine-learned model trained on language or multimodal data and capable of generating, completing, transforming, classifying, or interacting through natural language or other symbolic outputs.
 
-Logging Service Provider means a third-party service certified by NIST under section 12A(k) to provide Generation Event Logging infrastructure on behalf of Providers.
+Logging Service Provider means a third-party service certified by the Agency under section 12A(k), applying technical standards developed by NIST under section 12A(n)(1)(G), to provide Generation Event Logging infrastructure on behalf of Providers.
 
 Manufacturer means a Provider.
 
@@ -492,7 +494,7 @@ The access levels established by this subsection are distinct from the product h
 
 **(k) Logging Service Providers**
 
-(1) NIST shall establish a certification program for Logging Service Providers offering Generation Event Logging infrastructure to Providers of Covered Systems.
+(1) The Agency, applying technical standards developed by NIST under subsection (n)(1)(G), shall establish and administer a certification program for Logging Service Providers offering Generation Event Logging infrastructure to Providers of Covered Systems.
 
 (2) A certified Logging Service Provider shall provide, at minimum—
 
@@ -514,7 +516,7 @@ The access levels established by this subsection are distinct from the product h
 
 (4) Use of a certified Logging Service Provider does not relieve the Provider of ultimate responsibility for compliance with this section.
 
-(5) NIST shall publish Logging Service Provider certification standards within the timeline specified in Annex C. Certification shall be subject to periodic renewal and audit. NIST may revoke certification for material non-compliance.
+(5) NIST shall publish Logging Service Provider certification standards within the timeline specified in Annex C. The Agency shall administer certification applications, issuance, periodic renewal, and audit, applying the standards published by NIST. The Agency may revoke certification for material non-compliance.
 
 (6) The Agency shall maintain a public registry of certified Logging Service Providers accessible through the portal established under section 17.
 
@@ -651,7 +653,7 @@ The product hazard classification thresholds set forth in Annex B shall have for
 
 NTIA shall serve as the lead implementing office for registry operations, hazard scheduling administration, manufacturing safety specification intake, and portal management. The FTC shall enforce relational design and public label accuracy requirements. DHS, acting through CISA, shall coordinate cybersecurity-related hazards and adverse events. NIST shall provide technical standards support. The FCC shall coordinate as appropriate for matters within its jurisdiction. The AI Accountability Interagency Committee is established to support coordinated administration.
 
-For purposes of section 12A: NTIA shall administer Generation Event Log integrity commitment intake through the portal and maintain the Logging Service Provider registry. The FTC shall enforce Generation Event Logging obligations and Content Identification Number requirements as product safety features. NIST shall develop all technical standards specified in section 12A(n) and administer the Logging Service Provider certification program under section 12A(k).DHS, acting through CISA, shall provide cybersecurity consultation to NIST regarding security standards for the Verification API under section 12A(j)(8), and may issue supplemental operational cybersecurity guidance for federal systems interfacing with the Verification API. The AI Accountability Interagency Committee shall coordinate cross-agency access to Generation Event Log data for enforcement purposes and shall establish procedures to prevent duplicative or conflicting access requests.
+For purposes of section 12A: NTIA shall administer Generation Event Log integrity commitment intake through the portal, maintain the Logging Service Provider registry, and administer the Logging Service Provider certification program under section 12A(k). The FTC shall enforce Generation Event Logging obligations and Content Identification Number requirements as product safety features. NIST shall develop all technical standards specified in section 12A(n), including Logging Service Provider certification standards under section 12A(n)(1)(G).DHS, acting through CISA, shall provide cybersecurity consultation to NIST regarding security standards for the Verification API under section 12A(j)(8), and may issue supplemental operational cybersecurity guidance for federal systems interfacing with the Verification API. The AI Accountability Interagency Committee shall coordinate cross-agency access to Generation Event Log data for enforcement purposes and shall establish procedures to prevent duplicative or conflicting access requests.
 
 ## SEC. 15. INDEPENDENT PRODUCT SAFETY INSPECTION.
 
