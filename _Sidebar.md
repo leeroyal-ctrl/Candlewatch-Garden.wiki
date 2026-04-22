@@ -11,7 +11,8 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 
 *   **[Home](Home)**
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
-*   [Glossary of Terms](Glossary-of-Terms)   
+*   [Glos
+sary of Terms](Glossary-of-Terms)   
 
 [Next Prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%9016%E2%80%9026-Restart-promot)
 *   [NIST workflow prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/NIST-Document-workflow-prompt-1)
@@ -20,6 +21,14 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 ---
 
 ###  🏛️Governance
+
+AIPS-D: Bill is draft structure complete: making minor changes; preparing Send out supporting documents:
+
+## NIST Packet
+ 
+
+## DHS-CISA-NITA  Packet
+
 
 [From Sandbox to Production Scale: The-Regulatory Onramp for Artificial Intelligence](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/FROM-SANDBOX-TO-PRODUCTION:-THE-REGULATORY-ONRAMP-FOR-ARTIFICIAL-INTELLIGENCE)
 
