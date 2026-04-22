@@ -26,7 +26,7 @@ AIPS-D: Bill is draft structure complete: making minor changes; preparing Send o
 
 ## pre-legislative technical feasibility review packets 
  
-*    [NIST pre-legislative technical feasibility review](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D:-Summary-of-NIST-Roles-and-Obligations-Under-the-Proposed-Act)
+*    [NIST](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D:-Summary-of-NIST-Roles-and-Obligations-Under-the-Proposed-Act)
 *    [NTIA]{(_)
 *    [CISA]{(_)
 *    [FTC]{(_)
