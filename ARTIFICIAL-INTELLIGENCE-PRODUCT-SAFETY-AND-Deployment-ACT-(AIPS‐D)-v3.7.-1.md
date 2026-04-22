@@ -1,5 +1,7 @@
 
-# ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND Deployment ACT (AIPS-D) v3.7 
+# ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND Deployment ACT (AIPS-D) v3.7. 
+
+_v3.7.1 — Resolved internal conflict between §12A(j)(8) and §14 ¶2 regarding Verification API security standards lead assignment. Amended §14 ¶2 CISA sentence. Added §12A(n)(1)(N)._
 
 To establish Federal product safety, manufacturer licensing, disclosure, hazard classification, adverse event reporting, corrective action, and recall requirements for certain artificial intelligence products introduced into interstate commerce, and for other purposes.
 
@@ -591,6 +593,8 @@ The access levels established by this subsection are distinct from the product h
 
 (M) structured Content Identification Number format specifications, including field definitions, encoding standards, check digit methodology, and version control protocols, ensuring that the structured format is open, interoperable, and compatible with the root index established under subsection (L)
 
+(N) security standards for the Verification API under subsection (j)(8), including protection against denial-of-service attacks, spoofing, unauthorized access, and data manipulation, and assessment methodologies for annual security review of Tier 2 and Tier 3 systems.
+
 (2) NIST shall publish interim standards within the timelines specified in Annex C and final standards within 365 days of the effective date. Interim standards may incorporate or recognize existing open standards where those standards meet the requirements of this section.
 
 (3) NIST may recognize standards developed by other standards bodies, including ISO, IEC, IEEE, and W3C, where materially equivalent.
@@ -647,7 +651,7 @@ The product hazard classification thresholds set forth in Annex B shall have for
 
 NTIA shall serve as the lead implementing office for registry operations, hazard scheduling administration, manufacturing safety specification intake, and portal management. The FTC shall enforce relational design and public label accuracy requirements. DHS, acting through CISA, shall coordinate cybersecurity-related hazards and adverse events. NIST shall provide technical standards support. The FCC shall coordinate as appropriate for matters within its jurisdiction. The AI Accountability Interagency Committee is established to support coordinated administration.
 
-For purposes of section 12A: NTIA shall administer Generation Event Log integrity commitment intake through the portal and maintain the Logging Service Provider registry. The FTC shall enforce Generation Event Logging obligations and Content Identification Number requirements as product safety features. NIST shall develop all technical standards specified in section 12A(n) and administer the Logging Service Provider certification program under section 12A(k). DHS, acting through CISA, shall establish security standards for the Verification API in consultation with NIST. The AI Accountability Interagency Committee shall coordinate cross-agency access to Generation Event Log data for enforcement purposes and shall establish procedures to prevent duplicative or conflicting access requests.
+For purposes of section 12A: NTIA shall administer Generation Event Log integrity commitment intake through the portal and maintain the Logging Service Provider registry. The FTC shall enforce Generation Event Logging obligations and Content Identification Number requirements as product safety features. NIST shall develop all technical standards specified in section 12A(n) and administer the Logging Service Provider certification program under section 12A(k).DHS, acting through CISA, shall provide cybersecurity consultation to NIST regarding security standards for the Verification API under section 12A(j)(8), and may issue supplemental operational cybersecurity guidance for federal systems interfacing with the Verification API. The AI Accountability Interagency Committee shall coordinate cross-agency access to Generation Event Log data for enforcement purposes and shall establish procedures to prevent duplicative or conflicting access requests.
 
 ## SEC. 15. INDEPENDENT PRODUCT SAFETY INSPECTION.
 
