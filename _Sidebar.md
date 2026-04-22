@@ -26,6 +26,7 @@ AIPS-D: Bill is draft structure complete: making minor changes; preparing Send o
 
 ## NIST Packet
  
+*    [NIST Roles and Obligations](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D:-Summary-of-NIST-Roles-and-Obligations-Under-the-Proposed-Act)
 
 ## DHS-CISA-NITA  Packet
 
