@@ -14,6 +14,7 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 *   [Glossary of Terms](Glossary-of-Terms)   
 
 [Next Prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%9016%E2%80%9026-Restart-promot)
+*   [NIST workflow prompt(https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/NIST-Document-workflow-prompt-1)
 ---
 
 ###  🏛️Governance
