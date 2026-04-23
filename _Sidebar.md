@@ -20,6 +20,11 @@ sary of Terms](Glossary-of-Terms)
 *   [NIST workflow III](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/PHASE-3-RESTART-PROMPT)
 ---
 
+
+
+
+
+
 ###  🏛️Governance
 
 AIPS-D: Bill is draft structure complete: making minor changes; preparing Send out supporting documents:
@@ -28,6 +33,7 @@ AIPS-D: Bill is draft structure complete: making minor changes; preparing Send o
  
 *    [NIST](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D:-Summary-of-NIST-Roles-and-Obligations-Under-the-Proposed-Act)
 
+     *    [Generic Opening](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Agency-Opening-Statement)
      *    [NTIA]{(_)
      *    [CISA]{(_)
      *    [FTC]{(_)
