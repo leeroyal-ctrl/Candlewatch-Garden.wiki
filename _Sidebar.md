@@ -36,15 +36,15 @@ AIPS-D: Bill is draft structure complete: making minor changes; preparing Send o
 <!--StartFragment-->
 Content | Status
 -- | --
-Full project context | ✅
-Document series format | ✅
-Bill overview for executive summaries | ✅
-Binding terminology | ✅
-Binding tone rules | ✅
-NIST document — completed | ✅
-NTIA — known scope, extraction not begun | ✅
-CISA — known scope, extraction not begun | ✅
-FTC — known scope, extraction not begun | ✅
+Full project context | 
+Document series format | 
+Bill overview for executive summaries | 
+Binding terminology | 
+Binding tone rules | 
+NIST document — completed | 
+NTIA — known scope, extraction not begun | 
+CISA — known scope, extraction not begun | 
+FTC — known scope, extraction not begun | 
 OSTP
 
 <!--EndFragment-->
