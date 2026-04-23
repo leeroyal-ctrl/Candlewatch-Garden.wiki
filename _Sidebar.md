@@ -27,27 +27,15 @@ AIPS-D: Bill is draft structure complete: making minor changes; preparing Send o
 ## pre-legislative technical feasibility review packets 
  
 *    [NIST](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D:-Summary-of-NIST-Roles-and-Obligations-Under-the-Proposed-Act)
-*    [NTIA]{(_)
-*    [CISA]{(_)
-*    [FTC]{(_)
+
+     *    [NTIA]{(_)
+     *    [CISA]{(_)
+     *    [FTC]{(_)
 *    [Dir, Legislative Director, Commerce Committee (_)
+
 *    [OSTP(_)
  
-<!--StartFragment-->
-Content | Status
--- | --
-Full project context | 
-Document series format | 
-Bill overview for executive summaries | 
-Binding terminology | 
-Binding tone rules | 
-NIST document — completed | 
-NTIA — known scope, extraction not begun | 
-CISA — known scope, extraction not begun | 
-FTC — known scope, extraction not begun | 
-OSTP
 
- 
 ## DHS-CISA-NTIA  Packet
 
 
