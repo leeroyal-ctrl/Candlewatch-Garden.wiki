@@ -37,7 +37,7 @@ AIPS-D: Bill is draft structure complete: making minor changes; preparing Send o
      *    [NTIA]{(_)
      *    [CISA]{(_)
      *    [FTC]{(_)
-*    [Dir, Legislative Director, Commerce Committee (_)
+*    [Dir, Legislative Director, Commerce Committee (https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Director--Opening-Statement)
 
 *    [OSTP(_)
  
