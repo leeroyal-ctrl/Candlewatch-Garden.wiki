@@ -47,9 +47,7 @@ CISA — known scope, extraction not begun |
 FTC — known scope, extraction not begun | 
 OSTP
 
-<!--EndFragment-->
-</body>
-</html>]{(_)
+ 
 ## DHS-CISA-NTIA  Packet
 
 
