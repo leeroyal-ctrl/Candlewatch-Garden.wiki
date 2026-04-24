@@ -29,6 +29,8 @@ sary of Terms](Glossary-of-Terms)
 
 AIPS-D: Bill is draft structure complete: making minor changes; preparing Send out supporting documents:
 
+[Why we need this bill](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Why-we-need-this-BIll)
+
 ## pre-legislative technical feasibility review packets 
 
 *    [AIPS-D deployment Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Submission--Library)
