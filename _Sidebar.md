@@ -30,6 +30,8 @@ sary of Terms](Glossary-of-Terms)
 AIPS-D: Bill is draft structure complete: making minor changes; preparing Send out supporting documents:
 
 ## pre-legislative technical feasibility review packets 
+
+*    [AIPS-D deployment Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Submission--Library)
  
 *    [NIST](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D:-Summary-of-NIST-Roles-and-Obligations-Under-the-Proposed-Act)
 
