@@ -1,7 +1,5 @@
 
-# ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND Deployment ACT (AIPS-D) v3.7.2 
-
-_v3.8 — 
+# ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND Deployment ACT (AIPS-D) v3.8
 
 To establish Federal product safety, manufacturer licensing, disclosure, hazard classification, adverse event reporting, corrective action, and recall requirements for certain artificial intelligence products introduced into interstate commerce, and for other purposes.
 
@@ -202,7 +200,7 @@ This subsection does not limit the Agency's authority to require product safety 
 
 ## SEC. 5. UNIVERSAL MANUFACTURING SAFETY OBLIGATION.
 
-A Provider shall not manufacture, release, or maintain a Covered System that contains a design defect, manufacturing defect, prohibited product characteristic, or inadequate product safety features such that the product presents an unreasonable risk of serious harm in light of product capabilities, hazard classification, foreseeable use and misuse, feasible design safety measures, current knowledge, and applicable product safety standards.
+A Deployer shall not manufacture, release, or maintain a Covered System that contains a design defect, manufacturing defect, prohibited product characteristic, or inadequate product safety features such that the product presents an unreasonable risk of serious harm in light of product capabilities, hazard classification, foreseeable use and misuse, feasible design safety measures, current knowledge, and applicable product safety standards.
 
 ## SEC. 6. PRODUCT SAFETY LABEL; MANUFACTURING SAFETY SPECIFICATIONS.
 
