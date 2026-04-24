@@ -1,8 +1,3 @@
- 
-
-## Redraft — Final with S. 1750 Reference
-
----
 
 **ARTIFICIAL INTELLIGENCE PRODUCT SAFETY — DEPLOYMENT**
 
@@ -20,7 +15,4 @@ AIPS-D applies a consumer product safety regulatory model to deployed AI systems
 
 It does not regulate research. It does not restrict model development. It governs the point of deployment — the moment an AI system's output reaches a human being — because that is where consumer harm occurs, and that is where product safety regulation has always applied.
 
-We are bringing you a pre-publication bill that leverages proven strategies and proven structure to make our world safer, give consumers confidence in the technology, equip insurers and enterprises, and innovators to build on a foundation of trust. We have submitted consultation documents to the National Institute of Standards and Technology, the National Telecommunications and Information Administration, the Federal Trade Commission, and the Cybersecurity and Infrastructure Security Agency, asking each to review the roles and obligations this bill contemplates for their respective organizations. We believe this bill gives AI a practical off-ramp to scale products safely that S. 1750 does not currently provide. We are open to correction, open to change, and open to an eventual handoff if this approach furthers the chance of S. 1750 being introduced. The documents that follow present the complete legislative framework, its technical architecture, and the results of those consultations. We respectfully ask for your review.
----
-
-**Ready to close this session?**
+We are bringing you a pre-publication bill that leverages proven strategies and proven structure to make our world safer, give consumers confidence in the technology, equip insurers and enterprises, and innovators to build on a foundation of trust. We have submitted consultation documents to the National Institute of Standards and Technology, the National Telecommunications and Information Administration, the Federal Trade Commission, and the Cybersecurity and Infrastructure Security Agency, asking each to review the roles and obligations this bill contemplates for their respective organizations. We believe this bill gives AI a practical off-ramp to scale products safely that S. 1750 does not currently provide. We are open to correction, open to change, and open to an eventual handoff if this approach furthers the chance of S. 1750 being introduced. The documents that follow present the complete legislative framework, its technical architecture, and the record of our request for consultations. We respectfully ask for your review.
