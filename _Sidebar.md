@@ -47,7 +47,7 @@ AIPS-D: Bill is draft structure complete: making minor changes; preparing Send o
  
 
 ## DHS-CISA-NTIA  Packet
-
+[Shadow Capacity Tracking](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Shadow-Capability-Tracking-Compliance-Pathway)
 
 [From Sandbox to Production Scale: The-Regulatory Onramp for Artificial Intelligence](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/FROM-SANDBOX-TO-PRODUCTION:-THE-REGULATORY-ONRAMP-FOR-ARTIFICIAL-INTELLIGENCE)
 
