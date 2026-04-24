@@ -1,9 +1,7 @@
 
 # ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND Deployment ACT (AIPS-D) v3.7.2 
 
-_v3.7.2 — Transferred Logging Service Provider certification program administration from NIST to the Agency (NTIA). NIST retains authority to develop and publish LSP certification standards under §12A(n)(1)(G). Agency administers certification applications, issuance, periodic renewal, audit, and revocation under §12A(k). Amended §12A(k)(1), §12A(k)(5), §14 ¶2 (two sentences), and §3(a) LSP definition. P-10 withdrawn; §24 general authorization covers Agency costs. Annex C milestone assignments pending review in separate session._
-
-_v3.7.1 — Resolved internal conflict between §12A(j)(8) and §14 ¶2 regarding Verification API security standards lead assignment. Amended §14 ¶2 CISA sentence. Added §12A(n)(1)(N)._
+_v3.8 — 
 
 To establish Federal product safety, manufacturer licensing, disclosure, hazard classification, adverse event reporting, corrective action, and recall requirements for certain artificial intelligence products introduced into interstate commerce, and for other purposes.
 
@@ -80,6 +78,8 @@ Academic Research Deployment means deployment of a Covered System by or under th
 Agency means the lead Federal implementing authority designated under section 14, acting through NTIA except to the extent this Act assigns a specific function to another Federal agency or officer.
 
 Agentic system means a Covered System configured to initiate, coordinate, recommend, or execute multi-step actions, including through instrumental capabilities or connected services, with reduced real-time human direction.
+
+Agnostic Capability Provenance Record (ACPR) means a continuously maintained, tamper-evident, and independently verifiable record associated with a Covered System that documents the system's certified capability state, including its model lineage, configuration parameters, tool or external system integrations, autonomy level, safety constraints, and any material modifications over time. The ACPR shall be technology-neutral in implementation and shall be sufficient to establish whether a Covered System's deployed capabilities remain consistent with its certified configuration under this Act.
 
 Constructive instrumental capability means a capability that a Covered System is designed, architected, marketed, documented, or configured to support, enable, facilitate, or invite the addition of instrumental capabilities by users, deployers, third-party developers, or plugin or extension providers, regardless of whether any instrumental capability has been activated or integrated at the time of classification or registration.
 
@@ -166,6 +166,8 @@ Serious harm means—
 (j) other harm of comparable gravity to the foregoing, whether to an individual, a group, or the public.
 
 For purposes of this definition, "significant" means harm that is more than de minimis and that a reasonable person would regard as materially affecting the interests, welfare, rights, or safety of the persons or public concerned. The enumeration of categories in this definition does not limit the generality of subparagraph (j). This definition shall be construed consistently with the harm categories addressed in the Prohibited Operational Characteristics Schedule (Annex A) and with the serious physical injury or death standard established in Annex B-1, Section B-1.8.4.
+
+Shadow Capability Tracking System means an automated, continuously operational monitoring system deployed alongside a Covered System that detects and records material changes in system capability, including emergent capability growth, in a manner sufficient to support ACPR reconciliation and Tier classification integrity under this Act and Annex B-1. Such a system may, but is not required to, infer capability changes from indirect indicators. Where a conforming Shadow Capability Tracking System is continuously active for a Covered System subject to ongoing capability assessment under this Act, it shall satisfy the ongoing capability assessment obligation and preclude the requirement for scheduled capability audits otherwise applicable, except that independent third-party remote audit requirements shall not be affected. A Shadow Capability Tracking System shall be auditable, tamper-evident, and conformant with technical standards established by NIST under section 12A(n). This definition shall not apply to Tier 0 systems or systems operating within a qualified research environment under section 19.
 
 Synthetic Media Realism Threshold means the capability standard defined in section 12A(b) at which a Covered System's synthetic media outputs trigger Generation Event Logging obligations.
 
