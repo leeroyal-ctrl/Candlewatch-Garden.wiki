@@ -1,1 +1,1 @@
-(Human) Eugene Royal
+Eugene S. Royal Jr.
