@@ -400,6 +400,142 @@ Technology-neutral. This Annex applies to whatever AI looks like in the future �
 Misuse counts. Classification isn't limited to intended use. Foreseeable misuse and foreseeable failure modes can be considered when determining a system's tier.
 Effective date. This version (B-1 v3.2-d2) only takes effect when formally adopted through Annex B and the Act.
 
+# ANNEX C
+
+## Annex C, Section C.1 — Purpose, Scope, and Legal Effect
+What this section does:
+Annex C is the master rollout schedule for the entire AIPS-D Act. It tells everyone — manufacturers, the agency, and the public — what kicks in, when, and in what order.
+Key points:
+
+* This Annex covers the timeline for everything: licensing, safety labels, testing, inspections, event reporting, surveillance, the online portal, Generation Event Logging (tracking AI-created content), and more.
+* It operates within the five-tier hazard system (Tiers 0–4) established in the Act and Annex B. The higher the tier, the sooner and stricter the requirements.
+* Tier 4 (most dangerous) and Tier 3 face the earliest, heaviest obligations. Tier 1 gets a lighter path. Tier 0 (minimal risk) gets the least burden.
+* This Annex is about product safety and timing only — it does not authorize regulating speech, journalism, art, religion, or the content AI produces.
+* If the main Act says something takes effect immediately, this schedule cannot delay it.
+* If a deadline mentions Tiers 1–3 but doesn't mention Tier 0 or 4: Tier 4 defaults to Tier 3's deadline (or stricter), and Tier 0 defaults to Tier 1's deadline (or lighter).
+
+## C.2. General Phase-In Rules
+What this section does:
+This lays out the ground rules for how the entire rollout schedule works — the basic principles that apply across all the specific deadlines coming later in Annex C.
+Key points:
+
+* Default start date: Unless stated otherwise, everything in the Act goes live the day it's signed into law.
+* How deadlines are counted: All timelines (like "within 18 months") are measured from the date the Act is enacted, unless a specific section says differently.
+* Rollout order by tier: The most dangerous systems go first. Tier 4 → Tier 3 → Tier 2 → Tier 1 → Tier 0. The only exception is if a rule explicitly applies to everyone at once or is triggered by a serious hazard.
+* New vs. existing products: There's a difference between AI systems launched after a deadline hits and ones already on the market. Existing products get transition time, but they're still immediately subject to hazard reporting, recalls, and enforcement.
+* Good-faith grace period: During the transition, the agency will prioritize helping companies comply — offering guidance, notices, and chances to fix problems voluntarily. But this doesn't protect anyone acting in bad faith, lying, or creating serious danger.
+* No gaming the system: Companies can't dodge these rules by splitting up releases, calling a public launch "private testing," or using any other trick to avoid compliance.
+
+## C.3. Immediate Obligations on Enactment
+
+This section lists the rules that go into effect immediately — day one — the moment the Act is signed into law. No grace period, no phase-in.
+
+Key points:
+
+Three sections activate instantly for ALL tiers (0–4):
+
+* Section 5 — the universal duty to build AI products safely.
+* Section 8 — protections against prompt-injection attacks and system integrity failures.
+* Section 9 + Annex A — the prohibited hazards list (things AI systems must never do).
+* Note: Generation Event Logging (tracking AI outputs) is NOT immediate — that gets its own gradual rollout later in Part C.20.
+* 72-hour serious event reporting starts immediately: If a company becomes aware of a serious harmful incident involving their AI, they must report it within 72 hours — no exceptions, no delays. Once the logging system is live, tampering with that logging system also counts as a serious reportable event.
+* Emergency response for the worst hazards starts immediately: If a company learns their AI is involved in catastrophic harm — things like mass violence, critical infrastructure attacks, child exploitation material, serious election interference, or major cyberattacks — they must immediately take steps to contain the situation and preserve all records, logs, test data, and related documentation.
+
+Bottom line: The most critical safety obligations and the worst-case-scenario rules don't wait. Everything else phases in, but these apply from day one.
+
+C.4. Initial Federal Implementation Milestones
+This is the government's to-do list for the first 150 days after the Act is signed. It sets hard deadlines for the federal agencies to get their own house in order so companies can actually comply.
+
+Key points:
+
+* 30 days: NTIA publishes an initial notice with compliance dates, temporary submission methods, contact info, and guidance on how Generation Event Logging will be phased in.
+* 60 days: The Agency publishes plain-language guidance covering everything — licensing, labels, testing, inspections, logging, open-source rules, and more.
+* 90 days: The Agency releases standard forms and templates for all major submissions (licensing, labels, event reports, tier classifications, logging attestations, etc.). Also by 90 days: NIST publishes technical standards for all 11 categories related to Generation Event Logging — covering log formats, content IDs, verification APIs, and more. High-tier standards are prioritized.
+* 120 days: The Agency publishes testing and inspection protocols for Tiers 2–4. NIST also kicks off a research program on identifying AI-generated text.
+* 150 days: NIST releases a free, open-source toolkit so smaller companies and open-source developers can comply with logging requirements without building everything from scratch.
+* Important safeguards:
+
+If NIST doesn't have enough funding, they can get up to 60 extra days — but no more.
+The Agency can issue additional guidance anytime, but missing guidance doesn't excuse compliance unless it's literally impossible without a form or tool the government hasn't provided yet.
+
+##C.5. One-Stop Portal and Submission Readiness
+This section sets the timeline for building and launching the online portal — the central hub where companies submit all their paperwork, filings, and compliance documents.
+
+Key points:
+
+* 120 days: The portal goes live with core functions for the highest-risk systems — accepting Tier 4 and Tier 3 licensing filings, safety labels, safety specs, serious event reports, transition filings, and logging attestations.
+* After launch, features roll out gradually: Lower-tier submission workflows, public search tools, inspection coordination, and logging dashboards get added over time — but the high-hazard basics must be ready by day 120.
+* Section 12A logging features have their own deadlines:
+* Day 120: Logging attestation intake
+* Day 150: Logging service provider certification & realism threshold self-certification
+* Day 180: Verification API registry
+* Day 210: Log integrity monitoring dashboard
+* Day 240: Volume tier reporting and tracking
+* Before the portal is ready: Companies can still submit filings through temporary secure methods outlined in the interim notice — and those submissions count as on time.
+
+* If the government isn't ready: If a company literally cannot comply because the portal, a required form, or a NIST standard doesn't exist yet, the deadline pauses until the government provides the necessary tool. But this never excuses immediate safety obligations like serious event reporting.
+
+Annex C, Section C.6 — Manufacturer Licensing Phase-In
+This section sets the timeline for when AI companies must have a license before publicly releasing a new AI system. It rolls out tier by tier.
+Key points:
+
+Tier 4 & Tier 3 — Day 120: Highest-risk systems need a license (or a pending application) before any new public release. If the system creates realistic * synthetic media, the application must also include logging and content ID certifications.
+* Tier 2 — Day 210: Same requirement kicks in for standard-risk systems.
+* Tier 1 — Day 300: Lower-risk systems must comply, but through a lighter, self-certification process. Synthetic media logging attestations use a streamlined pathway.
+* Tier 0 — Day 300: Minimal-risk systems get the easiest path possible — potentially just a simple notification or registration. If a Tier 0 system doesn't generate realistic content, the bar is very low.
+
+Important protections:
+* Pending applications count: If a company files a complete application on time, they can keep operating while it's reviewed — unless the Agency determines there's a serious safety risk.
+* Research is protected: Internal research and academic research deployments don't need a license. However, they still must follow the prohibited hazards list (Annex A), and once Generation Event Logging goes live, academic deployments creating realistic synthetic media must still log — unless the Agency creates a research-specific exemption.
+
+##  Section C.7 — Product Safety Labels & Manufacturing Safety Specs Phase-In
+This section sets the timeline for when AI companies must publish public safety labels (think nutrition labels for AI) and file confidential manufacturing safety specs before releasing a new system.
+
+Key points:
+
+* Tier 4 & Tier 3 — Day 150: Must have a public safety label AND file manufacturing safety specs before any new release. If the system creates realistic synthetic media, the label must also disclose logging details, the verification API endpoint, and content ID methods.
+* Tier 2 — Day 240: Same requirements, including synthetic media disclosures if applicable.
+* Tier 1 — Day 330: Must publish a safety label, but no manufacturing specs required unless the system is agentic (can take real-world actions). Synthetic media disclosures still apply if relevant.
+* Tier 0 — Day 330: Same timeline as Tier 1. No specs required unless agentic. If the system doesn't generate realistic content, the Agency can allow a simplified label format.
+* Important safeguards:
+* Already-released systems aren't automatically illegal just because they launched before the Act — but they must meet transition deadlines (covered later in Part C.12) and address serious hazards in the meantime.
+* Labels must stay current: If anything material changes — tier level, hazard profile, capabilities, logging setup, content ID methods — the company has 30 days max to update the label or specs.
+
+##  C.8 — Pre-Market Product Safety Testing Phase-In
+This section sets the timeline for when AI systems must undergo safety testing before they're released to the public — like crash-testing a car before it hits the road.
+
+Key points:
+
+* Tier 4 & Tier 3 — Day 150: Must complete pre-market safety testing before any new public release. If the system creates realistic synthetic media, testing must also verify that the logging system works properly, content IDs meet NIST standards, and the verification API returns accurate information.
+* Tier 2 — Day 240: Same requirement kicks in, including logging chain validation for synthetic media systems.
+* Tier 1 — No mandatory pre-market testing unless the system gets reclassified to a higher tier or doesn't actually qualify as Tier 1.
+* Tier 0 — No mandatory pre-market testing. However, the Agency can still require testing if there's credible evidence a system was wrongly classified as Tier 0.
+
+Important safeguards:
+* Existing systems already on the market don't need full testing just because the Act passed — but they must undergo transition testing, targeted testing after major changes, and ongoing post-market surveillance.
+* Major updates count as new releases: If a company significantly changes a system's capabilities, autonomy, scale, synthetic media functions, logging setup, or hazard level, it's treated as a brand-new release requiring full testing — unless the Agency approves a narrower testing path.
+
+## Section C.9 
+establishes when AI providers must begin reporting dangerous incidents and monitoring their systems after release — and makes clear that one critical rule is never delayed.
+
+he 72-hour serious event reporting rule applies immediately. If an AI system causes a serious adverse event, providers must report it within 72 hours — no exceptions, no phase-in. Notably, any tampering with, disabling, or bypassing logging systems or content ID embedding is itself classified as a serious event once a provider's logging obligations begin.
+
+Ongoing surveillance duties phase in by tier. Tier 4 and Tier 3 providers must have full post-market surveillance programs running by Day 150. Tier 2 follows at Day 240. Both must also monitor the integrity of event logs and content IDs for synthetic media systems. Tier 1 providers must maintain baseline detection, documentation, and reporting procedures by Day 330 — but aren't held to higher-tier surveillance standards unless reclassified. Tier 0 providers must, at minimum, accept complaints and preserve records by Day 330.
+
+Systems already on the market must have baseline complaint intake, incident review, and escalation procedures in place by Day 150 — including log integrity monitoring for synthetic media systems once logging obligations activate.
+
+## Section C.10 
+lays out how AI systems get assigned a risk tier (Tier 0–4) and what happens when that classification needs to change — essentially the system for labeling how dangerous an AI product is.
+
+* From Day 1, the FORGE method controls classification. Annexes B and B-1 provide the framework, including criteria, decision rules, and the distinction between a model and its deployment.
+* Providers must propose their own tier. For new systems released after enactment, the provider submits a proposed tier alongside required filings. For systems already on the market, the provider submits a proposed tier by the transition deadline in Part C.12. Both must disclose whether the system meets the Synthetic Media Realism Threshold and, if so, identify a logging compliance pathway.
+* The provider's proposed tier holds — temporarily. The system operates under the provider's classification unless the Agency finds credible evidence justifying higher-tier treatment. The Agency can impose interim upgrades pending formal review.
+* If reclassified upward, providers get 30 days to comply with new obligations, though the Agency can shorten that window for urgent risks. If reclassification triggers new logging requirements, the later of the 30-day window or the Part C.20 phase-in deadline applies.
+* Repeat problems can force a reclassification review — including recurring serious events, repeated safety label deviations, or logging failures.
+
+
+
+
 ***************************
 What the bill does and does not do
 
