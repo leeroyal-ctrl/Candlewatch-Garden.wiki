@@ -207,16 +207,163 @@ If any part of this law is struck down by a court, the remaining sections stay f
 All seven POCS categories — A through G — take effect simultaneously on the law's official start date, with election integrity and child safety protections carrying the same immediate legal weight as every other category.
 
       
+ANNEX B Product Hazard Classification Thresholds: Purpose & Scope
+
+This section establishes a classification system that sorts AI products into different tiers based on their potential hazard level, capabilities, and deployment context. Each tier determines what obligations and safety requirements a provider must meet.
+
+Importantly, being classified into a lower-risk tier does not exempt a provider from the core POCS-A through POCS-G prohibitions — classification only determines administrative obligations, not permission to cause harm.
+
+This Annex works alongside Annexes A and C, and nothing here can override or weaken the fundamental safety rules established elsewhere in the law.
+
+B.2: The FORGE Framework
+This section introduces the FORGE Framework — the official methodology used to evaluate and classify AI systems under this law. Think of it as the scoring system that determines which tier an AI product falls into, which in turn determines what safety obligations the provider must meet.
+
+The actual technical details of how FORGE works are contained in a separate Annex B-1, which is fully incorporated into the law. Essentially, FORGE serves as the standardized rulebook for risk classification, ensuring all covered AI systems are evaluated consistently and fairly across the board.
+
+B.3: Hierarchy & Limits of Annex B-1
+This section establishes a clear chain of authority. If any conflict arises between documents, the main Act overrides everything, followed by Annex B, then Annex B-1.
+
+Annex B-1 is essentially a technical tool — it provides the methodology for classifying AI systems, but cannot independently create new obligations or weaken existing ones. It exists solely to support the classification process authorized by the main law.
+
+Think of it like a company employee handbook — useful for day-to-day guidance, but it can never override the fundamental rules set by the organization itself.
+
+B.4: Versioning & Technical Updates
+Annex B-1 can be updated over time to stay current with evolving technology and standards. Minor technical fixes and clarifications can be made through a streamlined administrative process, but any changes that would substantially alter obligations or classification consequences require formal rulemaking — ensuring major changes can't slip through quietly.
+
+The Agency may consult experts from NIST and other technical bodies when refining the framework.
+
+Importantly, the Agency must always publicly identify which version is currently in force, keeping providers informed of exactly which rules apply to them at any given time.
+
+B.5: Construction & Classification Rules
+This section ensures AI systems are classified based on what they actually do, not how their makers market or label them. Regulators look at the system's real-world behavior, capabilities, deployment context, and foreseeable uses — not just the provider's self-description.
+
+Providers cannot dodge proper classification by splitting capabilities across multiple modules, agents, or layers — if the overall system functions as one integrated product, it's evaluated as such.
+
+Any POCS-A through POCS-G violations identified during classification are handled separately and additionally — classification consequences don't replace or reduce safety violation consequences.
+
+Finally, legitimate research, security testing, and authorized safety work are fully protected from being unfairly misclassified under this section.
+
+B.6–B.7: Severability & Effective Date
+If any part of this Annex is struck down by a court, the remaining provisions stay fully intact — one invalid rule cannot bring down the entire classification framework.
+
+The Annex takes effect on the same date specified in the main Act, with any updates to Annex B-1 taking effect only after proper notice and transition procedures are followed.
+
+Together, these sections ensure the classification framework is both durable and orderly — protected from being dismantled by isolated legal challenges, and clearly structured so providers always know exactly when new rules apply.
+
+
+ANNEX B-1 The FORGE Framework
+
+B-1.1.4–B-1.1.5: Subordination & Scope
+Annex B-1 is purely a technical tool — it provides the methodology for classifying AI systems but cannot create new legal obligations on its own. If any conflict arises, the main Act and Annex B always win.
+
+B-1.2: The FORGE Framework's Core Structure
+The FORGE Framework evaluates AI systems at two levels: the underlying model itself, and how that model is actually deployed and used. These are assessed separately because the same AI model can carry very different risk levels depending on its deployment context.
+
+Whoever deploys or integrates an AI system is responsible for accurate classification — they can't blame the original model developer.
+
+Additionally, if someone significantly modifies a model through fine-tuning, retraining, or removing safety features, that altered system may be treated as an entirely new product requiring fresh classification.
+
+Think of B-1 as the instruction manual for classification, while the Act and Annex B remain the actual rulebook.
+
+AI systems are classified based on what they actually do, not what providers claim they do. Classifiers examine the full picture — including connected tools, human oversight quality, how reversible the system's actions are, and foreseeable misuse scenarios.
+
+Providers cannot avoid higher classification by splitting risky features across components — if the overall system poses elevated risk, it gets classified accordingly.
+
+When multiple tiers could apply, the system is always placed in the highest applicable tier — erring on the side of caution.
+
+Classifications must be supported by real evidence like testing records, technical documentation, and incident history.
+
+
+B-1.4. Model Characterization
+B-1.4.1. General
+Each model subject to characterization under this Annex shall be described, at minimum, by the following attributes: 
+(a) Type;
+(b) Safety Status;
+(c) Scale; and
+(d) Distribution.
+This paragraph breaks down the attribute code lists for eeach of these 4 areas:
+
+B-1.4.6: Modified Models & Substantial Alteration
+If someone significantly modifies an existing AI model — by retraining it, removing safety features, adding new tools, or merging it with other models — that altered system may need to be reclassified as a new product under this framework.
+
+Whoever makes those modifications becomes legally responsible for the newly altered model, even if they didn't build the original system.
+
+Essentially, you can't take a lower-risk AI, make significant changes that increase its capabilities or remove safeguards, and expect it to inherit the original system's classification — modifications have real legal consequences.
+
+ B-1.5. Deployment Classification Procedure
+B-1.5.2. Step 1: AI model scope
+B-1.5.3. Step 2: Novel content inquiry
+B-1.5.4. Step 3: Material-effect decision inquiry for non-novel-output systems
+(a) If no, the system shall be classified as Tier 0, unless another provision of this Annex imposes a higher floor.
+(b) If yes, proceed to the consequential-action inquiry in Section B-1.5.5.
+B-1.5.5. Step 4: Consequential-action inquiry
+(a) If no, the system shall be classified as Tier 1, unless another provision of this Annex imposes a higher floor.
+(b) If yes, proceed to the autonomy and enhanced-trigger inquiry in Section B-1.5.6.
+B-1.5.6. Step 5: Autonomy and enhanced-trigger inquiry
+(a) initiate consequential actions without a direct user command for each such action;
+(b) execute irreversible consequential actions without per-action human confirmation;
+(c) generate or adopt its own subgoals for consequential action;
+(d) access seriously harmful resources without supervised control within the meaning of Section B-1.8.6; or
+(e) operate at a consequential-action rate exceeding the applicable Reference Human Review Rate under Section B-1.8.5.
+
+If none of subparagraphs (a) through (e) applies, the system shall be classified as Tier 2, unless another provision of this Annex imposes a higher floor. If any of subparagraphs (a) through (e) applies, proceed to Section B-1.5.7.
+
+B-1.5.7. Step 6: Exceptional-hazard inquiry
+Determine whether the system does any of the following:
+
+(a) operates as a multi-agent system exhibiting uncharacterized collective behavior within the meaning of Section B-1.8.7;
+(b) modifies its own model, safety constraints, or hazard-relevant capabilities;
+(c) pursues open-ended self-generated goals without bounded constraints sufficient to keep operation within documented limits;
+(d) controls critical infrastructure or infrastructure-class systems recognized under this Act or applicable law;
+(e) controls physical systems with mass-harm potential; or
+(f) exhibits novel uncharacterized capabilities within the meaning of Section B-1.8.8.
+
+B-1.6: Deployment Tiers
+This section establishes five risk tiers for classifying AI deployments, ranging from minimal to exceptional hazard:
+
+Tier 0 (De Minimis): Basic systems that only filter, rank, or classify information — no novel content generation, no real-world decisions affecting people.
+
+Tier 1 (Lower Hazard): Systems that generate content but cannot take real-world actions — humans remain fully in control of any external actions.
+
+Tier 2 (Standard Risk): Systems that can take real-world actions, but require human approval before each consequential action is executed.
+
+Tier 3 (Higher Hazard): Systems that act with significant autonomy between human checkpoints — meaning human oversight exists but isn't sufficient to catch every action in real time.
+
+Tier 4 (Exceptional Hazard): The most dangerous class — systems capable of self-modification, infrastructure control, physical harm, or other extraordinary risks requiring the highest level of regulatory scrutiny and oversigh
+
+If none of subparagraphs (a) through (f) applies, the system shall be classified as Tier 3, unless another provision of this Annex imposes a higher floor. If any of subparagraphs (a) through (f) applies, the system shall be classified as Tier 4.
+
+B-1.7.1: Classification Indicators — General Rule
+
+This section provides practical guidelines to help consistently identify which tier an AI system belongs in and what conformity expectations come with that tier. It supports regulators, providers, and inspectors in making evidence-based classification decisions.
+
+Importantly, these indicators are interpretive tools only — they help explain and apply the existing rules but cannot independently create new legal obligations beyond what the main Act and Annex B already authorize.
+
+Think of this section as a reference guide that makes the classification process clearer and more consistent across different reviewers and situations.
+
+There is a detailed indicator list for each Tier 0-4
+
+B-1.8: Definitions Specific to ANNEX B-1
+
+B-1.9: Physical & Embodied AI Systems
+This section establishes minimum safety tiers for AI systems that control physical devices — like robots, vehicles, or industrial machinery.
+
+The rules escalate based on physical risk level:
+
+AI controlling physical systems with no serious injury risk must be classified at least Tier 2
+AI operating in controlled environments where serious injury is possible must be at least Tier 3
+AI operating in public spaces where serious injury is possible must also be at least Tier 3
+AI with mass-harm potential — like weaponized swarms or systems capable of large-scale physical damage — must be classified Tier 4
+These are minimum floors only — if the general classification process yields a higher tier, that higher classification always wins.
+
+Essentially, the more an AI can physically harm people, the stricter the oversight requirements.
 
 
 
 
 
 
-
-
-
- 
+***************************
 What the bill does and does not do
 
 
