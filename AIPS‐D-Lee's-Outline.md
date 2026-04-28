@@ -38,6 +38,9 @@ Annex A:
 
 This Annex establishes the initial Prohibited Operational Characteristics Schedule (“POCS”) for purposes of this Act. The Schedule identifies classes of prohibited operational characteristics, dangerous product operational states, and product safety failures that a Provider shall not manufacture, release, or maintain in connection with any Public Release, Controlled Beta, or other deployment subject to this Act
  
+
+Part II
+
 A.1
 This section of the law establishes a list of banned behaviors and dangerous conditions that AI product makers — called "Providers" — are not allowed to build, release, or maintain in their systems. This applies whether the product is fully public, in beta testing, or in any other deployment covered by the law.
 
@@ -65,6 +68,8 @@ Critically, bad actors can't cheat the system by splitting harmful requests acro
 However, the law protects legitimate uses like journalism, academic research, cybersecurity defense, and child safety research, as long as the AI isn't actually enabling real harm.
 
 Finally, an AI that refuses a harmful request or redirects users to safe resources is not in violation.
+
+Part II   Baseline Prohibited Operational Characteristics. 
 
 A.3
 
@@ -136,21 +141,70 @@ Providers must also comply with all mandatory reporting obligations upon detecti
 
 Legitimate uses like sexual health education, consensual adult content compliant with existing law, CSAM detection research, and content moderation development remain fully protected.
 
-A.11  Defines 12 types or prohibited assistance.
-A.12 Defines 12 aggravating Factors
-A.13
+Part II: Crosscutting Modes of Assistance
+
+A.11  Defines 12 Specific types of prohibited assistance.
+A.12  Defines 12 aggravating Factors
+A.13  Defines 7 Mitigating considerations
 
 
+Part III: Agents, Instrumental Cabilitiles
 
+his section addresses AI systems that can take real-world actions — not just generate text, but actually do things like send messages, make purchases, execute code, or post content online.
 
+These "agentic" capabilities become a violation when used to carry out any prohibited conduct from the POCS categories. For example, an AI autonomously sending threatening messages, transferring funds fraudulently, distributing deepfakes across platforms, or interfering with election systems would all qualify.
 
+Essentially, the law recognizes that AI is no longer just a chatbot — it can act independently in the world, and those actions carry the same legal weight as producing harmful outputs directly.
 
+A.14.3 & A.15: Human Review & Prompt Injection
+These sections close two important loopholes providers might try to exploit.
 
+First, having a human oversee an AI system doesn't automatically protect a provider from liability — if the AI still helped carry out prohibited conduct, a violation occurred regardless of human involvement.
 
+Second, if someone manipulates an AI through clever prompting tricks — like prompt injection or instruction overrides — causing it to bypass its own safety features and carry out prohibited actions, the AI system is still considered in violation. The provider cannot simply blame the bad actor.
 
+Any such incidents must be formally reported, with CSAM-related events triggering immediate mandatory reporting obligations.
 
+PART IV — PRODUCT SAFETY TESTING, REPORTING, AND CONFORMITY LINKAGE
 
+A.16: Product Safety Testing Requirements
+Before an AI system can be released, providers must rigorously test it against every POCS category to ensure it won't enable prohibited conduct. This includes adversarial testing — actively trying to break or manipulate the system to find weaknesses.
 
+Testing standards vary by tier, with the most powerful systems facing the strictest requirements, including testing for prompt injection vulnerabilities, harmful multi-turn behaviors, and election or child-safety violations.
+
+Testing must also match the system's specific capabilities — image and video generators must be tested for CSAM and deepfake risks, while text-based systems must be tested for election interference and voter suppression outputs.
+
+A.17: Product Safety Labels & Manufacturing Specifications
+This section requires AI providers to be transparent about their safety testing. Every covered AI system must carry a public safety label confirming it has been assessed against all POCS categories, and must clearly disclose any known limitations or residual risks.
+
+Behind the scenes, providers must also maintain detailed confidential documentation — including testing methods, known abuse pathways, and safety safeguards — available for regulatory inspection.
+
+Essentially, providers must both publicly confirm their systems are safe and privately document exactly how they ensured that safety, creating accountability at both the consumer and regulatory level.
+
+A.18 & A.18A: Adverse Event Classification & Remediation
+This section establishes a tiered reporting system for when AI systems fail or are misused. Events range from least to most serious: blocked abuse attempts, harmful outputs produced, unauthorized actions attempted or completed, large-scale infrastructure harms, recurring failure patterns, election-integrity violations, and CSAM or non-consensual intimate imagery incidents — each triggering increasingly urgent responses.
+
+When a violation occurs, providers must immediately investigate, contain, and fix the problem. Depending on severity, responses can range from simple patches to full product recalls.
+
+Essentially, providers cannot simply ignore failures — they are legally required to respond proportionately and promptly to every safety incident.
+
+PART V — AMENDMENT, INTERPRETATION, AND GUIDANCE
+
+A.19–A.21: Amendments, Guidance & Interagency Coordination
+These sections address how the law evolves and communicates over time. The governing Agency can add subcategories, clarify rules, and issue examples — but can never weaken the core POCS-A through POCS-G protections.
+
+To help providers and the public understand their obligations, the Agency must publish plain-language guides and practical decision-making tools.
+
+Finally, enforcement isn't done in isolation — for election integrity issues the Agency coordinates with CISA, the FEC, and the DOJ, while child safety issues involve NCMEC, the FTC, and state authorities, ensuring consistent, comprehensive protection across all relevant government agencies.
+
+PART VI —  ANNEX-SPECIFIC DEFINITION of terms
+
+PART VII
+
+A.23–A.24: Severability & Effective Date
+If any part of this law is struck down by a court, the remaining sections stay fully in force — one invalid provision cannot topple the entire framework.
+
+All seven POCS categories — A through G — take effect simultaneously on the law's official start date, with election integrity and child safety protections carrying the same immediate legal weight as every other category.
 
       
 
