@@ -224,6 +224,8 @@ A Covered System deployment is Tier 0 where:
 (b) it does not generate novel content; and  
 (c) it does not make or materially determine decisions having a material effect on a person.
 
+
+
 Tier 0 generally includes systems limited to classification, filtering, ranking, recommendation, prediction, or similar bounded operations that do not independently create novel output and do not produce material-effect determinations about persons.
 
 ### B-1.6.3. Tier 1 — Lower Hazard
