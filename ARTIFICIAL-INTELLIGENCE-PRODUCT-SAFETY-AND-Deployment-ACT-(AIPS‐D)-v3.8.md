@@ -7,7 +7,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 ## SECTION 1. SHORT TITLE.
 
-This Act may be cited as the "Artificial Intelligence Product Safety and Disclosure Act" or "AIPS-D".
+This Act may be cited as the "Artificial Intelligence Product Safety and Deployment Act" or "AIPS-D".
 
 ## SEC. 2. LEGISLATIVE FINDINGS; PURPOSES; CONSTITUTIONAL AUTHORITY; PRODUCT CLASSIFICATION DECLARATION.
 
@@ -95,7 +95,7 @@ Design defect means a foreseeable and unreasonable product safety risk arising f
 
 External-action capability means the capability of a Covered System to take consequential action as defined in Annex B-1, Section B-1.8.3.
 
-FORGE means the Framework for Oversight, Research, Governance, and Empowerment, as an evolving conceptual framework for product safety.
+FORGE means the Framework for Objective Rating Grouping, and Evaluation as an evolving conceptual framework for product safety.
 
 Generation Event means the fundamental unit of synthetic media production as defined in section 12A(c).
 
@@ -196,7 +196,7 @@ Verification API means the standardized application programming interface requir
 
 This subsection does not limit the Agency's authority to require product safety disclosures that are accurate, non-deceptive, and narrowly tailored to genuine product safety purposes, or to address product hazards arising from operational behavior independently prohibited by Federal law.
 
-**(d) FORGE construction.** The four pillars of FORGE—Oversight, Research, Governance, and Empowerment—shall be construed as interdependent and synergistic dimensions of product safety, not as separate checklists, and shall evolve with science, technology, and practice.
+**(d) FORGE construction.** the FORGE framework in Annex B-1 shall be construed as interdependent and synergistic dimensions of product safety, not as separate checklists, and shall evolve with science, technology, and practice.
 
 ## SEC. 5. UNIVERSAL MANUFACTURING SAFETY OBLIGATION.
 
@@ -206,13 +206,13 @@ A Deployer shall not manufacture, release, or maintain a Covered System that con
 
 **(a) Product safety label.** Before any Public Release, a Provider shall publish and maintain a public, versioned product safety label at a stable public location.
 
-**(b) Contents.** The product safety label shall include product identity and version, Provider identity, declared tier, material persona design parameters, a summary HRPB conformity attestation, security and adverse product event contacts, known limitations, and the manufacturer licensing identifier. For Covered Systems meeting the Synthetic Media Realism Threshold: confirmation that Generation Event Logging is implemented, identification of the logging architecture or certified Logging Service Provider, the Verification API endpoint, and the Content Identification Number embedding methodology.
+**(b) Contents.** The product safety label shall include product identity and version, Provider identity, declared tier, material persona design parameters, a summary POCs conformity attestation, security and adverse product event contacts, known limitations, and the manufacturer licensing identifier. For Covered Systems meeting the Synthetic Media Realism Threshold: confirmation that Generation Event Logging is implemented, identification of the logging architecture or certified Logging Service Provider, the Verification API endpoint, and the Content Identification Number embedding methodology.
 any agentic system with extern
 **(c) Manufacturing safety specifications.** Tier 2 and Tier 3 Covered Systems, and any agentic system with instrumental capabilities or external-action capability, shall file confidential manufacturing safety specifications through the Federal portal, including required technical, testing, tool-permission, integrity, surveillance, and mitigation information.
 
 ## SEC. 7. PRODUCT DESIGN REQUIREMENTS FOR RELATIONAL AI PRODUCTS.
 
-A Provider shall not manufacture, release, or maintain a Covered System designed or configured in a manner reasonably likely to cause a reasonable user to believe the product is a human being or possesses genuine feelings or consciousness, absent clear disclosures and required design safety measures. The Agency may establish a licensing program for relationship-oriented or companion modes, without exempting such products from other requirements of this Act.
+
 
 ## SEC. 8. MANUFACTURING SAFETY AGAINST PROMPT INJECTION AND INTEGRITY FAILURES.
 
@@ -242,9 +242,9 @@ For Covered Systems meeting the Synthetic Media Realism Threshold, pre-market pr
 
 ## SEC. 12. ADVERSE EVENT REPORTING AND POST-MARKET PRODUCT SURVEILLANCE.
 
-A Provider shall maintain procedures for detecting, documenting, preserving, reporting, and remediating adverse product events. Tier 2 and Tier 3 Providers shall maintain post-market product surveillance programs proportionate to product hazard classification, including, as appropriate, runtime monitoring, anomaly detection, human intervention capability, traceability, vulnerability intake, and shutdown capability.
+A Provider shall maintain procedures for tamper-evident detecting, documenting, preserving, reporting, and remediating adverse product events. Tier 2 and Tier 3 Providers shall maintain post-market product surveillance programs proportionate to product hazard classification, including, as appropriate, runtime monitoring, anomaly detection, human intervention capability, traceability, vulnerability intake, and shutdown capability.
 
-For Covered Systems meeting the Synthetic Media Realism Threshold, failure of the Generation Event Logging system — including loss of log data, corruption of log integrity, failure of Content Identification Number embedding, or failure of the Verification API — shall constitute an adverse product event reportable under this section. Post-market surveillance for such systems shall include monitoring of Generation Event Log integrity and Content Identification Number persistence across distribution channels.
+For Covered Systems meeting the Synthetic Media Realism Threshold, failure of the Generation Event Logging system, including loss of log data, corruption of log integrity, failure of Content Identification Number embedding, or failure of the Verification API — shall constitute an adverse product event reportable under this section. Post-market surveillance for such systems shall include monitoring of Generation Event Log integrity and Content Identification Number persistence across distribution channels.
 
 The Generation Event Log maintained under section 12A shall serve as a traceability tool for purposes of adverse event investigation and post-market surveillance under this section. Providers shall include Generation Event Log data in adverse event reports to the extent such data is relevant and available.
 
