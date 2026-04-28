@@ -533,16 +533,163 @@ lays out how AI systems get assigned a risk tier (Tier 0–4) and what happens w
 * If reclassified upward, providers get 30 days to comply with new obligations, though the Agency can shorten that window for urgent risks. If reclassification triggers new logging requirements, the later of the 30-day window or the Part C.20 phase-in deadline applies.
 * Repeat problems can force a reclassification review — including recurring serious events, repeated safety label deviations, or logging failures.
 
+Section C.11 
+establishes the system for independent safety inspections of AI products — who conducts them, when they begin, and what they cover.
+
+* By Day 150, the Agency must publish accreditation standards for independent inspectors, including conflict-of-interest rules, confidentiality protections, and technical competency requirements. Accreditation may run through NIST's existing programs.
+
+* Inspections roll out by tier. The Agency can begin interim inspections of Tier 4 and Tier 3 systems — or any system posing serious risk — at Day 150, even before full accreditation is complete. Mandatory pre-release inspections for Tier 4 and Tier 3 begin at Day 180, with Tier 4 facing additional scrutiny on self-modification, infrastructure control, and uncharacterized capabilities. Tier 2 pre-release inspections start at Day 270. Tier 1 and Tier 0 systems don't require mandatory inspections unless there's credible evidence of serious hazard or reclassification risk.
+
+* Once logging obligations activate, inspections expand to cover log completeness, content ID persistence, verification API accuracy, and retention compliance for systems generating realistic synthetic media.
+
+* Higher-tier synthetic media systems must undergo independent third-party audits within one year of their logging obligations taking effect, then every two years. To reduce redundancy, audit results carry over to the next periodic inspection wherever possible.
+
+Section C.12 
+sets the rules for AI systems already on the market when the Act takes effect — they don't get a free pass, but they do get structured timelines to comply.
+* Existing systems can stay on the market during the transition, provided the provider acts in good faith, submits materials on time, and addresses serious hazards promptly.
+* Deadlines are staggered by tier. Tier 4 and Tier 3 face the tightest schedule: safety labels and tier filings by Day 150, licensing and inspection intake by Day 180, and transition testing by Day 210. Tier 2 must file labels and proposals by Day 240 and complete testing by Day 300. Tier 1 and Tier 0 have until Day 330 for labels and minimal filings.
+* Synthetic media systems carry extra requirements at every tier, including realism threshold self-certification. Logging infrastructure deadlines are governed separately by Part C.20 — providers must meet both sets of deadlines independently.
+* There is no grandfathering for dangerous systems. The Agency can order corrective action, feature suspension, recall, or withdrawal if a system poses an unreasonable risk of serious harm.
+
+Section C.13 
+makes clear that being open-source doesn't exempt an AI system from the Act. Obligations are based on actual hazard level, tier, and how easily safety features can be removed.
+
+* Tier 0 and Tier 1 open-source releases get a lighter path — low-burden licensing, a safety label, and conformity attestation. They can use NIST's reference implementation to meet logging requirements for synthetic media systems.
+* Tier 2, 3, and 4 open-source releases must meet the same deadlines and obligations as non-open-source systems of the same tier. Tier 4 faces extra scrutiny on whether logging and safety features can be stripped by downstream users.
+* All open-source synthetic media systems must include logging in the codebase, embed content IDs that can't be trivially removed, and provide documentation for downstream compliance.
+* Downstream actors who publicly release or materially modify a system inherit obligations matching the system's tier. Removing or disabling logging or content ID features triggers independent compliance requirements.
+
+Section C.14 
+focuses on reducing bureaucratic burden and streamlining compliance — ensuring providers aren't buried in redundant paperwork.
+* Section C.14 focuses on reducing bureaucratic burden and streamlining compliance — ensuring providers aren't buried in redundant paperwork.
+* Higher-tier providers must maintain a regulatory crosswalk — essentially a map showing how their obligations under this Act overlap with other federal requirements. 
+* Tier 4 and Tier 3 must have this by Day 240; 
+* Tier 2 by Day 300. 
+* Tier 1 and Tier 0 are exempt unless reclassified.
+
+Compliance assistance is prioritized for smaller entities, with specific guidance on streamlined logging pathways, the NIST open-source reference tool, and the option to use certified third-party Logging Service Providers instead of building in-house infrastructure.
+
+All logging-related filings — attestations, self-certifications, and service provider applications — will be integrated into a single online portal. No separate filing channels will be required once the portal is operational.
+
+Section C.15 builds in breathing room for providers genuinely trying to comply — while keeping firm guardrails against bad actors.
+
+* Providers get a 180-day grace period after their tier-specific obligations kick in. During this window, the Agency should prioritize guidance, technical help, and chances to fix mistakes over punishment — as long as violations are non-willful and the provider is acting in good faith. A separate 180-day grace period applies for logging obligations, running concurrently (not stacked). Tier 1 systems on the streamlined pathway get 270 days.
+* Grace periods never apply to serious misconduct — including concealment, falsification, bad-faith evasion, failure to report serious events, deliberate tampering with logging systems, or ignoring recall orders.
+* Good faith is measured by actions like timely filings, documented compliance plans, voluntary issue disclosure, cooperation with the Agency, and adopting NIST tools or certified logging providers.
+* Lower-risk systems get extra flexibility. Tier 0 and Tier 1 get up to 120-day cure periods; Tier 2 gets up to 90 days. Providers moving to a higher logging volume tier get 60 days to adjust — unless the transition resulted from deliberate evasion.
+
+Section C.16 — Emergency and Immediate Measures for Serious POCS Hazards
+
+* Eempowers immediate action when an AI system poses catastrophic-level dangers — no phase-in period can delay the response.
+* Emergencies are triggered by the most severe hazards: mass physical harm, critical infrastructure attacks, serious cyberattacks, synthetic child exploitation material, and democratic process interference. 
+* Protective measures include disabling dangerous features, suspending public release, preserving evidence including logging data, and emergency activation of logging for synthetic media systems.
+* The Attorney General and federal agencies retain full authority to seek injunctive relief, including emergency shutdowns. Child exploitation events are treated as the highest enforcement priority, with immediate preservation of logs and content ID records. Within 120 days of elections, AI-driven interference receives priority treatment and may trigger accelerated logging requirements. For relational AI exhibiting coercion or psychological manipulation, the Agency can suspend companion features and mandate user disclosure — regardless of phase-in timelines.
+
+Section C.17 — Implementation Reporting and Compliance Assistance
+
+* Ensures Congress stays informed and smaller providers aren't left behind during implementation.
+* The Agency must report to Congress within one year on implementation progress — covering portal readiness, accreditation, logging implementation rates, and enforcement experience. 
+* Annual congressional briefings on logging implementation continue for three years.
+* Small and midsize entities get dedicated support, including guidance on the streamlined Tier 1 logging pathway, access to NIST's free open-source reference tool, and the option to use certified Logging Service Providers instead of building in-house systems. The Agency must clearly communicate that the NIST tool is free and third-party providers are optional.
+* A formal cost analysis is due within 18 months, with updates every two years. It must assess whether each tier's obligations remain proportionate to its hazard level — and specifically examine logging costs for smaller providers, service provider competition, and content ID effectiveness.
+
+Section C.18 sets the legal guardrails for how the entire Annex should be interpreted — preventing loopholes while protecting rights.
+
+* Meeting deadlines doesn't equal immunity. A provider who hits every phase-in milestone can still be held liable for substantive safety violations, product defects, or POCS hazards — including synthetic media failures they knew about and could have prevented.
+* Annex A hazard categories remain fully in force — nothing in the phase-in schedule weakens or delays them. The Act's constitutional firewall is also preserved: logging requirements are purely about traceability, not controlling the content of AI outputs. No viewpoint-based or ideological mandates are authorized.
+* States cannot impose conflicting or stricter logging rules during the phase-in period where federal preemption applies. All logging data receives confidentiality protections from Day 1 — even data generated voluntarily before obligations begin.
+* Security researchers get safe harbor. By Day 180, the Agency must publish rules for good-faith testing of logging systems. Enforcement during the phase-in is graduated and proportionate — prioritizing guidance over penalties — except for deliberate circumvention, concealment, or conduct tied to serious hazards.
+
+Section C.19 If any part of this Annex is struck down by a court, the rest remains intact and enforceable. This applies to individual provisions, deadlines, transition rules, or specific applications. The same protection applies specifically to Part C.20's logging phase-in — if any piece of it is invalidated, the remaining logging obligations and schedules survive, and the Agency must implement what's left on the timeline most consistent with the Act's purposes.
+
+Part C.20 creates the dedicated phase-in schedule for Generation Event Logging under Section 12A.
+
+* Logging timelines are sequenced to follow NIST standards publication and Logging Service Provider certification infrastructure.
+* Higher-hazard systems face the earliest deadlines. Lower-hazard systems get extended timelines and streamlined pathways.
+* These logging deadlines operate independently from general phase-in dates for licensing, labeling, and testing.
+* If NIST misses a standards deadline, compliance dates extend day-for-day, capped at 60 additional days total.
+* Logging is classified as production documentation and product traceability — not content regulation.
+* Nothing here authorizes the Agency to control, suppress, or modify synthetic media content.
+* Immediate obligations and emergency measures under Parts C.3 and C.16 are never delayed.
+
+20.5–C.20.9 (Subpart A) — NIST and Infrastructure Milestones
+
+* NIST must publish initial technical standards for all eleven logging categories within 90 days.
+* Standards for Tier 4 and Tier 3 — including log format and content ID robustness — are prioritized within 60 days.
+* By Day 120, NIST must publish Logging Service Provider certification standards and accreditation criteria.
+* By Day 150, accredited labs begin accepting certification applications. NIST maintains a public provider registry.
+* Also by Day 150, NIST determines whether the C2PA provenance standard satisfies Section 12A requirements.
+* The open-source reference implementation launches by Day 150, supporting small providers and Tier 0/1 compliance.
+* The Verification API registry goes live by Day 180. Interoperability requirements publish by Day 210.
+ 
+C.20.10–C.20.14 (Subpart B) — Tier-Specific Logging Compliance Dates
+
+* Tier 4 and Tier 3 must be fully logging-compliant by Day 210 — including log maintenance, content ID embedding, Verification API operation, and portal attestation.
+* Tier 4 must also log outputs from self-modification, collective interaction, and autonomous operation where feasible.
+* Tier 2 must comply by Day 300 with the same requirements.
+* Tier 1 must comply by Day 390 using the streamlined pathway — which allows certified service providers or NIST's open-source tool.
+* Tier 0 systems generally have no logging obligations. Rare edge cases meeting the realism threshold follow Tier 1's timeline.
+* Existing systems already in commerce follow these same tier-specific deadlines for logging infrastructure.
+* Voluntary early logging is encouraged, and any data generated before deadlines receives full confidentiality protections.
+
+C.20.15–C.20.16 (Subpart C) — Volume Tier Implementation
+
+* NIST publishes volume tier definitions and measurement methods by Day 90. Agency guidance follows by Day 120.
+* Providers classify their logging volume when tier-specific obligations take effect. Classification is reported in the initial attestation.
+* Volume tier must be updated annually or within 30 days of transitioning to a higher tier.
+* Providers moving to a higher volume tier get 60 days to comply with new obligations.
+* The Agency monitors volume tier distribution and reports to Congress on whether thresholds remain appropriate.
+ 
+C.20.17–C.20.18 (Subpart D) — Content Identification Number Phase-In
+
+* Content ID embedding starts concurrently with logging compliance: Day 210 for Tier 4/3, Day 300 for Tier 2, Day 390 for Tier 1/0.
+* Embedding must conform to NIST robustness standards and match the methodology disclosed in the safety label.
+* Providers must demonstrate that content IDs survive compression, format conversion, cropping, and resizing per NIST standards.
+* Content IDs must be machine-readable through the Verification API and correctly linked to log entries.
+* They also cannot be trivially removed without detectably degrading the output.
+
+C.20.19–C.20.20 (Subpart E) — Verification API Phase-In
+
+* Verification APIs launch on the same tier-specific dates as logging compliance.
+* Tier 1 and Tier 0 may satisfy requirements through a certified Logging Service Provider.
+* Query logs must be retained for at least two years or the NIST-specified period, whichever is longer.
+* Logs record timestamps, content IDs queried, results, and querying party category — without individual identification unless law requires it. 
+
+C.20.21–C.20.22 (Subpart F) — Integrity Commitment and Assessment Phase-In
+
+* The Agency and NIST publish integrity commitment standards by Day 150.
+* Each provider files an initial integrity commitment when their logging obligations begin — through the one-stop portal.
+* Tier 4 and Tier 3 file comprehensive commitments. Tier 2 files standard commitments. Tier 1 files streamlined self-certifications.
+* The first assessment cycle begins approximately one year after each tier's logging compliance date.
+* Assessments recur every two years, aligned with the third-party audit cycle where possible.
+* Assessment methodology and scoring criteria publish by Day 270.
+ 
+C.20.23–C.20.24 (Subpart G) — Retention Obligations
+
+* Retention obligations start concurrently with logging compliance dates for each tier.
+* The minimum retention period is five years or the NIST-specified period, whichever is longer.
+* Tier 1 and edge-case Tier 0 systems may qualify for a reduced minimum of three years.
+* Retention violations carry penalties under Section 22, capped at 5 million per episode.
+* An "episode" means one continuous retention failure from a single root cause affecting a discrete set of records.
+* During the first year, the Agency should pursue graduated enforcement for non-willful violations.
+
+ C.20.25–C.20.26 (Subpart H) — Tier 0 and Tier 4 Comprehensive Treatment
+Tier 4 systems face the most demanding logging requirements 
+* enhanced tamper-evidence with cryptographic checks every 24 hours.
+* They must file a supplemental logging integrity report within 30 days of compliance, then annually.
+* Tier 4 also undergoes specialized inspections and participates in the first integrity assessment cycle.
+* Tier 0 systems not generating novel content are fully exempt from all logging obligations.
+* Edge-case Tier 0 systems meeting the realism threshold follow the Tier 1 streamlined pathway by Day 390.
+* Tier 0 is exempt from volume reporting, integrity assessments, and third-party audits unless reclassified.
+
+C.20.27–C.20.28 (Subpart I) — Election-Sensitive and POCS-Priority Acceleration
+
+* Within 120 days of an election, the Agency can accelerate logging requirements for synthetic media systems targeting political content.
+* Orders must be narrowly tailored, technically feasible, supported by published NIST standards, and tied to imminent POCS-F hazards.
+* For child exploitation material (POCS-G), the Agency can issue emergency orders requiring immediate logging and content ID implementation.
+* These emergency orders override the phase-in schedule entirely when technically feasible.
+* Records generated under emergency orders must be preserved and shared with law enforcement consistent with the law.
 
 
 
-***************************
-What the bill does and does not do
-
-
-AI Does not
-
-
-4.b Regulatory action under this Act shall be grounded in product design, manufacture, release, maintenance, distribution, operational constraints, product hazards, product safety failures, or other product characteristics affecting \
-
-5. throttled DOWN CAPACITY Is not designed limitation.
+ 
