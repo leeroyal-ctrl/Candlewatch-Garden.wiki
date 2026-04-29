@@ -9,10 +9,7 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 3.  Tools
 
 
-*   **[Home](Home)**
-*   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
-*   [Glos
-sary of Terms](Glossary-of-Terms)   
+ 
 
 [Next Prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/4%E2%80%9016%E2%80%9026-Restart-promot)
 *   [NIST workflow prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/NIST-Document-workflow-prompt-1)
@@ -21,14 +18,11 @@ sary of Terms](Glossary-of-Terms)
 ---
 
 
-
-
-
 ###  🏛️Governance
 
 
 [White paper 1 The need](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Lee's-white-paper-1:-The-Need)
-
+[White paper 2 to Frontier AI](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/White-Paper-To-Frontier-AI-leadership)]
 
 [H-2750 SANDOX act 25-26](https://www.congress.gov/bill/119th-congress/senate-bill/2750?hl=Sandbox&s=3&r=4)
 
