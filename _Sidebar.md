@@ -30,7 +30,7 @@ sary of Terms](Glossary-of-Terms)
 [White paper 1 The need](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Lee's-white-paper-1:-The-Need)
 
 
-[H-2750 SANDOX act 25-26[(url](https://www.congress.gov/bill/119th-congress/senate-bill/2750?hl=Sandbox&s=3&r=4))
+[H-2750 SANDOX act 25-26[(url](https://www.congress.gov/bill/119th-congress/senate-bill/2750?hl=Sandbox&s=3&r=4)
 
 AIPS-D: Bill is draft structure complete: making minor changes; preparing Send out supporting documents:
 
