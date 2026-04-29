@@ -33,6 +33,8 @@ AIPS-D: Bill is draft structure complete: making minor changes; preparing Send o
 
 AIPES-D 1000 words](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-in-1000-words)
 
+[Claude's Cliff Notes 1-11](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Claude's-Cliff-Notes-1%E2%80%9011)
+
 ## pre-legislative technical feasibility review packets 
 
 *    [AIPS-D deployment Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Submission--Library)
