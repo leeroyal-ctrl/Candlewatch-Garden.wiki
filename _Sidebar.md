@@ -22,7 +22,7 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 
 
 * [White paper 1 The need](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Lee's-white-paper-1:-The-Need)
-* [White paper 2 to Frontier AI](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/White-Paper-To-Frontier-AI-leadership)]
+* [White paper 2 to Frontier AI](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/White-Paper-To-Frontier-AI-leadership)
 
 [H-2750 SANDOX act 25-26](https://www.congress.gov/bill/119th-congress/senate-bill/2750?hl=Sandbox&s=3&r=4)
 
