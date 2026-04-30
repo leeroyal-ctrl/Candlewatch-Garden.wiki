@@ -221,6 +221,8 @@ FORGE is a technical classification framework for AI systems that became an Anne
 
 
 
+
+
 ### 🗺️ 🏛️ Tools
  
 ## DARA Project: Has Been moved out of IGT Repo into a private Repository: DARA FSS
@@ -263,6 +265,10 @@ FORGE is a technical classification framework for AI systems that became an Anne
 ------
 
 ### 🏛️ Initiatives
+
+[Chasing Superman: Frontier AI's next Dilemma](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
+
+
 ## Github Repositories
 ## Substack
 ## X 
