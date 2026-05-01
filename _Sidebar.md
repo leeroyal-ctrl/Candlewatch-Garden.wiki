@@ -2,9 +2,10 @@
 
 ------
 A project for cultivating artificial intelligence safety ideas. Here, ideas become seeds, seeds become theoretical projects, and theoretical projects often grow into practical work. The garden has three plots: 
-1.  Governance
-2.  Initiatives
-3.  Tools
+1.  Governance (legislation)
+2.  Initiatives (sandbox/Greenhouse: Seedlings start here)
+3.  Tools (Product architecture)
+4.  Channels (Outbound communication) 
 ------
 # 🏛️Governance
  
