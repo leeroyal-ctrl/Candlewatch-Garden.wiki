@@ -221,11 +221,12 @@ FORGE is a technical classification framework for AI systems that became an Anne
 
 [Chasing Superman: Frontier AI's next Dilemma](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
 
+ 
 
-## Github Repositories
-## Substack
+## Communication Channels
 
-# Communication Channels
+### AI Archetypes for the Occasional Traveler (Substack)
+[Series Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler
 
 ## Cognitive Dissonance in AI (Substack) 
 ### Series 1 Random posts on AI an cognitive dissonance tools, (DAAD, then DARA) 
