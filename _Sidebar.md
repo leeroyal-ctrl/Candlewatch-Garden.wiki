@@ -21,7 +21,9 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 
 ### 🗺️ 🏛️ Initiatives
 
-
+### FORGE Framework
+* (Now incorporated into AIPS-D)
+* [FORGE Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Forge-Frame-Work-Index-incorporated-into-AIPSE%E2%80%90D-bill))
 
 [Chasing Superman: Frontier AI's next Dilemma](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
 
