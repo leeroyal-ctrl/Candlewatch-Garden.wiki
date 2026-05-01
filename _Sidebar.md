@@ -15,8 +15,8 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 * [AIPS-D Supporting Doc Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Supporting-Docs-2.0) 
 ------
 
-### (LAITSA)
-[LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
+### LAITSA
+* [LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
 ------
 
 ### 🗺️ 🏛️ Initiatives
