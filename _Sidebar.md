@@ -17,7 +17,7 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 * [LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
 ------
 
-# 🗺️ 🏛️ Initiatives and Ideas
+# 🏛️Initiatives and Ideas
 
 ## FORGE Framework
 * (Now incorporated into AIPS-D)
@@ -34,14 +34,14 @@ _**We do not build intelligence without being rebuilt by it.**_
 
 ## SUBSTACKS
     ## AI Archetypes for the Occasional Traveler (Substack)
-        * [Series 1 Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler
+        * [Series 1 Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler)
 
     ## Cognitive Dissonance in AI (Substack) 
         * Series 1 Random posts on AI an cognitive dissonance tools, (DAAD, then DARA) 
-        * Series 2:  Human's relationship to AI: 
-          1. [Intro: Its complicated: The Iron Giant theorem and its 5 key questions (url) 
-          2. Chasing Superman [Chasing Superman: Frontier AI's next Dilemma](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
-          3.  [The DIRGE Effect prompt}(After HBR article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt)
+        * Series 2: Human's relationship to AI: 
+          1. [Intro: Its complicated: The Iron Giant theorem & 5 questions](url) 
+          2. [Chasing Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
+          3. [The DIRGE Effect prompt]-After HBR article-(https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt)
 
    ## The Deployment Gap: Frontier to Deployment (Substack)
       *  Series 1: Laying out AIPSE-D principles
@@ -87,11 +87,10 @@ _**We do not build intelligence without being rebuilt by it.**_
 *   [An Enterprise Coherence Engine for Multi‐Agent AI Ecosystems](DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems)
 *   [Aligning Enterprise AI Agents to your KPIs Executive Summary 1.1a](Aligning-Enterprise--AI-Agents-to-your-KPIs-1.1)
 *   [Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b](Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b)
-------
+
 ------
 # 🗺️ 🏛️  Other Research
 
-------
 # Early working papers
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
 *   [Creating a Dissonance Adjustment Agent 1.1](Creating-a-Dissonance-Adjustment-Agent-1.1)
@@ -139,10 +138,7 @@ _**We do not build intelligence without being rebuilt by it.**_
     *   [Affective State Update Cycle (ASUC)](The-Affective-State-Update-Cycle-ASUC)
     *   [Affective Rulebook Model (ARBM)](Affective-Rulebook-Model-(ARBM))
     *   [Affective Worldview Model-(AWM) (ARBM)](Affective-Worldview-Model-(AWM))
----
-# AI Learning Models
-
-*   [AI Learning Transformer Architecture Llama](AI-Learning-‐-Transformer-Architecture-‐-Llama-)
+    *   [AI Learning Transformer Architecture Llama](AI-Learning-‐-Transformer-Architecture-‐-Llama-)
 
 --- 
 #  General IGT Research uncategorized notes  
