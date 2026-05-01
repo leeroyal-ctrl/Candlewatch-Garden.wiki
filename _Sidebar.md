@@ -208,7 +208,7 @@ Annex C: Establishes the Act’s implementation schedule, including phase-in tim
 
 ### 🗺️ 🏛️ Initiatives
 
-## FORGE Framework 
+## FORGE Framework : started here moved to, governance, now part of draft bill AIPS-D in private REPO: sorry guys
 FORGE is a technical classification framework for AI systems that became an Annex to the AIPS-D legislation. It applies existing product safety principles to AI by classifying two things separately — the model (by the AI developer) and the deployment (by the AI deployer) — and assigning obligations proportionate to risk
 
 *   [FORGE Framework 2.2 ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/FORGE-Framework-v2.2-%E2%80%94-White-Paper)
@@ -216,61 +216,38 @@ FORGE is a technical classification framework for AI systems that became an Anne
 
 *   [NIST Review Request 2.0](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/NIST-Cover-Letter-2.0)
 
-
 *   [AI/Contet creaetion Nexis 1.0 ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-AI-Content-Creation-regulatory-Nexis-1.0)
 
-
-
-
-
-### 🗺️ 🏛️ Tools
- 
-## DARA Project: Has Been moved out of IGT Repo into a private Repository: DARA FSS
-
-## Open DARA FSS Notes and Research
-*   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
-*   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
-*   [Dara 1A POC Tier 2 Mechanism Questions](Drara1-1A-POC-Tier-2-Research-Questions-‐-Mechanism)
-*   [Dara 1A POC TIER 3 Dissonance Response Engine](Dara-1A-POC--TIER-3:-ADJUSTMENT-QUESTIONS)
-*   [Projects Similar to Dare1(Projects-Similar-to-Dara-1)
-*   [Dara 1A POC TIER 4 STABILITY QUESTIONS](Dara-1A-POC-TIER-4:-STABILITY-QUESTIONS)
-*   [Dara 1A POC TIER 5 EMERGENT BEHAVIORQUESTIONS](Dara-1A-TIER-5:-EMERGENT-BEHAVIOR-QUESTIONS)
-*   [Dara 1A Next Steps 1](Dara-Next-Steps-1A)
-*   [Dara 1A Next Steps 2](Dara-1A-Worksheet-2)
-*   [Dara 1A Next Steps 3](Dara-1A-Next-steps-3)
-
------- 
-#  Good News DataSet Project
-*   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
-*   [Groups doing this work 1.0](Groups-Doing--Good-News-Work)
-*   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
-*   [Humanity Compares itself with Christianity](Humanism-Vs-Christianity‐-usual-description)  
-*   [Humanist belief in a Religion context](Humanism-as-a-Religion-Compared-to-Christianity) 
-*   [Humanist belief in a Religion context](Narcissist-Humanist-Religion-Vs-Christianity) 
-
-------
-
-#  DAAD Project
-
-*   [ The need for Enterprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
-*   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
-*   [ What is an Orchestrator?](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/What-is-an-Orchestrator%3F)
-*   [ Prompt to Generate CPU-GPU Requirements](Prompt-to-Generate-CPU-GPU-Requirements)
-*   [ RFP Questionnaire for DAAD Production build](RFP-Questionnaire-for-DAAD-Production-build)
-*   [POC DAAD Build out Specs](POC-DAAD-Build-out-Specs)
-*   [DAAD-1.1-Compare-to-Other-Designs](DAAD-1.1-Compare-to-Other-Designs)
-*   [An Enterprise Coherence Engine for Multi‐Agent AI Ecosystems](DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems)
-*   [Aligning Enterprise AI Agents to your KPIs Executive Summary 1.1a](Aligning-Enterprise--AI-Agents-to-your-KPIs-1.1)
-*   [Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b](Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b)
-------
-
-### 🏛️ Initiatives
 
 [Chasing Superman: Frontier AI's next Dilemma](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
 
 
 ## Github Repositories
 ## Substack
+
+# Communication Channels
+
+## Cognitive Dissonance in AI (Substack) 
+### Series 1 Random posts on AI an cognitive dissonance tools, (DAAD, then DARA) 
+
+### Series 2:  Human's relationship to AI: 
+
+* [Intro: Its complicated: The Iron Giant theorem and its 5 key questions (url) 
+* Frontier AI  as the Hero [Chasing Superman: Frontier AI's next Dilemma](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
+* Frontier AI  as the Hero
+
+## Who is AI? (substack)
+Series 1: 
+
+
+
+## The Deployment Gap: Frontier to Deployment (Substack)
+
+### Series 1: Laying out AIPSE-D principles
+
+Series 2: Laying out AIPSE-D principles
+
+
 ## X 
 ------
 ## Research 
@@ -361,6 +338,51 @@ FORGE is a technical classification framework for AI systems that became an Anne
 *   [Executive Summary Human Computer Interactions (HCI)](Executive-Summary-Human-Computer-Interactions-(HCI-))
 *   [LLM Drift Research)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Model-Drift--research)
 *   [Chatbots 101](Chatbots-101)
+
+
+### 🗺️ 🏛️ Tools
+ 
+## DARA Project: Has Been moved out of IGT Repo into a private Repository: DARA FSS
+
+## Open DARA FSS Notes and Research
+*   [Differentiated Affective Research Agents)](Differentiated-Affective-Agent-DAA)
+*   [Dara 1A POC Tier 1 FoundationalResearch-Questions-1‐5](Dara-1A-POC-Research-Questions-1‐5)
+*   [Dara 1A POC Tier 2 Mechanism Questions](Drara1-1A-POC-Tier-2-Research-Questions-‐-Mechanism)
+*   [Dara 1A POC TIER 3 Dissonance Response Engine](Dara-1A-POC--TIER-3:-ADJUSTMENT-QUESTIONS)
+*   [Projects Similar to Dare1(Projects-Similar-to-Dara-1)
+*   [Dara 1A POC TIER 4 STABILITY QUESTIONS](Dara-1A-POC-TIER-4:-STABILITY-QUESTIONS)
+*   [Dara 1A POC TIER 5 EMERGENT BEHAVIORQUESTIONS](Dara-1A-TIER-5:-EMERGENT-BEHAVIOR-QUESTIONS)
+*   [Dara 1A Next Steps 1](Dara-Next-Steps-1A)
+*   [Dara 1A Next Steps 2](Dara-1A-Worksheet-2)
+*   [Dara 1A Next Steps 3](Dara-1A-Next-steps-3)
+
+------ 
+#  Good News DataSet Project
+*   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
+*   [Groups doing this work 1.0](Groups-Doing--Good-News-Work)
+*   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
+*   [Humanity Compares itself with Christianity](Humanism-Vs-Christianity‐-usual-description)  
+*   [Humanist belief in a Religion context](Humanism-as-a-Religion-Compared-to-Christianity) 
+*   [Humanist belief in a Religion context](Narcissist-Humanist-Religion-Vs-Christianity) 
+
+------
+
+#  DAAD Project
+
+*   [ The need for Enterprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
+*   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
+*   [ What is an Orchestrator?](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/What-is-an-Orchestrator%3F)
+*   [ Prompt to Generate CPU-GPU Requirements](Prompt-to-Generate-CPU-GPU-Requirements)
+*   [ RFP Questionnaire for DAAD Production build](RFP-Questionnaire-for-DAAD-Production-build)
+*   [POC DAAD Build out Specs](POC-DAAD-Build-out-Specs)
+*   [DAAD-1.1-Compare-to-Other-Designs](DAAD-1.1-Compare-to-Other-Designs)
+*   [An Enterprise Coherence Engine for Multi‐Agent AI Ecosystems](DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems)
+*   [Aligning Enterprise AI Agents to your KPIs Executive Summary 1.1a](Aligning-Enterprise--AI-Agents-to-your-KPIs-1.1)
+*   [Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b](Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b)
+------
+
+### 🏛️ Initiatives
+
 
 ---
 
