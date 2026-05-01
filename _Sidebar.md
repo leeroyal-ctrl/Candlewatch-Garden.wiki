@@ -1,4 +1,4 @@
-#  🏛️ Candlewatch Garden
+# 🏛️ Candlewatch Garden
 
 ------
 A project for cultivating artificial intelligence safety ideas. Here, ideas become seeds, seeds become theoretical projects, and theoretical projects often grow into practical work. The garden has three plots: 
@@ -6,20 +6,20 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 2.  Initiatives
 3.  Tools
 ------
-###  🏛️Governance
+# 🏛️Governance
  
-###  AIPS-D AI Product Safety and Deployment Act  
+##  AIPS-D AI Product Safety and Deployment Act  
 * [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Index)
 * [AIPS-D Supporting Doc Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Supporting-Docs-2.0) 
 ------
 
-### LAITSA
+## LAITSA
 * [LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
 ------
 
 # 🗺️ 🏛️ Initiatives and Ideas
 
-### FORGE Framework
+## FORGE Framework
 * (Now incorporated into AIPS-D)
 * [FORGE Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Forge-Frame-Work-Index-incorporated-into-AIPSE%E2%80%90D-bill))
 
@@ -30,7 +30,7 @@ _**We do not build intelligence without being rebuilt by it.**_
 
 ------
 
-# 🗺️ 🏛️  Communication Channels
+# 🗺️ 🏛️ Communication Channels
 
 ## SUBSTACKS
     ## AI Archetypes for the Occasional Traveler (Substack)
@@ -41,14 +41,11 @@ _**We do not build intelligence without being rebuilt by it.**_
         * Series 2:  Human's relationship to AI: 
           1. [Intro: Its complicated: The Iron Giant theorem and its 5 key questions (url) 
           2. Chasing Superman [Chasing Superman: Frontier AI's next Dilemma](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
-          3.  [The DIRGE Effect prompt ( After HBR article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt)
-
+          3.  [The DIRGE Effect prompt}(After HBR article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt)
 
    ## The Deployment Gap: Frontier to Deployment (Substack)
-
       *  Series 1: Laying out AIPSE-D principles
-
-      *  Series 2: Laying out AIPSE-D principles
+      *  Series 2: 
  
 ------
 # 🗺️ 🏛️  Other Research
