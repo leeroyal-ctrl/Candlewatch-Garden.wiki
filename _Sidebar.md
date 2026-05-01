@@ -39,9 +39,10 @@ _**We do not build intelligence without being rebuilt by it.**_
     ## Cognitive Dissonance in AI (Substack) 
         * Series 1 Random posts on AI an cognitive dissonance tools, (DAAD, then DARA) 
         * Series 2: Human's relationship to AI: 
-          1. [Intro: Its complicated: The Iron Giant theorem & 5 questions](url) 
+          1. [Intro: Its complicated: The Iron Giant theorem & 5 questions] 
           2. [Chasing Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
-          3. [The DIRGE Effect prompt]-After[HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)-(https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt)
+          3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
+          4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
 
    ## The Deployment Gap: Frontier to Deployment (Substack)
       *  Series 1: Laying out AIPSE-D principles
