@@ -1,8 +1,6 @@
-###  🏛️ Candlewatch Garden
-[The Iron Giant Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
+#  🏛️ Candlewatch Garden
 
-_**We do not build intelligence without being rebuilt by it.**_
-
+------
 A project for cultivating artificial intelligence safety ideas. Here, ideas become seeds, seeds become theoretical projects, and theoretical projects often grow into practical work. The garden has three plots: 
 1.  Governance
 2.  Initiatives
@@ -19,19 +17,26 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 * [LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
 ------
 
-### 🗺️ 🏛️ Initiatives
+# 🗺️ 🏛️ Initiatives and Ideas
 
 ### FORGE Framework
 * (Now incorporated into AIPS-D)
 * [FORGE Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Forge-Frame-Work-Index-incorporated-into-AIPSE%E2%80%90D-bill))
-------
-## Communication Channels
 
-### SUBSTACKS
-    ### AI Archetypes for the Occasional Traveler (Substack)
+
+[The Iron Giant Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
+
+_**We do not build intelligence without being rebuilt by it.**_
+
+------
+
+# 🗺️ 🏛️  Communication Channels
+
+## SUBSTACKS
+    ## AI Archetypes for the Occasional Traveler (Substack)
         * [Series 1 Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler
 
-    ### Cognitive Dissonance in AI (Substack) 
+    ## Cognitive Dissonance in AI (Substack) 
         * Series 1 Random posts on AI an cognitive dissonance tools, (DAAD, then DARA) 
         * Series 2:  Human's relationship to AI: 
           1. [Intro: Its complicated: The Iron Giant theorem and its 5 key questions (url) 
@@ -39,18 +44,17 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
           3.  [The DIRGE Effect prompt ( After HBR article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt)
 
 
-## The Deployment Gap: Frontier to Deployment (Substack)
+   ## The Deployment Gap: Frontier to Deployment (Substack)
 
-### Series 1: Laying out AIPSE-D principles
+      *  Series 1: Laying out AIPSE-D principles
 
-Series 2: Laying out AIPSE-D principles
-
-
-## X 
+      *  Series 2: Laying out AIPSE-D principles
+ 
 ------
-## Research 
---- 
-### Early working papers
+# 🗺️ 🏛️  Other Research
+
+------
+# Early working papers
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
 *   [Creating a Dissonance Adjustment Agent 1.1](Creating-a-Dissonance-Adjustment-Agent-1.1)
 *   [Critical Review of the Iron Giant Theorem](Critical-Review-of-the-Iron-Giant-Theorem)
@@ -62,9 +66,6 @@ Series 2: Laying out AIPSE-D principles
 *   [Codebase Overview](Codebase-Overview)
 *   [The CTT Data Format Specification](The-CTT-Data-Format-Specification)
 *   [10 Phases to Master Agentic-AI](10-Phases-to-Master-Agentic-AI)
-
-
-
 *   [ AI Safety to a 5 Year Old ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AI-safety-to-a-5-year-old)
  
 # 💻 AI Alignment Drift Research
@@ -179,14 +180,4 @@ Series 2: Laying out AIPSE-D principles
 *   [Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b](Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b)
 ------
 
-### 🏛️ Initiatives
-
-
----
-
-### 🤝 How to Contribute
-
-*   [Contribution Guidelines](Contribution-Guidelines)
-*   [Submitting Datasets of Artistic Struggle](Submitting-Datasets-of-Artistic-Struggle)
-*   [Reporting Issues & Proposing Features](Reporting-Issues-&-Proposing-Features)
  
