@@ -24,28 +24,19 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 ### FORGE Framework
 * (Now incorporated into AIPS-D)
 * [FORGE Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Forge-Frame-Work-Index-incorporated-into-AIPSE%E2%80%90D-bill))
-
-[Chasing Superman: Frontier AI's next Dilemma](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
-
- 
-
+------
 ## Communication Channels
 
-### AI Archetypes for the Occasional Traveler (Substack)
-[Series Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler
+### SUBSTACKS
+    ### AI Archetypes for the Occasional Traveler (Substack)
+        * [Series 1 Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler
 
-## Cognitive Dissonance in AI (Substack) 
-### Series 1 Random posts on AI an cognitive dissonance tools, (DAAD, then DARA) 
-
-### Series 2:  Human's relationship to AI: 
-
-* [Intro: Its complicated: The Iron Giant theorem and its 5 key questions (url) 
-* Frontier AI  as the Hero [Chasing Superman: Frontier AI's next Dilemma](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
-* Frontier AI  as the Hero
-
-## Who is AI? (substack)
-Series 1: 
-
+    ### Cognitive Dissonance in AI (Substack) 
+        * Series 1 Random posts on AI an cognitive dissonance tools, (DAAD, then DARA) 
+        * Series 2:  Human's relationship to AI: 
+          1. [Intro: Its complicated: The Iron Giant theorem and its 5 key questions (url) 
+          2. Chasing Superman [Chasing Superman: Frontier AI's next Dilemma](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
+          3.  The DIRGE Effect 
 
 
 ## The Deployment Gap: Frontier to Deployment (Substack)
