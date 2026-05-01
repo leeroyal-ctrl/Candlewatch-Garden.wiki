@@ -36,7 +36,7 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
         * Series 2:  Human's relationship to AI: 
           1. [Intro: Its complicated: The Iron Giant theorem and its 5 key questions (url) 
           2. Chasing Superman [Chasing Superman: Frontier AI's next Dilemma](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
-          3.  The DIRGE Effect 
+          3.  [The DIRGE Effect prompt ( After HBR article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt)
 
 
 ## The Deployment Gap: Frontier to Deployment (Substack)
