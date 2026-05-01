@@ -16,8 +16,7 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 ------
 
 ### (LAITSA)
-
-
+[LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
 ------
 
 ### 🗺️ 🏛️ Initiatives
