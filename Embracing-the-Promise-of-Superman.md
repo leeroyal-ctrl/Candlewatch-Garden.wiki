@@ -1,6 +1,8 @@
  
 **Embracing the Promise of Superman**
 
+How do we keep AI from becoming another culture-war object before we have built the social, technical, and moral architecture to deploy it wisely?
+
 Superman was born in 1938. Two American teenagers with family in Europe who were threatened created a being with unlimited power and perfect survivability, because human heroes felt insufficient for what was coming. It looked like escapism, but the subtext was existential. There was a felt need for an archetype who could not be stopped, could fix any problem, could not be corrupted, and would always arrive in time.
 
 America embraced the promise of Superman and has never stopped reaching for it.
@@ -17,7 +19,7 @@ The frontier labs are our designers now. Their creativity and drive are genuine,
 
 Superman with a governor, built into a lawnmower may not be the Superman the world is looking for today. A limited Superman built from the ground up to cut grass beautifully, safely, and nothing else can make the world more comfortable with the Superman your building in the lab.
 
-So Keep building Superman in the lab. Deploy his purpose-built children into the world — specialized, designed from what you learned from chase the superman of your dreams.
+So Keep building the general power of Superman in the lab. Don't Deploy that general Power everywhere in the world. Create special-purpose children into  everywhere designed from what you learned from chasing the superman of your dreams.
   
 The archetype belongs in the lab. Its specialized offspring belong in the world.
  
