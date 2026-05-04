@@ -7,7 +7,7 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 3.  East Tools (Product architecture)
 4.  West Channels (communication) 
 ------
-# 🏛️Governance
+# 🏛️Governance (legislation)
  
 ###  AIPS-D AI Product Safety and Deployment Act  
 * [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Index)
