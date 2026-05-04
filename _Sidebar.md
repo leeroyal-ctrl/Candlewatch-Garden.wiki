@@ -34,7 +34,14 @@ _**We do not build intelligence without being rebuilt by it.**_
 [Good news Dataset Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Good-News-RL-DataSet-Index)
  
 ------
+### 🗺️ 🏛️ Tools
+ 
+## DARA Project Index: DARA Has Been moved out of the public Garden into a private Repository: DARA FSS
+* [DARA Project](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DARA-Project-Index)
 
+##  DAAD Project Index
+* [DAAD Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DAAD-Project-Index)
+------
 # 🗺️ 🏛️ Channels (Communication)
 
    ## Cognitive Dissonance in AI 
@@ -78,15 +85,8 @@ _**We do not build intelligence without being rebuilt by it.**_
 
 
 
-### 🗺️ 🏛️ Tools
- 
-## DARA Project Index: DARA Has Been moved out of the public Garden into a private Repository: DARA FSS
-* [DARA Project](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DARA-Project-Index)
 
-##  DAAD Project Index
-* [DAAD Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DAAD-Project-Index)
 
-------
 # 🗺️ 🏛️  Research
 
 ## Early working papers
