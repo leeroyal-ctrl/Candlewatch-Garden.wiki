@@ -19,9 +19,9 @@ The frontier labs are our designers now. Their creativity and drive are genuine,
 
 Superman with a governor, built into a lawnmower may not be the Superman the world is looking for today. A limited Superman built from the ground up to cut grass beautifully, safely, and nothing else can make the world more comfortable with the Superman your building in the lab.
 
-So Keep growing the general power of Superman in the lab, and when you need a superhero, deploy him. But Don't Deploy that general Power everywhere in the world. Create and deploy special-purpose children everywhere everywhere else, and keep chasing the superman of your dreams and ambition, and believe people when they say he makes them unsettled.
+So Keep growing the general power of Superman in the lab, and when you need a superhero, deploy him. But deploy his children in tiers of risk, and avoid deploying general power everywhere in the world. Create and deploy special-purpose children everywhere everywhere else, and keep chasing the superman of your dreams and ambition, and believe people when they say he makes them unsettled.
   
-The archetype belongs tethered in the lab except on special occasions. It's specialized offspring belong in the world.
+The archetype belongs  in the lab or high risk tiers. It's specialized offspring belong everywhere else in the world.
  
 
 ---
