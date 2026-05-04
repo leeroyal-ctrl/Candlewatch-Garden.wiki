@@ -43,29 +43,37 @@ _**We do not build intelligence without being rebuilt by it.**_
 
 ## SUBSTACKS
 
-## AI Archetypes for the Occasional Traveler  
-* [Series 1 Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler)
+   ## AI Archetypes for the Occasional Traveler  
+   * [Series 1 Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler)
 
-## Cognitive Dissonance in AI  
-* Series 1 Random posts on AI an cognitive dissonance tools, (DAAD, then DARA) 
-* Series 2: Human's relationship to AI: 
-  1. Intro: Its complicated: The Iron Giant theorem & 5 questions
-  2. [Chasing Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
-  3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
-  4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
+   ## Cognitive Dissonance in AI (Substack) 
+   * Series 1 Random posts on AI an cognitive dissonance tools, (DAAD, then DARA) 
+   * Series 2: Human's relationship to AI: 
+     1. Intro: Its complicated: The Iron Giant theorem & 5 questions
+     2. [Chasing Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
+     3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
+     4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
 
    ## The Deployment Gap: Frontier to Deployment (Substack)
-      *  Series 1: Laying out AIPSE-D principles
-      *  Series 2: 
+      *  Series 1: Commercial Deployment and Safety: An AI Framework
+      1. [You can't Deploy what your building](url)  
+      2. [The Map: From Sandbox to Commerce](url)
+      3. [Tiered Risk: Why One Size Fits Nothing](url)
+      4. [Product Safety, Not Speech Regulation](url)
+      5. [Insurability: What Capital Needs to Price the Risk(url)
+      6. [The 1966 Parallel](url)
+      7. [The Stakeholder Map](url)
+      *  Series 2: The Practice of Safety in Frontier AI
+      1. [Framing ](url)
+      2.[](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-meaning-of--Structural-Safety-variance) 
 
 
 ### 🗺️ 🏛️ Tools
  
-## DARA Project: Has Been moved out of IGT Repo into a private Repository: DARA FSS
-* [DARA Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DARA-Project-Index)
+## DARA Project Index: DARA Has Been moved out of the public Garden into a private Repository: DARA FSS
+* [DARA Project](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DARA-Project-Index)
 
-
-##  DAAD Project
+##  DAAD Project Index
 
 *   [ The need for Enterprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
 *   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
