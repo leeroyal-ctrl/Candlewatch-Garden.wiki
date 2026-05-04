@@ -17,7 +17,7 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 * [LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
 ------
 
-# 🏛️Initiatives and Ideas
+# 🏛️Initiatives (Ideas)
 
 
 [The Iron Giant Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
@@ -35,7 +35,7 @@ _**We do not build intelligence without being rebuilt by it.**_
  
 ------
 
-# 🗺️ 🏛️ Channels
+# 🗺️ 🏛️ Channels (Communication)
 
    ## Cognitive Dissonance in AI 
 
