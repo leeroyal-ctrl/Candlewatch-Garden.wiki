@@ -81,7 +81,7 @@ _**We do not build intelligence without being rebuilt by it.**_
 ------
 # 🗺️ 🏛️  Other Research
 
-# Early working papers
+## Early working papers
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
 *   [Creating a Dissonance Adjustment Agent 1.1](Creating-a-Dissonance-Adjustment-Agent-1.1)
 *   [Critical Review of the Iron Giant Theorem](Critical-Review-of-the-Iron-Giant-Theorem)
@@ -95,7 +95,7 @@ _**We do not build intelligence without being rebuilt by it.**_
 *   [10 Phases to Master Agentic-AI](10-Phases-to-Master-Agentic-AI)
 *   [ AI Safety to a 5 Year Old ](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AI-safety-to-a-5-year-old)
  
-# 💻 AI Alignment Drift Research
+## AI Alignment Drift Research
 *   [ Drift Research 101](Research-on--LLM-Drift)
 *   [Governance Rules by LLM](Governance-for-the-major-LLMS‐-How-they-do-it)
 *   [Red Team Methods 101](Red-Team-Probe-Categories)
@@ -130,7 +130,6 @@ _**We do not build intelligence without being rebuilt by it.**_
     *   [Affective Worldview Model-(AWM) (ARBM)](Affective-Worldview-Model-(AWM))
     *   [AI Learning Transformer Architecture Llama](AI-Learning-‐-Transformer-Architecture-‐-Llama-)
 
- 
 #  General IGT Research uncategorized notes  
 
 *   [LLM AI Trig Primer 101 & 15 lessons to a Vector Database Design](Trig-101-Lesson-1)
