@@ -12,9 +12,6 @@ are aimed at crystalizing concepts and ideas that Further AI safety. It can be i
 ## B. Tools 
 are aimed at creating tools that make AI safer. technical solutions to identified problems or challenges.
 
-
-All three p-lots are placed in such a way that they Cross pollinate each other
-
 ## C. Governance to Date
 * LAITAS LLM and Agent Integrity and Transparency Act  -regulates AI like its a human (HOLD)
 * AIPS-D  Artificial Intelligence Product Safety and Disclosure Act regulates AI like a product (Active)
