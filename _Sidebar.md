@@ -12,7 +12,6 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 ###  AIPS-D AI Product Safety and Deployment Act  
 * [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Index)
 * [AIPS-D Supporting Doc Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Supporting-Docs-2.0) 
-------
 
 ### LAITSA
 * [LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
@@ -28,6 +27,15 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 [The Iron Giant Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
 
 _**We do not build intelligence without being rebuilt by it.**_
+
+ 
+## Good News DataSet Project
+*   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
+*   [Groups doing this work 1.0](Groups-Doing--Good-News-Work)
+*   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
+*   [Humanity Compares itself with Christianity](Humanism-Vs-Christianity‐-usual-description)  
+*   [Humanist belief in a Religion context](Humanism-as-a-Religion-Compared-to-Christianity) 
+*   [Humanist belief in a Religion context](Narcissist-Humanist-Religion-Vs-Christianity) 
 
 ------
 
@@ -49,25 +57,15 @@ _**We do not build intelligence without being rebuilt by it.**_
    ## The Deployment Gap: Frontier to Deployment (Substack)
       *  Series 1: Laying out AIPSE-D principles
       *  Series 2: 
- 
+
 
 ### 🗺️ 🏛️ Tools
  
 ## DARA Project: Has Been moved out of IGT Repo into a private Repository: DARA FSS
 * [DARA Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DARA-Project-Index)
 
------- 
-#  Good News DataSet Project
-*   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
-*   [Groups doing this work 1.0](Groups-Doing--Good-News-Work)
-*   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
-*   [Humanity Compares itself with Christianity](Humanism-Vs-Christianity‐-usual-description)  
-*   [Humanist belief in a Religion context](Humanism-as-a-Religion-Compared-to-Christianity) 
-*   [Humanist belief in a Religion context](Narcissist-Humanist-Religion-Vs-Christianity) 
 
-------
-
-#  DAAD Project
+##  DAAD Project
 
 *   [ The need for Enterprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
 *   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
@@ -120,7 +118,7 @@ _**We do not build intelligence without being rebuilt by it.**_
 *   [Data Safe AI is Rare](Data-Safe-AI-is-Rare)
 *   [IT Safety Wrappers for Employee Prompts](IT-Safety-Wrappers-for-Employee-Prompts)
 
----
+ 
 # Early IGT t model research
 
 *   [1. Introduction to the Theory](1.-Introduction-to-the-Theory)
@@ -132,7 +130,7 @@ _**We do not build intelligence without being rebuilt by it.**_
     *   [Affective Worldview Model-(AWM) (ARBM)](Affective-Worldview-Model-(AWM))
     *   [AI Learning Transformer Architecture Llama](AI-Learning-‐-Transformer-Architecture-‐-Llama-)
 
---- 
+ 
 #  General IGT Research uncategorized notes  
 
 *   [LLM AI Trig Primer 101 & 15 lessons to a Vector Database Design](Trig-101-Lesson-1)
