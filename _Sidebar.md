@@ -53,7 +53,7 @@ _We do not build intelligence without being rebuilt by it._
 
 
    ## The Deployment Gap: Frontier to Deployment 
-      [Substack](https://eugeneroyal.substack.com/)
+      https://eugeneroyal.substack.com/
 
       *  Series 1: Commercial Deployment and Safety: An AI Framework
 
