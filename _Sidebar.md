@@ -1,11 +1,11 @@
 # 🏛️ Candlewatch Garden
 
 ------
-A project for cultivating artificial intelligence safety ideas. Here, ideas become seeds, seeds become theoretical projects, and theoretical projects often grow into practical work. The garden has three plots: 
-1.  Governance (legislation)
-2.  Initiatives (Greenhouse)
-3.  Tools (Product architecture)
-4.  Channels (communication) 
+A project for cultivating artificial intelligence safety ideas. Here, ideas become seeds, seeds become theoretical projects, and theoretical projects often grow into practical work. The garden has 4 Cardinal Direction plots: 
+1.  North Governance (legislation)
+2.  South Initiatives (Greenhouse)
+3.  East Tools (Product architecture)
+4.  West Channels (communication) 
 ------
 # 🏛️Governance
  
