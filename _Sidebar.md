@@ -68,7 +68,7 @@ _We do not build intelligence without being rebuilt by it._
      *  Series 2: The Practice of Safety in Frontier AI
 
       1. [Framing ](url)
-      2.[](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-meaning-of--Structural-Safety-variance) 
+      2.[The Meaning of Structural Safety Variance](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-meaning-of--Structural-Safety-variance) 
 
 
    ## AI Archetypes for the Occasional Traveler  
