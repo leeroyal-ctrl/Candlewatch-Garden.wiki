@@ -19,40 +19,37 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 
 # 🏛️Initiatives and Ideas
 
-## FORGE Framework
-* (Now incorporated into AIPS-D)
-* [FORGE Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Forge-Frame-Work-Index-incorporated-into-AIPSE%E2%80%90D-bill))
-
 
 [The Iron Giant Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
 
 _**We do not build intelligence without being rebuilt by it.**_
 
- 
-## Good News DataSet Project
-*   [Good News Dataset Purpose](Good-News-Dataset-Purpose)
-*   [Groups doing this work 1.0](Groups-Doing--Good-News-Work)
-*   [How Known and incidental Bias occurs in AI](The-Need-for-Good-News-Datasets) 
-*   [Humanity Compares itself with Christianity](Humanism-Vs-Christianity‐-usual-description)  
-*   [Humanist belief in a Religion context](Humanism-as-a-Religion-Compared-to-Christianity) 
-*   [Humanist belief in a Religion context](Narcissist-Humanist-Religion-Vs-Christianity) 
+## FORGE Framework
+* (Now incorporated into AIPS-D)
+* [FORGE Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Forge-Frame-Work-Index-incorporated-into-AIPSE%E2%80%90D-bill))
 
+ 
+## Good News DataSet 
+
+[Good news Dataset Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Good-News-RL-DataSet-Index)
+ 
 ------
 
 # 🗺️ 🏛️ Channels
 
-## SUBSTACKS
-
    ## AI Archetypes for the Occasional Traveler  
+      (Substack)
    * [Series 1 Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler)
 
-   ## Cognitive Dissonance in AI (Substack) 
-   * Series 1 Random posts on AI an cognitive dissonance tools, (DAAD, then DARA) 
+   ## Cognitive Dissonance in AI 
+      (Substack) 
+   * Series 1 AI and cognitive dissonance tools, (DAAD, then DARA) 
    * Series 2: Human's relationship to AI: 
      1. Intro: Its complicated: The Iron Giant theorem & 5 questions
      2. [Chasing Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
      3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
      4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
+
 
    ## The Deployment Gap: Frontier to Deployment (Substack)
       *  Series 1: Commercial Deployment and Safety: An AI Framework
@@ -74,20 +71,10 @@ _**We do not build intelligence without being rebuilt by it.**_
 * [DARA Project](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DARA-Project-Index)
 
 ##  DAAD Project Index
-
-*   [ The need for Enterprise Coherence DAAD Substack 1](https://substack.com/profile/245230198-lee-royal/note/c-191902073?utm_source=substack&utm_content=first-note-modal)
-*   [AADL (Bluetooth) Protocol-1.0)](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AADL-(Bluetooth)-protocol-1.0)] 
-*   [ What is an Orchestrator?](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/What-is-an-Orchestrator%3F)
-*   [ Prompt to Generate CPU-GPU Requirements](Prompt-to-Generate-CPU-GPU-Requirements)
-*   [ RFP Questionnaire for DAAD Production build](RFP-Questionnaire-for-DAAD-Production-build)
-*   [POC DAAD Build out Specs](POC-DAAD-Build-out-Specs)
-*   [DAAD-1.1-Compare-to-Other-Designs](DAAD-1.1-Compare-to-Other-Designs)
-*   [An Enterprise Coherence Engine for Multi‐Agent AI Ecosystems](DAAD-as-an-Enterprise-Coherence-Engine-for-Multi‐Agent-AI-Ecosystems)
-*   [Aligning Enterprise AI Agents to your KPIs Executive Summary 1.1a](Aligning-Enterprise--AI-Agents-to-your-KPIs-1.1)
-*   [Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b](Technical-Companion-for-AI-Practitioners-to-Executive-Summary-1.1b)
+* [DAAD Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DAAD-Project-Index)
 
 ------
-# 🗺️ 🏛️  Other Research
+# 🗺️ 🏛️  Research
 
 ## Early working papers
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
@@ -127,7 +114,7 @@ _**We do not build intelligence without being rebuilt by it.**_
 *   [IT Safety Wrappers for Employee Prompts](IT-Safety-Wrappers-for-Employee-Prompts)
 
  
-# Early IGT t model research
+# Early CWG model research
 
 *   [1. Introduction to the Theory](1.-Introduction-to-the-Theory)
 *   [2. The Mathematical Framework](2.-The-Mathematical-Framework)
@@ -138,7 +125,7 @@ _**We do not build intelligence without being rebuilt by it.**_
     *   [Affective Worldview Model-(AWM) (ARBM)](Affective-Worldview-Model-(AWM))
     *   [AI Learning Transformer Architecture Llama](AI-Learning-‐-Transformer-Architecture-‐-Llama-)
 
-#  General IGT Research uncategorized notes  
+#  Later Research  
 
 *   [LLM AI Trig Primer 101 & 15 lessons to a Vector Database Design](Trig-101-Lesson-1)
 *   [Markov Decision Process (MDP) 101](Markov-Decision-Process-(MDP)-101)
