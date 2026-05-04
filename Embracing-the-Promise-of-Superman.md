@@ -15,13 +15,13 @@ But the archetype has always carried a hidden cost.
 
 Superman does not collaborate well. He can arrive, he can answer, he can fight and fix, but an archetype of unlimited individual capability leaves no room for the ordinary human unless you are the person being rescued. The myth is generous in intent and isolating in practice. It places every burden on the figure being built and nothing on the culture, the contexts, the relationships that make unlimited capability useful at human scale.
 
-The frontier labs are our designers now. Their creativity and drive are genuine, their intent generous. But the chase for a sufficient Superman may be leaving the capability of custom smaller lower-capacity  models off the table.
+The frontier labs are our designers now. Their creativity and drive are genuine, their intent generous, (good intent is not a deployment architecture) But the chase for a sufficient Superman may be leaving the capability of custom smaller lower-capacity  models off the table.
 
 Superman with a governor, built into a lawnmower may not be the Superman the world is looking for today. A limited Superman built from the ground up to cut grass beautifully, safely, and nothing else can make the world more comfortable with the Superman your building in the lab.
 
-So Keep building the general power of Superman in the lab. Don't Deploy that general Power everywhere in the world. Create special-purpose children into  everywhere designed from what you learned from chasing the superman of your dreams.
+So Keep growing the general power of Superman in the lab, and when you need a superhero, deploy him. But Don't Deploy that general Power everywhere in the world. Create and deploy special-purpose children everywhere everywhere else, and keep chasing the superman of your dreams and ambition, and believe people when they say he makes them unsettled.
   
-The archetype belongs in the lab. Its specialized offspring belong in the world.
+The archetype belongs tethered in the lab except on special occasions. It's specialized offspring belong in the world.
  
 
 ---
