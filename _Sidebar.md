@@ -1,7 +1,7 @@
 # 🏛️ Candlewatch Garden
 
 ------
-A project for cultivating artificial intelligence safety ideas. Here, ideas become seeds, seeds become theoretical projects, and theoretical projects often grow into practical work. The garden has 4 Cardinal Direction plots: 
+Cultivating artificial intelligence safety ideas. Here, ideas are seeds seeds that germinate into seedlings, and seedlings can grow into plant projects Projects into Food. The garden has 4 plots: 
 1.  North Governance (legislation)
 2.  South Initiatives (Greenhouse)
 3.  East Tools (Product architecture)
