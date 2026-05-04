@@ -37,12 +37,10 @@ _**We do not build intelligence without being rebuilt by it.**_
 
 # 🗺️ 🏛️ Channels
 
-   ## AI Archetypes for the Occasional Traveler  
-      (Substack)
-   * [Series 1 Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler)
-
    ## Cognitive Dissonance in AI 
+
       (Substack) 
+
    * Series 1 AI and cognitive dissonance tools, (DAAD, then DARA) 
    * Series 2: Human's relationship to AI: 
      1. Intro: Its complicated: The Iron Giant theorem & 5 questions
@@ -51,8 +49,11 @@ _**We do not build intelligence without being rebuilt by it.**_
      4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
 
 
-   ## The Deployment Gap: Frontier to Deployment (Substack)
+   ## The Deployment Gap: Frontier to Deployment 
+      (Substack)
+
       *  Series 1: Commercial Deployment and Safety: An AI Framework
+
       1. [You can't Deploy what your building](url)  
       2. [The Map: From Sandbox to Commerce](url)
       3. [Tiered Risk: Why One Size Fits Nothing](url)
@@ -60,9 +61,21 @@ _**We do not build intelligence without being rebuilt by it.**_
       5. [Insurability: What Capital Needs to Price the Risk(url)
       6. [The 1966 Parallel](url)
       7. [The Stakeholder Map](url)
-      *  Series 2: The Practice of Safety in Frontier AI
+ 
+     *  Series 2: The Practice of Safety in Frontier AI
+
       1. [Framing ](url)
       2.[](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-meaning-of--Structural-Safety-variance) 
+
+
+
+   ## AI Archetypes for the Occasional Traveler  
+      
+      (Substack)
+
+   * [Series 1 Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler)
+
+
 
 
 ### 🗺️ 🏛️ Tools
