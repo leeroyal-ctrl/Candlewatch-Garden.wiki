@@ -9,12 +9,12 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 ------
 # 🏛️Governance
  
-##  AIPS-D AI Product Safety and Deployment Act  
+###  AIPS-D AI Product Safety and Deployment Act  
 * [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Index)
 * [AIPS-D Supporting Doc Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Supporting-Docs-2.0) 
 ------
 
-## LAITSA
+### LAITSA
 * [LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
 ------
 
