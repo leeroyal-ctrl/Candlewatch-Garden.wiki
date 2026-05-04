@@ -7,7 +7,7 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 3.  East Tools (Product architecture)
 4.  West Channels (communication) 
 ------
-# 🏛️Governance (legislation)
+# 🏛️Governance (legislation) North
  
 ###  AIPS-D AI Product Safety and Deployment Act  
 * [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Index)
@@ -15,26 +15,21 @@ A project for cultivating artificial intelligence safety ideas. Here, ideas beco
 
 ### LAITSA
 * [LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
-------
+------------------
 
-# 🏛️Initiatives (Ideas)
-
-
+# 🏛️Initiatives (Ideas) South
 [The Iron Giant Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
-
-_**We do not build intelligence without being rebuilt by it.**_
+_We do not build intelligence without being rebuilt by it._
 
 ## FORGE Framework
 * (Now incorporated into AIPS-D)
 * [FORGE Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Forge-Frame-Work-Index-incorporated-into-AIPSE%E2%80%90D-bill))
-
  
 ## Good News DataSet 
-
 [Good news Dataset Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Good-News-RL-DataSet-Index)
  
 ------
-### 🗺️ 🏛️ Tools
+# 🏛️ Tools (Devices) East
  
 ## DARA Project Index: DARA Has Been moved out of the public Garden into a private Repository: DARA FSS
 * [DARA Project](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DARA-Project-Index)
@@ -42,7 +37,7 @@ _**We do not build intelligence without being rebuilt by it.**_
 ##  DAAD Project Index
 * [DAAD Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DAAD-Project-Index)
 ------
-# 🗺️ 🏛️ Channels (Communication)
+# 🗺️ 🏛️ Channels (Communication) West
 
    ## Cognitive Dissonance in AI 
 
