@@ -48,6 +48,7 @@ _We do not build intelligence without being rebuilt by it._
    * Series 2: Human's relationship to AI: 
      1. Intro: Its complicated: The Iron Giant theorem & 5 questions
      2. [Chasing Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
+        [Embracing the promise of Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Embracing-the-Promise-of-Superman) 
      3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
      4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
 
