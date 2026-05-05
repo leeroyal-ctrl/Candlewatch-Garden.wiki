@@ -59,7 +59,7 @@ _We do not build intelligence without being rebuilt by it._
 
       *  Series 1: Commercial Deployment and Safety: An AI Framework
 
-      1. [The Map: From Sandbox to Commerce]
+      1. [The Map: From Sandbox to Commerce](https://eugeneroyal.substack.com/p/the-map-from-sandbox-to-commerce)
       2. [You can't Deploy what your building](url)  
       3. [Tiered Risk: Why One Size Fits Nothing](url)
       4. [Product Safety, Not Speech Regulation](url)
