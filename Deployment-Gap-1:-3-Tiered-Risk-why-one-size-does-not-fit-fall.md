@@ -9,7 +9,7 @@ Now picture an AI harness deployment framework with no tiers. A creative writing
 
 Neither outcome is acceptable. One-size-fits-all compliance doesn't protect the public. It just makes the framework unworkable — and unworkable frameworks get ignored.
 
-The principle I keep coming back to is this: compliance cost should scale with capability and risk. That's what tiering does. And tiering is what makes specialized AI products commercially viable at scale.
+_**Here is a reasonable principle: compliance cost should scale with capability and risk. That's what tiering does. And tiering is what makes specialized AI products commercially viable at scale.**_
 
 The Commercial Case for Tiering
 Here is the economic logic, stated plainly.
