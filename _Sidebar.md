@@ -45,14 +45,18 @@ _We do not build intelligence without being rebuilt by it._
       (Substack) 
 
    * Series 1 AI and cognitive dissonance tools, (DAAD, then DARA)
-    r=4204ty&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true) 
+ 
    * Series 2: Human's relationship to AI: 
      * 1. [What are You: Coffee with AI](https://open.substack.com/pub/leeroyal/p/what-are-you?) 
-     * 2. [Chasing Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
-        [Embracing the promise of Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Embracing-the-Promise-of-Superman) 
+     * 2. [Embracing the promise of Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Embracing-the-Promise-of-Superman)     
      * 3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
      * 4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
-
+Ideas
+assessment-professional methodology
+The both/and reframe on chasing Superman (lab keeps building, deployment specializes)
+The lawnmower illustration (throttled-down general model is fragile safety; purpose-built is structural safety)
+The CCP / Western LLM asymmetry on collaboration possibilities
+The structural-safety terminology collision worth flagging
 
    ## The Deployment Gap: Frontier to Deployment 
       https://eugeneroyal.substack.com/
