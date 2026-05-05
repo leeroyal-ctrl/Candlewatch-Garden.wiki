@@ -6,7 +6,9 @@
 * [White paper 1 The need](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Lee's-white-paper-1:-The-Need)
 * [White paper 2 to Frontier AI](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/White-Paper-To-Frontier-AI-leadership)
 
+Bills out there
 [H-2750 SANDOX act 25-26](https://www.congress.gov/bill/119th-congress/senate-bill/2750?hl=Sandbox&s=3&r=4)
+[CA SB1047](https://legiscan.com/CA/text/SB1047/id/2919384)
 
 AIPS-D: Bill is draft structure complete: making minor changes; preparing Send out supporting documents:
 
