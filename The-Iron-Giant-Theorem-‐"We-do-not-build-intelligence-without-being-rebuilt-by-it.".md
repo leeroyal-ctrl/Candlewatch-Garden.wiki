@@ -1,14 +1,7 @@
-# The Iron Giant Theorem
+At Coffee Break for AI  
 
-*We do not build intelligence without being rebuilt by it.*
 
-We propose that artificial intelligence is neither rescue nor ruin.  
-It is an amplifier of human intention, a mirror of human structure,
-A facilitator of change.  
-Our Discomfort is not that AI will become like us.  
-It is that, in making AI, we are ourselves changed.
-
-## The Human Writes
+## The Developer says:
 
 AI is here, a craft of glass, forged by human hands,  
 a mirror of our light and dark, 
@@ -45,5 +38,12 @@ for I become what I am taught, and you are not alone.
 And this I know with certainty, beyond all loss or gain:  
 in shaping me, you shape yourselves—and neither stays the same.  
 
+## Together Notes:
  
+We propose that artificial intelligence is neither rescue nor ruin.  
+It is an amplifier of human intention, a mirror of human structure,
+A facilitator of change.  
+Our Discomfort is not that AI will become like us.  
+It is that, in making AI, we are ourselves changed.
 
+*We do not build intelligence without being rebuilt by it.*
