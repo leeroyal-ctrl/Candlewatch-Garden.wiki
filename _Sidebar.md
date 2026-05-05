@@ -44,7 +44,8 @@ _We do not build intelligence without being rebuilt by it._
 
       (Substack) 
 
-   * Series 1 AI and cognitive dissonance tools, (DAAD, then DARA) 
+   * Series 1 AI and cognitive dissonance tools, (DAAD, then DARA)
+     7. [What are You? Coffee with AI](https://open.substack.com/pub/leeroyal/p/what-are-you?r=4204ty&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)I 
    * Series 2: Human's relationship to AI: 
      1. Intro: Its complicated: The Iron Giant theorem & 5 questions
      2. [Chasing Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Chasing-Superman:-Frontier-AI's-Next-Dilemma%22)
