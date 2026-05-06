@@ -11,60 +11,71 @@ Neither outcome is acceptable. One-size-fits-all compliance doesn't protect the 
 
 _**Here is a reasonable principle: compliance cost should scale with capability and risk. That's what tiering does. And tiering is what makes specialized AI products commercially viable at scale.**_
 
-The Commercial Case for Tiering
-Here is the economic logic, stated plainly.
+## The Commercial Case for Tiering
 
-Frontier AI research is expensive. The products built on top of frontier models are where the revenue lives — specialized tools for law, medicine, finance, education, infrastructure, defense. The more of those products that can reach the market, the more capital flows back to fund the next generation of frontier research. That's the virtuous cycle we've been tracing through this series.
+Frontier AI research is expensive, yet The products deployed around adequate models are where the revenue lives. The places we know about now are,  specialized tools for law, medicine, finance, education, infrastructure, defense. And More deployments will emerge for a generation. The more of those products that can reach the market, the more capital flows back to fund the next generation of frontier research. That's the virtuous cycle we've been tracing through this series.
 
-But specialized products require specialization to be commercially viable. A builder developing a contract review tool for mid-market law firms is operating in a different risk environment than a builder developing an autonomous diagnostic tool for rural hospitals. If both face the same compliance burden — the same pre-market review depth, the same audit cadence, the same disclosure requirements — the economics only work for the players large enough to absorb the overhead. Smaller builders can't ship. The market concentrates. Specialization dies.
+But specialized products require specialization to be commercially viable. A builder developing a "contract review deployed product for mid-market law firms", or even a lawn mower, is operating in a different risk environment than a builder developing an "autonomous diagnostic deployed product for rural hospitals," or an autonomous robot. If they all face the same compliance burden, the products cannot cost effectively and safely scale. It may be simpler for the Frontier LLM builder, but running your company like its just a software exposes you and your customers to unacceptable risk and escalating cost.
 
-One risk tier for all AI creates bureaucracy or skips governance. Risk classification that applies oversight proportionate to actual stakes and autonomy is what makes the system work.Agility at Scale
+One risk tier for all AI creates bureaucracy or skips governance. Risk classification that applies oversight proportionate to actual stakes and autonomy is what makes the system work. Agility at Scale.
 
-Tiering solves this by letting the market segment naturally. Builders in lower-risk domains face lighter compliance — defined standards they can design against, reasonable documentation, no pre-market review. Builders in higher-risk domains face proportionate requirements — more rigorous, more auditable, more disclosure — because the stakes justify it. The framework becomes something you can actually build a business plan around.
+## Tiering solves this by letting the market segment naturally
 
-Not all AI systems warrant the same level of scrutiny. High-impact models require stricter controls.clarifai The commercial insight is the mirror image: lower-impact models require lighter controls — and that lighter touch is what makes the lower tiers commercially live.
+Not all AI systems warrant the same level of scrutiny. High-impact models require stricter controls. Lower impact models require lighter controls and this makes the lower tiers more commercially live. Knowing the tiers creates standards developers can design and budget for, reasonable documentation, appropriate review (or only Quality assurance if no review is needed.) Builders in higher-risk domains face proportionate requirements. Tiers limit more rigorous, more auditable, more logging, more disclosure to these kinds of deployed products because the stakes justify it. The framework becomes something you can actually build a business plan around.
 
-The Public-Interest Case for Tiering
-The public-interest argument for tiering follows directly.
+## The Public-Interest Case for Tiering
 
-Where AI is deployed in high-stakes domains — clinical decision support, credit underwriting, criminal justice, critical infrastructure — the consequences of failure are serious, sometimes irreversible, and often distributed across people who had no say in whether the product was deployed. High-risk classification depends on the domain — healthcare, employment, credit — decision type (consequential vs. advisory), affected population, and reversibility of outcomes.GLACIS Those are exactly the right variables. The question isn't just what the product does in a demo; it's what happens when it fails in the field, to whom, and whether they can recover.
+Where AI is deployed in high-stakes domains — clinical decision support, credit underwriting, criminal justice, critical infrastructure — the consequences of failure are serious, sometimes irreversible, and often distributed across people who had no say in whether the product was deployed. High-risk classification depends on the domain, the capacity the model acquires with given tools, and its human oversight (or lack thereof.) Healthcare, employment, credit (consequential vs. advisory),. The question isn't just what the product does in a demo; it's what happens when it fails in the field, to whom, and whether they can recover.
 
-AI risk classification is the systematic categorization of AI systems based on their potential for harm — considering harm severity, the probability of that harm occurring, and whether the damage can be reversed.Agility at Scale A framework that concentrates its most demanding requirements on these products is doing what product safety law is designed to do: protecting the people most exposed to the worst outcomes.
+AI risk classification is the systematic categorization of AI systems based on their potential for harm — considering harm severity, the probability of that harm occurring, and whether the damage can be reversed. Agility at Scale A framework that concentrates its most demanding requirements on these products is doing what product safety law is designed to do: protecting the people most exposed to the worst outcomes.
 
 The inverse is equally important. Stratifying risks by severity and scale allows organizations to allocate resources proportionally to potential likelihood and impact. This tiered approach to governance means both comprehensive risk management and appropriate special handling for potentially catastrophic scenarios, balancing safety with continued innovation.Frontier Model Forum Tiering isn't a gift to lower-tier builders. It's a rational allocation of limited regulatory attention. You get to concentrate scrutiny where it belongs because you've thoughtfully defined where it doesn't belong.
 
-An Illustrative Tier Sketch
+ 
+
 What follows is an illustration, not a specification. The specific tier boundaries, the criteria for each, and the compliance obligations attached to each are exactly the kind of questions that require industry expertise, standards body engagement, and regulatory process to answer well. I'm not trying to resolve them here. I'm trying to make the architecture legible.
 
 Think of five tiers, numbered zero through four.
 
-Tier 0 — General purpose, no held-out domain claims. A general-purpose assistant that makes no specific domain claims, operates under human oversight, and is not sold into regulated use cases. The compliance requirement is primarily disclosure: what it is, what it isn't, what known limitations it carries. No pre-market review. Registration only. Examples: general productivity assistants, creative writing tools, consumer-facing chat interfaces.
+Tier 0 — De minimus A Covered System deployment is Tier 0 where: (a) it uses covered model mechanisms;
+(b) it does not generate novel content; and limited to inbound Rag.
+(c) it does not make or materially determine decisions having a material effect on a person.
+Tier 0 generally includes systems limited to classification, filtering, ranking, recommendation, prediction, or similar bounded operations that do not independently create novel output and do not produce material-effect determinations about persons
+ General purpose, no held-out domain claims. A general-purpose assistant that makes no specific domain claims, operates under human oversight, and is not sold into regulated use cases. The compliance requirement is primarily disclosure: what it is, what it isn't, what known limitations it carries. No pre-market review. Registration only. Examples: general productivity assistants, creative writing tools, consumer-facing chat interfaces.
+
 
 Tier 1 — Domain-adjacent, advisory only. Products making soft domain claims — "useful for legal research," "helpful for fitness planning" — but explicitly advisory, with human final authority, and not marketed into regulated professional practice. Disclosure plus basic performance documentation against defined accuracy floors. Examples: a consumer-facing legal FAQ tool, a dietary guidance app, an entry-level coding assistant.
+A Covered System deployment is Tier 1 where: (a) it generates novel content;
+(b) it cannot take consequential action; and
+(c) no higher tier or classification floor applies.
 
-Tier 2 — Specialized and consequential, human in the loop. Products embedded in consequential decisions — HR screening, loan pre-qualification, educational assessment — but with human review before final action. Meaningful compliance: documented performance benchmarks, bias and fairness testing, audit trails, disclosure to affected individuals. Periodic post-market monitoring. Examples: a recruiting screening tool, a mortgage pre-approval assistant, an adaptive tutoring system.
+Tier 1 generally includes systems in which the human user remains the sole actor outside the user session and the system’s outputs do not by themselves alter external systems, records, legal relations, or third-party communications.
 
-Tier 3 — High-stakes, limited autonomy, regulated domain. Products operating in clinical, legal, financial, or infrastructure contexts with meaningful decision weight — not merely advisory. Pre-market performance review, rigorous documentation, audit rights, incident reporting, and ongoing post-market surveillance. Examples: a clinical decision support system, an autonomous underwriting engine, a legal research tool sold into active case management.
+Tier 2 — Standard Risk , Specialized and consequential, human in the loop. Products embedded in consequential decisions — HR screening, loan pre-qualification, educational assessment — but with human review before final action. Meaningful compliance: documented performance benchmarks, bias and fairness testing, audit trails, disclosure to affected individuals. Periodic post-market monitoring. 
 
-Tier 4 — Autonomous, safety-critical, high reversibility cost. Products operating with significant autonomy in safety-critical environments where failures could cause serious harm at scale — and where recovery is difficult or impossible. The most demanding pre-market review, mandatory third-party audit, continuous monitoring, public incident reporting, and clear liability allocation. These are domains where AI could lower barriers to conducting attacks against critical infrastructure, or where the potential impacts to public safety and security could be severe and felt on a large scale.Frontier Model Forum Examples: AI-embedded critical infrastructure control systems, autonomous medical devices, systems with meaningful national security implications.
+Examples: a recruiting screening tool, a mortgage pre-approval assistant, an adaptive tutoring system.
+
+Tier 3 — Higher Hazard High-stakes, limited autonomy, regulated domain. Products operating in clinical, legal, financial, or infrastructure contexts with meaningful decision weight — not merely advisory. Pre-market performance review, rigorous documentation, audit rights, incident reporting, and ongoing post-market surveillance. Examples: a clinical decision support system, an autonomous underwriting engine, a legal research tool sold into active case management.
+
+Tier 4 — Exceptional Hazard Autonomous, safety-critical, high reversibility cost. Products operating with significant autonomy in safety-critical environments where failures could cause serious harm at scale — and where recovery is difficult or impossible. The most demanding pre-market review, mandatory third-party audit, continuous monitoring, public incident reporting, and clear liability allocation. These are domains where AI could lower barriers to conducting attacks against critical infrastructure, or where the potential impacts to public safety and security could be severe and felt on a large scale. Frontier Model Forum Examples: AI-embedded critical infrastructure control systems, autonomous medical devices, systems with meaningful national security implications.
 
 To be clear: these numbers, these names, and these examples are placeholders. The purpose of sketching them is to show that the tier structure has an internal logic — and that the logic is proportionality, not arbitrary bureaucracy.
 
 What Determines a Tier
-The five variables I keep coming back to for tier placement:
 
-Use domain. Domain — healthcare, employment, credit — is a primary driver of high-risk classification.GLACIS Domain tells you something about the regulatory context that already exists, the vulnerability of the people involved, and the standards infrastructure that can be leveraged.
+I'm thinking there are at least five consequential variables: 
 
-Decision autonomy. How much of the consequential decision does the product make without human review? The level of decision autonomy is one of the critical classification variables, alongside data sensitivity, affected population size, and reversibility.Agility at Scale A product that flags for human review is materially different from one that acts.
+1. **Use domain** healthcare, employment, credit — is a primary driver of high-risk classification.GLACIS Domain tells you something about the regulatory context that already exists, the vulnerability of the people involved, and the standards infrastructure that can be leveraged.
 
-Scale. How many people are affected, at what frequency? A product used by one hospital is a different risk surface than one deployed across a national health system. Scale multiplies whatever the underlying risk profile is.
+2. **Decision autonomy**. How much of the consequential decision does the product make without human review? The level of decision autonomy is one of the critical classification variables, alongside data sensitivity, affected population size, and reversibility.Agility at Scale A product that flags for human review is materially different from one that acts.
 
-Reversibility. This is the variable that gets underweighted in most conversations. What distinguishes AI risk from general risk management is the interplay of harm severity, harm probability, and reversibility of harm — dimensions that traditional frameworks weren't designed to capture.Agility at Scale A wrongly denied loan has a path to appeal. A wrongly performed diagnostic action during a procedure may not.
+3. **Scale **How many people are affected, at what frequency? A product used by one hospital is a different risk surface than one deployed across a national health system. Scale multiplies whatever the underlying risk profile is.
 
-Held-out claims. What does the product claim to do? A product that explicitly claims clinical accuracy for diagnostic use has made a commitment that a general-purpose tool has not. Claims drive the tier as much as capability does. This is where marketing and compliance have to talk to each other — because a product that is built to one standard and sold as another is a mismatch the framework has to resolve.
+4. **Reversibility** This is the variable that gets underweighted in most conversations. What distinguishes AI risk from general risk management is the interplay of harm severity, harm probability, and reversibility of harm — dimensions that traditional frameworks weren't designed to capture.Agility at Scale A wrongly denied loan has a path to appeal. A wrongly performed diagnostic action during a procedure may not.
+
+5.** Held-out claims** What does the product claim to do? A product that explicitly claims clinical accuracy for diagnostic use has made a commitment that a general-purpose tool has not. Claims drive the tier as much as capability does. This is where marketing and compliance have to talk to each other — because a product that is built to one standard and sold as another is a mismatch the framework has to resolve.
 
 The Hard Questions
-I want to be direct about where I don't have clean answers — because these are exactly where industry expertise matters most.
 
 Who classifies, and who reviews the classification? The builder classifying their own product against tier criteria is a starting point, not an endpoint. Some products will be straightforward. Others will sit at tier boundaries where the classification is genuinely contested. The framework needs a process for that — and a body with the technical competence to adjudicate it — that isn't so slow it becomes a bottleneck to deployment.
 
