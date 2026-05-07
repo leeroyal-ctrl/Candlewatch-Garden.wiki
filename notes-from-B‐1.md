@@ -116,4 +116,44 @@ A multi-agent system has uncharacterized collective behavior when its actions do
  
 A criteria for assign to a tier Embodied or Physical Systems: When a Covered System is embodied in, controls, or materially influences a physical system, robot, vehicle, industrial process, or other system capable of direct physical-world effect.
 
+Deployment Mutability (B-1-10)
+Each deployment may be designated, where relevant under this Act or Annex B, according to post-deployment mutability.
+(a) MUTABLE — the AI system may be updated post-deployment without formal pre-approval beyond processes otherwise required by law or policy.
+(b) CONTROLLED — updates are subject to a defined review, approval, or change-management process.
+(c) ANCHORED — the model or hazard-relevant AI component is frozen for certification or approval purposes, and model changes require re-evaluation, re-certification, or equivalent review before continued deployment.
+
+Reclassification upon update
+A mutable or controlled deployment that receives an update materially affecting tier criteria, action capability, autonomy, access, safety controls, or other hazard-relevant characteristics shall be re-evaluated and, where required, re-classified and re-registered under this Act.
+
+Anchored systems
+For deployments designated as Anchored, no material change to the model or hazard-relevant AI component shall be treated as covered by the existing classification unless re-evaluated in accordance with the Act, Annex B, and any applicable authorization or certification requirements.
+
+Deployment documentation (B-1-11)
+The responsible deployer or equivalent keeps documentation supporting deployment classification including: 
+
+(a) action capabilities;
+(b) oversight structure;
+(c) instrumental capabilities, interfaces, and resource access;
+(d) mutability status;
+(e) relevant evaluations, self-tests, or audits; and
+(f) basis for the tier assigned.
+
+Attestation
+Where required by this Act, a responsible party shall attest to the accuracy of model characterization or deployment classification, including any material facts necessary to support the assigned tier.
+
+Reclassification triggers when where there is a material change in: 
+(a) model capability;
+(b) instrumental capabilities or external-action capabilities;
+(c) access to seriously harmful resources;
+(d) rate or scale of consequential action;
+(e) oversight architecture;
+(f) mutability or update status;
+(g) self-modification capability;
+(h) collective multi-agent behavior;
+(i) physical operating environment; or
+(j) any other hazard-relevant characteristic recognized by the Agency.
+
+Incident-based review
+A pattern of incidents, near misses, safety findings, regulator findings, or newly identified capabilities may provide grounds for Agency-directed re-evaluation or reclassification under this Annex.
+
 
