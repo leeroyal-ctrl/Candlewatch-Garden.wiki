@@ -1,7 +1,8 @@
 What would a practical AI risk-tier classification system actually look like?
-They would likely Tiered by operational capability — not marketing claims, model size, or whether a company calls something “just an assistant.”
 
-The framework categorizes Deployed AI systems across factors like:
+Deployed AI (LLM + Stack + Harness) would likely be Tiered by operational capability — not marketing claims, model size, or whether a company calls something “just an assistant.”
+
+Deployed AI systems Would be categorized across factors like:
 
 * autonomy
 * external action capability
@@ -50,21 +51,20 @@ Systems involving:
 
 The framework also needs definitions to which objective metric standards for present and future AI governance:
 
-* “Consequential Action”
-* “Material Effect”
-* “Reference Human Review Rate”
-* “Seriously Harmful Resources”
-* “Deployment Mutability”
-* “Incident-Based Reclassification”
+* “Consequential Action”: when it causes a real outside effect instead of just staying inside the system
+* “Material Effect”: when it changes or strongly affects a person’s access to important things like work, credit, housing, insurance, education, healthcare, government benefits, legal rights, physical freedom, or other protected areas
+* “Reference Human Review Rate”: The approval rate a which a trained human can reasonably check in an hour
+* “Seriously Harmful Resources” Resources that if, a deployed AI system has bad or uncontrolled access, could reasonably lead to serious injury, death, or major harm.
+* “Deployment Mutability”: Can the the system be altered, post deployment: is it changeable, controlled only, or anchored
+* “Incident-Based Reclassification” T-(Think auto recall)
 
-One of the more important ideas is that classification needs to be *dynamic*.
+One of the more important ideas is that classification needs to be *dynamic*. This matters because modern AI systems are increasingly modular, continuously updated, and capable of acting outside the user session. Static compliance models likely won’t be sufficient.
 
-Most AI deployments will not be Frontier LLMs, with Low capacities as deployed so a Deployment would have a safety-evaluated status label:
-
-* Fully Evaluated
-* Partially Evaluated
+Most AI deployments will not be Frontier LLMs, will have Low capacities as deployed so an AI Deployment would have a safety-evaluated status label:
 * Not Evaluated
-
+* Partially Evaluated
+* Fully Evaluated
+ 
 And deployments may require reclassification when there are material changes in:
 
 * model capability
@@ -77,10 +77,9 @@ And deployments may require reclassification when there are material changes in:
 * physical operating environment
 
 This matters because modern AI systems are increasingly modular, continuously updated, and capable of acting outside the user session.
-
 Static compliance models likely won’t be sufficient.
 
-The proposal also introduces concepts like:
+Concepts like the following could be included:
 
 * mutable vs controlled vs anchored deployments
 * deployer attestation obligations
