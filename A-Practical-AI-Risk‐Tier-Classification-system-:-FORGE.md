@@ -30,7 +30,7 @@ Systems capable of consequential actions, but only with meaningful per-action hu
 
 ### Tier 3 — Higher Hazard
 
-Systems with significant autonomy between human checkpoints:
+Systems with significant autonomy between human checkpoints: Tier 2 and Tier 3 are distinguished primarily by whether human intervention remains practically meaningful at the operational tempo of the system.
 
 * initiating actions independently
 * operating faster than humans can reasonably supervise
@@ -38,7 +38,7 @@ Systems with significant autonomy between human checkpoints:
 * generating subgoals
 * reducing practical human oversight
 
-### Tier 4 — Exceptional Hazard
+### Tier 4 — Exceptional Hazard. Certain Tier 4 criteria would address emerging or currently non-public capabilities, including advanced military, infrastructure, or highly autonomous systems whose operational behavior may exceed presently commercialized AI deployments. Some exceptional-hazard criteria would require future development of standardized testing and evaluation methodologies.
 
 Systems involving:
 
@@ -92,6 +92,16 @@ Can we build AI governance systems that evaluate *real-world operational behavio
 That is where the next phase of AI policy likely begins.
 
 — Eugene S. Royal Jr.
+
+
+#AIGovernance
+#AISafety
+#AIPolicy
+#AgenticAI
+#AutonomousSystems
+#AIRegulation
+#ResponsibleAI
+#AIRisk
 
 ---
 
