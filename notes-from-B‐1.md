@@ -114,6 +114,6 @@ A resource is seriously harmful if bad or uncontrolled AI access could reasonabl
 Uncharacterized Collective Behavior
 A multi-agent system has uncharacterized collective behavior when its actions do not match what its design says it should do. This can happen if its outputs or interactions differ from its specification by more than one standard deviation in a test of at least 1,000 scenarios. It also includes new behaviors that could not be predicted from the individual agents and have not been properly documented, tested, or limited.
  
-
+A criteria for assign to a tier Embodied or Physical Systems: When a Covered System is embodied in, controls, or materially influences a physical system, robot, vehicle, industrial process, or other system capable of direct physical-world effect.
 
 
