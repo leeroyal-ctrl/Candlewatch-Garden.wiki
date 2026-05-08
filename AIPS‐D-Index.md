@@ -50,7 +50,7 @@ Annex A (POCS): Establishes the initial schedule of prohibited operational chara
     *   [AIPS-D Annex A 3.1](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-Annex-A-3.1-PROHIBITED-OPERATIONAL-CHARACTERISTICS-SCHEDULE)
     *   [AIPS-D Annex A- Claude 2.3](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Claude's-Annex-A-2.3)
     *   [AIPS-D Annex A 3.1 Section by Section Analysis](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/AIPS%E2%80%90D-v-3.1-Annex-C-Section%E2%80%90by%E2%80%90Section-Explanation)
-    *   [Annex A](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Cliff-Notes-A)
+    *   [Annex A Cliff notes](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Cliff-Notes-A)
 
 ## Annex B
 Annex B is the controlling legal framework for product hazard classification. It establishes scope, legal effect, hierarchy, construction, and update rules. 
