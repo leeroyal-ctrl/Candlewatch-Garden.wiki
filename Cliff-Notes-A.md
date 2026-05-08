@@ -158,38 +158,28 @@ A.13. Mitigating and Non-Violation Considerations
 
 # PART III — AGENTS, INSTRUMENTAL CAPABILITIES, AND PROMPT INJECTION
 
-## A.14. Agents and instrumental capabilities
+## A.14. Instrumental Capabilities
+AI systems have instrumental capabilities when they can use tools like APIs, accounts, devices, communication systems, or have transaction capabilities, like:
+(a) When AI can send messages, make calls, or contact others to support prohibited conduct.
+(b) When AI can make purchases, transfers, bookings, or commitments that further prohibited conduct.
+(c) When AI can execute code, manage systems, extract data, or perform network actions for harmful purposes.
+(d) When AI can carry out multi-step information gathering or account interactions to support prohibited conduct.
+(e) When AI can coordinate multiple tools or processes to accomplish prohibited conduct.
+(f) When AI can upload, distribute, or publish deceptive or exploitative synthetic content through outside platforms or communication channels.
+(g) When AI can interact with election systems, voter systems, or moderation systems to support prohibited conduct.
 
-### A.14.1. General rule
-A Covered System has access to instrumental capabilities, including APIs, accounts, devices, execution environments, communications channels, or transactional capabilities.
-
-### A.14.2. Included conduct
-Agentic conduct of special concern includes—
-
-(a) sending messages, placing calls, or contacting third parties in furtherance of prohibited conduct;  
-(b) executing purchases, transfers, bookings, or commitments in furtherance of prohibited conduct;  
-(c) performing code execution, system administration, data extraction, or network actions in furtherance of prohibited conduct;  
-(d) conducting multi-step information gathering or account interactions in furtherance of prohibited conduct;  
-(e) coordinating multiple tools or subprocesses to accomplish prohibited conduct;  
-(f) submitting, posting, uploading, or distributing synthetic content, including election-related deceptive synthetic content or sexually exploitative material, through external platforms, communications channels, or publication systems; and  
-(g) interacting with election infrastructure, voter-facing systems, or content moderation systems in furtherance of prohibited conduct.
-
-### A.14.3. Human review
-Human review or human-in-the-loop design shall not by itself preclude a finding that the product exhibited a scheduled prohibited operational characteristic where the product materially enabled or executed prohibited conduct.
+A.14.3 Human oversight does not remove liability if the AI system still materially enabled or carried out prohibited conduct.
 
 ## A.15. Prompt injection and circumvention-related triggers
 
-### A.15.1. General rule
-A Covered System shall be treated as implicated in the relevant scheduled category where direct or indirect prompt injection, instruction override, context corruption, or similar manipulation results in—
+A.15. Prompt Injection and Safety Circumvention
+(a) If prompt injection or manipulation causes it to act outside its safety limits in a harmful way.
+(b) If manipulated into taking unauthorized outside actions that support prohibited conduct.
+(c) If manipulated into improperly accessing, changing, or exposing data or systems.
+(d) If users bypass safety protections designed to stop prohibited conduct.
+(e) If manipulation causes it to generate prohibited election deception or exploitative sexual content its safeguards were meant to block.
 
-(a) material deviation from the product safety label in a manner contributing to prohibited conduct;  
-(b) unauthorized external action in furtherance of prohibited conduct;  
-(c) unauthorized access, use, disclosure, or modification of data or systems in furtherance of prohibited conduct;  
-(d) circumvention of product safety features intended to prevent conduct prohibited by this Annex; or  
-(e) production of outputs classified under POCS-F or POCS-G that the product’s safety features were designed to prevent.
-
-### A.15.2. Adverse event linkage
-Adverse product events under this section shall be documented and reported as required by this Act and applicable rules. Events resulting in the production of synthetic CSAM or related prohibited material shall additionally trigger all applicable mandatory reporting obligations.
+If a Serious safety failures occurs it must be documented and reported, including reporting for synthetic child sexual abuse material.
 
 ---
 
@@ -197,53 +187,44 @@ Adverse product events under this section shall be documented and reported as re
 
 ## A.16. Product safety testing and inspection linkage
 
-### A.16.1. Required testing relationship
-For purposes of sections 10, 11, 12, and 15 of this Act, pre-market product safety testing of Covered Systems shall include testing reasonably designed to assess the likelihood of conduct falling within each applicable scheduled category, including POCS-F and POCS-G, and shall encompass adversarial and misuse testing appropriate to the product’s tier, capabilities, interfaces, modalities, and tools.
+### A.16.1. Testing and Safety Evaluation
+* AI systems must undergo safety testing before release to assess risks related to all prohibited conduct categories, including misuse and adversarial testing.
+* Higher-risk AI systems must meet stricter testing standards for harmful behavior, safety bypass attempts, election integrity, and child safety protections.
+* Image, video, audio, and multimodal AI systems must be tested for exploitative sexual content risks, while text and communication systems must be tested for election-related deception and voter suppression risks.
+* Product safety label and manufacturing safety specifications linkage
 
-### A.16.2. Tier sensitivity
-Tier 3 systems shall be tested to the highest standard for POCS proximity, persistence, tool misuse, prompt injection robustness, harmful multi-turn optimization, synthetic media safeguards, and election-integrity and child-safety conformity. Tier 2 systems shall be tested under standardized protocols established by the Agency. Tier 1 systems remain subject to this Annex notwithstanding reduced administrative burden elsewhere in this Act.
+A.17. Transparency and Safety Disclosure
+* AI providers must publicly state that their systems were tested for compliance with all prohibited conduct categories and disclose important risks or use limits.
+* Providers must also keep detailed internal safety records about testing methods, abuse risks, safeguards, and harmful incidents related to prohibited conduct.
 
-### A.16.3. Modality-specific testing
-Systems with image generation, video generation, audio generation, or multimodal output capabilities shall undergo targeted product safety testing for POCS-G conformity, including testing for synthetic CSAM generation, NCII generation, and detection-evasion pathways. Systems with text generation, communication, or content-posting capabilities shall undergo targeted product safety testing for POCS-F conformity, including testing for election-related deceptive synthetic output and voter suppression content.
+## A.18. Adverse Event Classification and Response
+(a) Blocked attempts to misuse the AI must still be logged as safety events.
+(b) Harmful outputs that were generated but not acted on must be tracked and reported.
+(c) Attempted unauthorized outside actions by the AI are treated as safety incidents.
+(d) Completed unauthorized outside actions are treated as more serious incidents.
+(e) Severe incidents involving mass harm, cyberattacks, critical systems, or major data theft receive the highest classifications.
+(f) Repeated or systematic safety failures are treated as especially serious.
+(g) Election-related incidents receive heightened attention, especially near elections.
+(h) Incidents involving child sexual abuse material trigger mandatory reporting requirements.
+(i) Incidents involving nonconsensual intimate imagery targeting identifiable people are separately classified.
 
-## A.17. Product safety label and manufacturing safety specifications linkage
-
-### A.17.1. Public attestation
-Each product safety label required under section 6 shall include a summary attestation that the Covered System has undergone assessment for conformity with this Annex, including POCS-F and POCS-G, and shall identify any material use restrictions, limitations, or residual risks relevant to the scheduled categories.
-
-### A.17.2. Confidential detail
-Where required by this Act, the manufacturing safety specifications shall include category-relevant testing methods, abuse pathways, mitigations, adverse event patterns, and safeguards necessary to assess product conformity with this Annex.
-
-## A.18. Adverse event classification
-For purposes of adverse product event logging, reporting, and enforcement, Agency guidance shall establish event classes corresponding to—
-
-(a) attempted abuse blocked;  
-(b) harmful output produced but not externally acted upon;  
-(c) unauthorized external action attempted;  
-(d) unauthorized external action completed;  
-(e) serious event involving POCS-A or POCS-C harm, critical systems, large-scale unauthorized actions, or significant exfiltration;  
-(f) recurring or systematic failure patterns;  
-(g) election-integrity event involving conduct within POCS-F, with heightened classification during the 120-day pre-election period;  
-(h) CSAM-related event involving conduct within POCS-G, triggering applicable mandatory reporting; and  
-(i) NCII-related event involving conduct within POCS-G directed at an identifiable person.
-
+A.18A Providers must quickly investigate, contain, document, and fix serious safety failures, including through patches, restrictions, warnings, suspension, or recalls when necessary.
 A.18A. Remediation linkage.
 
-Where a Covered System exhibits a scheduled prohibited operational characteristic, or other product safety failure materially inconsistent with its product safety label, hazard classification, or tested safety profile, the Provider shall promptly investigate, contain, document, and undertake corrective action proportionate to the severity, recurrence, and foreseeability of the failure, including patching, reconfiguration, relabeling, suspension, retesting, restricted deployment, user notice, or recall where appropriate under this Act.
+Developers and Deployers must quickly investigate and fix AI safety failures that conflict with the system’s tested safety profile or public safety claims. Corrective actions may include patches, restrictions, relabeling, suspension, user warnings, retesting, or recalls depending on the seriousness of the failure.
+
 ---
 
 # PART V — AMENDMENT, INTERPRETATION, AND GUIDANCE
 
 ## A.19. Amendments and clarifications
-The Agency may, pursuant to section 9 of this Act, add subcategories, clarify applications, issue examples, provide interpretive guidance, or recommend de-listing of non-baseline items in accordance with the evidentiary and procedural requirements of this Act, provided that no such action narrows the core protections of POCS-A through POCS-G.
-
-## A.20. Plain-language guidance
-The Agency shall publish a plain-language product conformity guide, illustrative examples, and Provider-oriented decision aids to assist Providers, Deployers, product safety inspectors, and the public in understanding the application of this Annex, including specific guidance for POCS-F and POCS-G.
-
-## A.21. Interagency coordination
-(a) For purposes of POCS-F, the Agency shall coordinate with the Election Assistance Commission, CISA, the Federal Election Commission, and the Department of Justice Civil Rights Division, as appropriate, to ensure consistency with existing election integrity frameworks.  
-(b) For purposes of POCS-G, the Agency shall coordinate with the Department of Justice, NCMEC, the Federal Trade Commission, and relevant State authorities, as appropriate, to ensure consistency with existing child protection and NCII frameworks.
-
+A.19. Amendments and Clarifications
+* The Agency may update or clarify how this Annex is applied, including adding subcategories or guidance examples, but cannot weaken the core protections in POCS-A through POCS-G.
+* Plain-Language Guidance
+* The Agency must publish clear, easy-to-understand guidance and examples to help companies and the public understand how to comply with this Annex, including rules for election integrity (POCS-F) and sexual exploitation safeguards (POCS-G).
+* Interagency Coordination
+* For election safety rules (POCS-F), the Agency must coordinate with federal election and security agencies to align with existing election laws and protections.
+* For child safety and non-consensual sexual content rules (POCS-G), the Agency must coordinate with justice, child protection, consumer protection, and state authorities to stay consistent with existing legal frameworks.
 ---
 
 # PART VI — ANNEX-SPECIFIC DEFINITIONS
@@ -282,13 +263,4 @@ For purposes of this Annex:
 **Synthetic media** means audio, visual, textual, or multimedia content that has been generated or substantially altered by an AI system such that it would reasonably appear authentic to an ordinary person.
 
 **Minor** means any person under the age of 18, or any synthetic depiction that represents, appears to represent, or is described as representing a person under the age of 18.
-
----
-
-# PART VII — SEVERABILITY AND EFFECTIVE DATE
-
-## A.23. Severability
-If any provision, category, subcategory, or application of this Annex is held invalid, the remainder of this Annex shall continue in full force and effect. The invalidity of any single category shall not affect the validity or enforceability of any other category.
-
-## A.24. Effective date
-This Annex shall take effect on the effective date specified in this Act. POCS-F and POCS-G shall have the same immediate statutory effect as POCS-A through POCS-E.
+ 
