@@ -8,6 +8,8 @@ Cultivating AI safety ideas here. ideas are seeds that germinate into seedlings 
 4.  West Channels (communication) 
 ------
 # 🏛️Governance (legislation) North
+
+[Governance Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
  
 ###  AIPS-D AI Product Safety and Deployment Act  
 * [AIPS-D Index ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Index)
@@ -18,6 +20,9 @@ Cultivating AI safety ideas here. ideas are seeds that germinate into seedlings 
 ------------------
 
 # 🏛️Initiatives (Ideas) South
+
+[Initiatives Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
+
 [The Iron Giant Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
 _We do not build intelligence without being rebuilt by it._
 
@@ -30,6 +35,8 @@ _We do not build intelligence without being rebuilt by it._
  
 -----------------
 # 🏛️ Tools (Devices) East
+
+[Tools Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
  
 ## DARA Project Index: 
    DARA Has Been moved out of the public Garden into a private Repository: DARA FSS
@@ -39,6 +46,8 @@ _We do not build intelligence without being rebuilt by it._
 * [DAAD Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DAAD-Project-Index)
 --------------
 # 🗺️ 🏛️ Channels (Communication) West
+
+[Communications Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
    ## Cognitive Dissonance in AI 
 
