@@ -62,8 +62,7 @@ Annex B-1 (FORGE): Provides the technical method for classifying covered AI syst
 
 *   [AIPS-D Annex B, B-1 v1.2](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/B%E2%80%901-Subordination-to-Act-and-Annex-B-v-2.1)
     *   [AIPS-D Annex B, B-1]v1.1](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Annex-B%E2%80%901-v3.2%E2%80%90d2)
-
-
+    *   [B-1 Cliff notes](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/notes-from-B%E2%80%901)
 
 
 ## Annex C 
