@@ -49,7 +49,7 @@ _We do not build intelligence without being rebuilt by it._
 
 [Communications Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
-   ## Cognitive Dissonance in AI 
+   ## [Cognitive Dissonance in AI](https://leeroyal.substack.com)  
 
       (Substack) 
 
