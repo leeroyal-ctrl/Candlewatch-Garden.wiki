@@ -45,7 +45,7 @@ _We do not build intelligence without being rebuilt by it._
 ##  DAAD Project Index
 * [DAAD Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DAAD-Project-Index)
 --------------
-# 🗺️ 🏛️ Channels (Communication) West
+# 🏛️ Channels (Communication) West
 
 [Communications Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
@@ -67,14 +67,13 @@ The lawnmower illustration (throttled-down general model is fragile safety; purp
 The CCP / Western LLM asymmetry on collaboration possibilities
 The structural-safety terminology collision worth flagging
 
-   ## The Deployment Gap: Frontier to Deployment 
-      https://eugeneroyal.substack.com/
-
+   ## [The Deployment Gap:Frontier to Deployment](https://eugeneroyal.substack.com)
+   
       *  Series 1: Commercial Deployment and Safety: An AI Framework
 
       1. [The Map: From Sandbox to Commerce](https://eugeneroyal.substack.com/p/the-map-from-sandbox-to-commerce)
       2. [You can't Deploy what your building](url)  
-      3. [Tiered Risk: Why One Size Fits Nothing][(url](https://eugeneroyal.substack.com/p/an-ai-risktier-classification-system)
+      3. [Tiered Risk: Why One Size Fits Nothing](https://eugeneroyal.substack.com/p/an-ai-risktier-classification-system)
       4. [Product Safety, Not Speech Regulation](url)
       5. [Insurability: What Capital Needs to Price the Risk(url)
       6. [The 1966 Parallel](url)
