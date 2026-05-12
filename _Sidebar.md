@@ -74,7 +74,7 @@ The structural-safety terminology collision worth flagging
 
       1. [The Map: From Sandbox to Commerce](https://eugeneroyal.substack.com/p/the-map-from-sandbox-to-commerce)
       2. [You can't Deploy what your building](url)  
-      3. [Tiered Risk: Why One Size Fits Nothing](url)
+      3. [Tiered Risk: Why One Size Fits Nothing][(url](https://eugeneroyal.substack.com/p/an-ai-risktier-classification-system)
       4. [Product Safety, Not Speech Regulation](url)
       5. [Insurability: What Capital Needs to Price the Risk(url)
       6. [The 1966 Parallel](url)
