@@ -60,6 +60,13 @@ _We do not build intelligence without being rebuilt by it._
      * 2. [Embracing the promise of Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Embracing-the-Promise-of-Superman)     
      * 3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
      * 4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
+
+
+[Final Support Seriesoutline](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Final-Support-Series-outline)
+
+
+https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Final-Support-Series-outline
+
 Ideas
 assessment-professional methodology
 The both/and reframe on chasing Superman (lab keeps building, deployment specializes)
