@@ -64,15 +64,8 @@ _We do not build intelligence without being rebuilt by it._
 
 [Final Support Seriesoutline](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Final-Support-Series-outline)
 
-
-https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Final-Support-Series-outline
-
-Ideas
-assessment-professional methodology
-The both/and reframe on chasing Superman (lab keeps building, deployment specializes)
-The lawnmower illustration (throttled-down general model is fragile safety; purpose-built is structural safety)
-The CCP / Western LLM asymmetry on collaboration possibilities
-The structural-safety terminology collision worth flagging
+[Ideas](url)
+ 
 
    ## [The Deployment Gap](https://eugeneroyal.substack.com)
    
@@ -91,15 +84,8 @@ The structural-safety terminology collision worth flagging
       1. [Framing ](url)
       2.[The Meaning of Structural Safety Variance](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-meaning-of--Structural-Safety-variance) 
 
-
-   ## AI Archetypes for the Occasional Traveler  
-      
-      (Substack)
-
-   * [Series 1 Prompt for Claude](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Archetypes-for-the-Occasional-Traveler)
-
-
-
+## [Ideas](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Writing-Ideas)
+  
 
 
 
