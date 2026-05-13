@@ -8,7 +8,7 @@ This article introduces a list of possible Prohibited Operational Categories: cl
 
 What I mean by these terms:
 
-Developers build models, Deployers create the AI Stack for a particular use, Users create content with AI. They may or may not be the same accountable humans, and each of these three humans have different accountabilities. 
+Human accountability Chain:  Developers build models, Deployers create the AI Stack for a particular use, Maintainers operate and support Users during inference, and Users create content with AI. They may or may not be the same accountable humans, and each of these humans have different accountabilities. 
 
 What I am Assuming:  
 
@@ -18,11 +18,11 @@ What I am Assuming:
 
 3. Transparent but secure communication among all three is about the design, testing, auditing and other design and maintenance of technical safeguards will make misuse materially harder, and accountability clearer.  
 
-4. There should be heavier penalties when a user engages AI to accelerate crimes. If an AI system is used to make illegal acts faster, broader, or harder to trace, this fact should be an aggravating factor in consideration of Human acountability. 
+4. There should be heavier penalties when a user engages AI to accelerate crimes. If an AI system is used to make illegal acts faster, broader, or harder to trace, this fact should be an aggravating factor in consideration of Human accountability. 
 
-5. Any autonomous system that can impact a human must have an accountable human chain in the loop.
+5. Any autonomous system that can impact a human must have an accountable human chain  ( developer, Deployer, User and Maintainer)in it's operational loop.
  
-So, the next step is to create some categories most likely for abuse at least as a starting point. After review of earlier attempts by many people, it looks like particular attention should be given to areas where AI rapidly multiplies damage, for example scalable fraud and financial crime, disinformation and electoral interference, sexual exploitation and grooming, coordinated harassment and doxxing, and automated cyberattacks.
+So, the next step is to create, as a starting point, some categories on which most of us agree are ripe for abuse. Upon review of earlier category attempts by many people, it looks like particular attention should be given to areas where AI rapidly multiplies damage, for example scalable fraud and financial crime, disinformation and electoral interference, sexual exploitation and grooming, coordinated harassment and doxxing, and automated cyberattacks.
 
  Here are some Categories that meet this criteria:
 
@@ -35,6 +35,6 @@ So, the next step is to create some categories most likely for abuse at least as
 (g) Synthetic Intimate media, Child Sexual Exploitation Material, and Non-Consensual Sexual Content.
 (h) I thing we should set aside Weaponized systems: There are likely governmental systems not transparent to us where AI is being used, lets acknowledge it but leave it outside the scope of our discussion so we don't get distracted by it's controversy.
 
-By itself, these categories are not enough. I wrote an earlier post about risk tiers, with higher risk tiers requiring more oversight. Activities within the above categories would automatically put them into a higher risk tier requiring more oversight.
+An agreement on prohibited capacity should be for AI is just one component of structuring the AI industry needs for commercial scaling that funds Frontier research growth. I wrote an earlier post about risk tiers, with higher risk tiers requiring more oversight. Activities within the above categories would automatically put them into a higher risk tier requiring more oversight.
 
  
