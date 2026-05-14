@@ -6,6 +6,7 @@
 *   [NIST workflow I](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/NIST-Document-workflow-prompt-1)
 *   [NIST workflow II prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Phase-2-NIST-Prep-Workflow)
 *   [NIST workflow III](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/PHASE-3-RESTART-PROMPT)
+*   [GAAP insert](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/GAAP-Clause)
 
 --------------
 
