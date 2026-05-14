@@ -20,7 +20,8 @@ Purpose: To establish a national product safety framework for advanced AI system
 *   [Pre-publication 1.0: First Read, Overview, and A reader's Guide](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/First-Read,-Overview-,-A-Reader's-Guide-:-prepublication-1.0)
 
 ##  AIPS-D The Bill (core)
-*   [AIPS-D Core Bill v3.8](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-Deployment-ACT-(AIPS%E2%80%90D)-v3.8)
+[AIPS-D Core Bill v3.8.2](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-Deployment-ACT-(AIPS%E2%80%90D)-v3.8.2)
+    *   [AIPS-D Core Bill v3.8.1](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-Deployment-ACT-(AIPS%E2%80%90D)-v3.8)
 
     *   [AIPS-D Core Bill v3.7.2](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/ARTIFICIAL-INTELLIGENCE-PRODUCT-SAFETY-AND-Deployment-ACT-(AIPS%E2%80%90D)-v3.7.-2)
 
