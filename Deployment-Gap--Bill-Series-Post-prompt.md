@@ -33,4 +33,4 @@ Previous Articles in the series:
 
 Opening paragraph, a variant of "Over the past several months, I’ve been working on a regulatory framework for AI focused on a central challenge: how to enable commercial scale AI while still sustaining and funding frontier research."  
 
-I will take your draft  as a starting point for my draft and create my own final drafts. I may discuss ideas for accompanying images, but don't provide
+I will take your draft  as a starting point for my draft and create my own final drafts. I may discuss ideas for accompanying images, but assume therre is context you don't have
