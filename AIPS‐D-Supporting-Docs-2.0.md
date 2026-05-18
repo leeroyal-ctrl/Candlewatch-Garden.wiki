@@ -6,6 +6,8 @@
 
 
 *   [Agency Cover letter, Annex A ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Agency-Consultation-Pre%E2%80%90Packet)
+*   [NTIA, Annex B ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Combined-Agency-Packet-Annex-B-NTIA)
+
 
 --------------
 
