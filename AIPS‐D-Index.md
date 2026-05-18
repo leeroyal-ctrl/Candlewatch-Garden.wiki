@@ -18,6 +18,8 @@ Purpose: To establish a national product safety framework for advanced AI system
 
 ##Draft Documents
 *   [Pre-publication 1.0: First Read, Overview, and A reader's Guide](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/First-Read,-Overview-,-A-Reader's-Guide-:-prepublication-1.0)
+*   [Publication Index][(https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/First-Read,-Overview-,-A-Reader's-Guide-:-prepublication-1.0](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D-Submission-Index)
+ 
 
 ##  AIPS-D The Bill (core)
 
