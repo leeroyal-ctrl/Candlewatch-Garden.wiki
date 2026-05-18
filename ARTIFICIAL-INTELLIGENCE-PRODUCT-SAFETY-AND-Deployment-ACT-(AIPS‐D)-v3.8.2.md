@@ -596,29 +596,6 @@ The access levels established by this subsection are distinct from the product h
 
 (N) security standards for the Verification API under subsection (j)(8), including protection against denial-of-service attacks, spoofing, unauthorized access, and data manipulation, and assessment methodologies for annual security review of Tier 2 and Tier 3 systems.
 
-(O) NIST shall convene and host an institutionalized, industry-stakeholder organization for the development and maintenance of best practices and audit standards for Covered Systems, called Generally Accepted Operational Practices (GAOP), until such organization adopts revised nomenclature. The organization shall be modeled on the role of GAAP in accounting. NIST shall transfer control of the organization to a stakeholder board no later than two years after establishment and shall maintain a seat on such board thereafter. The function shall then transition to an independent, non-subsidized organization. Standards developed through such process shall be recognized as generally accepted AI practices, and regular third-party audits conducted in good faith (C) NIST shall convene and host an institutionalized, industry-stakeholder organization for the development and maintenance of best practices and audit standards for Covered Systems, called Generally Accepted Operational Practices (GAOP), until such organization adopts revised nomenclature. The organization shall be modeled on the role of GAAP in accounting. NIST shall transfer control of the organization to a stakeholder board no later than two years after establishment and shall maintain a seat on such board thereafter. Then, the function shall be carried forward by this independent, non-government subsidized organization. Standards developed through such process shall be recognized as GAOP. Regular third-party audits conducted in good faith under such standards may be considered evidence of good-faith compliance efforts, but shall not relieve any person of obligations imposed under this Act.
-
-1. Establish uniform AI performance and safety metrics for audits.
-2. Enhance comparability of performance and safety metrics across different entities.
-3. Provide guidelines that promote transparency and accountability.
-4. Facilitate informed decision-making by AI stakeholders.
-5. Support regulatory compliance and reduce the risk of AI misuse.
-6. Adapt standards to evolving operational practices, technological conditions, and identified deployment risks.
-
-(2) NIST shall publish interim standards within the timelines specified in Annex C and final standards within 365 days of the effective date. Interim standards may incorporate or recognize existing open standards where those standards meet the requirements of this section.
-
-(3) NIST may recognize standards developed by other standards bodies, including ISO, IEC, IEEE, and W3C, where materially equivalent.
-
-(4) NIST shall periodically update standards to reflect technological change, subject to public notice and comment.
-
-(5) NIST shall publish open-source reference implementations freely available for use by any Provider.
-
-(6) Nothing in this section prohibits a certified Logging Service Provider, platform, or third party from offering value-added verification services building upon the infrastructure established by this section, provided that such services conform to NIST open standards and do not impair free public access to the root index
-
-(7) There is authorized to be appropriated $50,000,000 for NIST to carry out this subsection over the five fiscal years following the effective date, in addition to amounts authorized under section 24.
-
-Nothing in this section prohibits a certified Logging Service Provider, platform, or third party from offering value-added verification services building upon the infrastructure established by this section, provided that such services conform to NIST open standards and do not impair free public access to the root index
-
 **(o) Construction**
 
 (1) This section shall be construed as a product safety and manufacturing documentation requirement. Generation Event Logging documents the fact, time, system, and circumstances of production. It does not document, evaluate, regulate, restrict, or censor the subject matter, viewpoint, communicative purpose, or expressive content of synthetic media outputs.
@@ -652,6 +629,29 @@ Nothing in this section prohibits a certified Logging Service Provider, platform
 (4) The Agency and NIST shall provide simplified guidance, model compliance documents, and technical assistance for micro-scale and small-scale Providers, consistent with section 23 and Annex C, Section C.18.4.
 
 (5) Nothing in this subsection reduces the Content Identification Number embedding requirement of subsection (e). Regardless of volume tier, every synthetic media output of a Covered System meeting the Synthetic Media Realism Threshold shall bear a Content Identification Number.
+
+(q) NIST shall convene and host an institutionalized, multi-stakeholder organization for the development and maintenance of best practices and audit standards for Covered Systems, called Generally Accepted Operational Practices (GAOP), until such organization adopts revised nomenclature. The organization shall be modeled on the role of GAAP in accounting. NIST shall transfer control of the organization to a stakeholder board no later than two years after establishment and shall maintain a seat on such board thereafter. The function shall then transition to an independent, non-subsidized organization. Standards developed through such process shall be recognized as generally accepted AI practices, and regular third-party audits conducted in good faith (C) NIST shall convene and host an institutionalized, multi-stakeholder organization for the development and maintenance of best practices and audit standards for Covered Systems, called Generally Accepted Operational Practices (GAOP), until such organization adopts revised nomenclature. The organization shall be modeled on the role of GAAP in accounting. NIST shall transfer control of the organization to a stakeholder board no later than two years after establishment and shall maintain a seat on such board thereafter. Then, the function shall be carried forward by this independent, non-government subsidized organization. Standards developed through such process shall be recognized as GAOP. Regular third-party audits conducted in good faith under such standards may be considered evidence of good-faith compliance efforts, but shall not relieve any person of obligations imposed under this Act.
+
+1. Establish uniform AI performance and safety metrics for audits.
+2. Enhance comparability of performance and safety metrics across different entities.
+3. Provide guidelines that promote transparency and accountability.
+4. Facilitate informed decision-making by AI stakeholders.
+5. Support regulatory compliance and reduce the risk of AI misuse.
+6. Adapt standards to evolving operational practices, technological conditions, and identified deployment risks.
+
+(2) NIST shall publish interim standards within the timelines specified in Annex C and final standards within 365 days of the effective date. Interim standards may incorporate or recognize existing open standards where those standards meet the requirements of this section.
+
+(3) NIST may recognize standards developed by other standards bodies, including ISO, IEC, IEEE, and W3C, where materially equivalent.
+
+(4) NIST shall periodically update standards to reflect technological change, subject to public notice and comment.
+
+(5) NIST shall publish open-source reference implementations freely available for use by any Provider.
+
+(6) Nothing in this section prohibits a certified Logging Service Provider, platform, or third party from offering value-added verification services building upon the infrastructure established by this section, provided that such services conform to NIST open standards and do not impair free public access to the root index
+
+(7) There is authorized to be appropriated $50,000,000 for NIST to carry out this subsection over the five fiscal years following the effective date, in addition to amounts authorized under section 24.
+
+Nothing in this section prohibits a certified Logging Service Provider, platform, or third party from offering value-added verification services building upon the infrastructure established by this section, provided that such services conform to NIST open standards and do not impair free public access to the root index
 
 ## SEC. 13. PRODUCT HAZARD CLASSIFICATION.
 
