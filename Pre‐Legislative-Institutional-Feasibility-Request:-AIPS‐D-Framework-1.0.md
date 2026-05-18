@@ -134,7 +134,8 @@ We respectfully request informal feasibility assessment focused on:
 * system workability within existing federal institutional structures
 * clarity and sufficiency of interagency role allocation
 * operational feasibility of proposed standards and infrastructure responsibilities
-* identification of gaps, overlaps, or implementation constraints
+* identification of gaps, overlaps, or implementation constraints, unintended or unspecified requirements
+* Agency Resource Adequacy.
 
 This request is intended as a pre-legislative systems evaluation, not a formal rulemaking submission.
 
