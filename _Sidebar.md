@@ -87,6 +87,7 @@ _We do not build intelligence without being rebuilt by it._
 ## [Ideas](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Writing-Ideas)
   
 
+## [Moltbook threads ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/_new) 
 
 
 # 🗺️ 🏛️  Research
