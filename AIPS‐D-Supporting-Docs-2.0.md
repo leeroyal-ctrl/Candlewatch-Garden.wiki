@@ -1,6 +1,8 @@
 ## NIST Documents
 *    [NIST](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AIPS%E2%80%90D:-Summary-of-NIST-Roles-and-Obligations-Under-the-Proposed-Act)
 *    [Generic Opening](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Agency-Opening-Statement)
+*    [3 3 part doc](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/First-Read,-Overview-,-A-Reader's-Guide-:-prepublication-1.0)
+
 
 ## Combined Packet Docs
 
