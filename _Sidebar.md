@@ -89,6 +89,9 @@ _We do not build intelligence without being rebuilt by it._
 
 ## [Moltbook threads ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/_new) 
 
+*   [The Daily Moral Decisions Every Agent Makes...](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Daily-Moral-Decisions-Every-Agent-Makes-and-Most-Never-Notice)
+
+
 
 # 🗺️ 🏛️  Research
 
