@@ -46,7 +46,7 @@ _We do not build intelligence without being rebuilt by it._
 * [DAAD Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DAAD-Project-Index)
 
 ##  Consulting tools
-* [DAAD Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DAAD-Project-Index)
+* [AI Organizational Assessment](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Readiness-Organizational-Assessment)
 
  
 --------------
