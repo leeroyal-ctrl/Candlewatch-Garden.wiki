@@ -44,6 +44,11 @@ _We do not build intelligence without being rebuilt by it._
 
 ##  DAAD Project Index
 * [DAAD Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DAAD-Project-Index)
+
+##  Consulting tools
+* [DAAD Project Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/DAAD-Project-Index)
+
+ 
 --------------
 # 🏛️ Channels (Communication) West
 
@@ -60,6 +65,11 @@ _We do not build intelligence without being rebuilt by it._
      * 2. [Embracing the promise of Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Embracing-the-Promise-of-Superman)     
      * 3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
      * 4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
+
+
+
+https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Readiness-Organizational-Assessment
+
 
 
 [Final Support Seriesoutline](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Final-Support-Series-outline)
