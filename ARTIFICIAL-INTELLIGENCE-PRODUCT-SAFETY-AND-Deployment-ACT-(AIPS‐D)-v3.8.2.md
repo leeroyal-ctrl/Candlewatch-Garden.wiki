@@ -2,7 +2,7 @@
 
 To establish Federal product safety, manufacturer licensing, disclosure, hazard classification, adverse event reporting, corrective action, and recall requirements for certain artificial intelligence products introduced into interstate commerce, and for other purposes.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Executive-Summary-Index
 
 ## SECTION 1. SHORT TITLE.
 
@@ -596,7 +596,7 @@ The access levels established by this subsection are distinct from the product h
 
 (N) security standards for the Verification API under subsection (j)(8), including protection against denial-of-service attacks, spoofing, unauthorized access, and data manipulation, and assessment methodologies for annual security review of Tier 2 and Tier 3 systems.
 
-**(o) Construction**
+**(O) Construction**
 
 (1) This section shall be construed as a product safety and manufacturing documentation requirement. Generation Event Logging documents the fact, time, system, and circumstances of production. It does not document, evaluate, regulate, restrict, or censor the subject matter, viewpoint, communicative purpose, or expressive content of synthetic media outputs.
 
@@ -630,7 +630,7 @@ The access levels established by this subsection are distinct from the product h
 
 (5) Nothing in this subsection reduces the Content Identification Number embedding requirement of subsection (e). Regardless of volume tier, every synthetic media output of a Covered System meeting the Synthetic Media Realism Threshold shall bear a Content Identification Number.
 
-(q) NIST shall convene and host an institutionalized, multi-stakeholder organization for the development and maintenance of best practices and audit standards for Covered Systems, called Generally Accepted Operational Practices (GAOP), until such organization adopts revised nomenclature. The organization shall be modeled on the role of GAAP in accounting. NIST shall transfer control of the organization to a stakeholder board no later than two years after establishment and shall maintain a seat on such board thereafter. No ongoing Federal funding shall be provided for the operation of the organization following the completion of the two-year maximum NIST convening and transition period, except for limited in-kind participation by Federal agencies serving is directed by the organization's charter. Standards developed through such process shall be recognized as generally accepted AI practices, and regular third-party audits conducted in good faith (C) NIST shall convene and host an institutionalized, multi-stakeholder organization for the development and maintenance of best practices and audit standards for Covered Systems, called Generally Accepted Operational Practices (GAOP), until such organization adopts revised nomenclature. The organization shall be modeled on the role of GAAP in accounting. NIST shall transfer control of the organization to a stakeholder board no later than two years after establishment and shall maintain a seat on such board thereafter. Then, the function shall be carried forward by this independent, non-government subsidized organization. Standards developed through such process shall be recognized as GAOP. Regular third-party audits conducted in good faith under such standards may be considered evidence of good-faith compliance efforts, but shall not relieve any person of obligations imposed under this Act.
+(q) NIST shall convene and host an institutionalized, multi-stakeholder organization for the development and maintenance of best practices and audit standards for Covered Systems, called Generally Accepted Operational Practices (GAOP), until such organization adopts revised nomenclature. The organization shall be modeled on the role of GAAP in accounting. NIST shall transfer control of the organization to a stakeholder board no later than two years after establishment and shall maintain a seat on such board thereafter. Then, the function shall be carried forward by this independent, non-government subsidized organization. Standards developed through such process shall be recognized as GAOP. Regular third-party audits conducted in good faith under such standards may be considered evidence of good-faith compliance efforts, but shall not relieve any person of obligations imposed under this Act.
 
 1. Establish uniform AI performance and safety metrics for audits.
 2. Enhance comparability of performance and safety metrics across different entities.
