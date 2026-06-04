@@ -54,17 +54,15 @@ _We do not build intelligence without being rebuilt by it._
 
 [Communications Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
-   ## [Cognitive Dissonance in AI](https://leeroyal.substack.com)  
-
+## [Cognitive Dissonance in AI](https://leeroyal.substack.com)  
       (Substack) 
-
-   * Series 1 AI and cognitive dissonance tools, (DAAD, then DARA)
+* Series 1 AI and cognitive dissonance tools, (DAAD, then DARA)
  
-   * Series 2: Human's relationship to AI: 
-     * 1. [What are You: Coffee with AI](https://open.substack.com/pub/leeroyal/p/what-are-you?) 
-     * 2. [Embracing the promise of Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Embracing-the-Promise-of-Superman)     
-     * 3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
-     * 4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
+* Series 2: Human's relationship to AI: 
+  * 1. [What are You: Coffee with AI](https://open.substack.com/pub/leeroyal/p/what-are-you?) 
+  * 2. [Embracing the promise of Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Embracing-the-Promise-of-Superman)     
+  * 3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
+  * 4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
 
 
 
@@ -77,19 +75,18 @@ https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Readiness-Organizati
 [Ideas](url)
  
 
-   ## [The Deployment Gap](https://eugeneroyal.substack.com)
+## [The Deployment Gap](https://eugeneroyal.substack.com)
    
-      *  Series 1: Commercial Deployment and Safety: A Legislative Framework
+*  Series 1: Commercial Deployment and Safety: A Legislative Framework
 
-      * 1. [The Map: From Sandbox to Commerce](https://eugeneroyal.substack.com/p/the-map-from-sandbox-to-commerce)
-      * 2. [Tiered Risk: Why One Size Fits Nothing](https://eugeneroyal.substack.com/p/an-ai-risktier-classification-system)
-      * 3. [Prohibited Operational Categories](https://eugeneroyal.substack.com/p/defining-the-boundaries-of-acceptable)
-      * 4. [Prohibited Operational Categories](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Principles-for-Evaluating-Any-AI-Legislation)
-
-      4. [Product Safety, Not Speech Regulation](url)
-      5. [Insurability: What Capital Needs to Price the Risk(url)
-      6. [The 1966 Parallel](url)
-      7. [The Stakeholder Map](url)
+* 1. [The Map: From Sandbox to Commerce](https://eugeneroyal.substack.com/p/the-map-from-sandbox-to-commerce)
+* 2. [Tiered Risk: Why One Size Fits Nothing](https://eugeneroyal.substack.com/p/an-ai-risktier-classification-system)
+* 3. [Prohibited Operational Categories](https://eugeneroyal.substack.com/p/defining-the-boundaries-of-acceptable)
+* 4. [Prohibited Operational Categories](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Principles-for-Evaluating-Any-AI-Legislation)
+* 5. [Product Safety, Not Speech Regulation](url)
+* 6. [Insurability: What Capital Needs to Price the Risk(url)
+* 7. [The 1966 Parallel](url)
+* 8. [The Stakeholder Map](url)
  
      *  Series 2: The Practice of Safety in Frontier AI
 
