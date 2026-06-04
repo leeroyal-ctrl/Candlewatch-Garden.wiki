@@ -81,9 +81,11 @@ https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Readiness-Organizati
    
       *  Series 1: Commercial Deployment and Safety: A Legislative Framework
 
-      1. [The Map: From Sandbox to Commerce](https://eugeneroyal.substack.com/p/the-map-from-sandbox-to-commerce)
-      2. [Tiered Risk: Why One Size Fits Nothing](https://eugeneroyal.substack.com/p/an-ai-risktier-classification-system)
-      3. [Prohibited Operational Categories](https://eugeneroyal.substack.com/p/defining-the-boundaries-of-acceptable)  
+      * 1. [The Map: From Sandbox to Commerce](https://eugeneroyal.substack.com/p/the-map-from-sandbox-to-commerce)
+      * 2. [Tiered Risk: Why One Size Fits Nothing](https://eugeneroyal.substack.com/p/an-ai-risktier-classification-system)
+      * 3. [Prohibited Operational Categories](https://eugeneroyal.substack.com/p/defining-the-boundaries-of-acceptable)
+      * 4. [Prohibited Operational Categories](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Principles-for-Evaluating-Any-AI-Legislation)
+
       4. [Product Safety, Not Speech Regulation](url)
       5. [Insurability: What Capital Needs to Price the Risk(url)
       6. [The 1966 Parallel](url)
