@@ -1,4 +1,4 @@
-# ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND Deployment ACT (AIPS-D) v3.8.2
+# ARTIFICIAL INTELLIGENCE PRODUCT SAFETY AND Deployment ACT (AIPS-D) v3.8.3
 
 To establish Federal product safety, manufacturer licensing, disclosure, hazard classification, adverse event reporting, corrective action, and recall requirements for certain artificial intelligence products introduced into interstate commerce, and for other purposes.
 
@@ -88,6 +88,8 @@ Corrective action means any repair, patch, reconfiguration, disablement, notice,
 
 Covered System means a large language model, agentic system, non-agentic AI system, multimodal generative system, or other artificial intelligence product designated by rule, that is released, distributed, licensed, maintained, updated, or otherwise placed into interstate commerce, excluding systems expressly exempted by this Act.
 
+Developer Means People who build and Train LLM Models.
+
 Deployer means a person who distributes, implements, commercializes, configures, or makes a Public Release of a Covered System for use by others.
 
 Design defect means a foreseeable and unreasonable product safety risk arising from the design, architecture, capability configuration, default settings, relational interface, or omission of a reasonable safety feature.
@@ -116,7 +118,13 @@ Manufacturing safety specifications means the confidential manufacturing safety 
 
 Material Alteration means processing by a Covered System meeting the criteria specified in section 12A(c)(3).
 
+Maintainer/Modifier is a person who maintains or makes adjustments or modifications to a Developed LLM or Deployed AI system.
+
 Non-agentic AI system means a Covered System that performs inferential, generative, predictive, classificatory, ranking, recommendation, transformation, or decision-support functions without autonomous or semi-autonomous multi-step action authority comparable to an agentic system.
+
+Operator means a person who uses a covered deployed system to create any product, content, or Genene rated event.
+
+
 
 POCS means the Prohibited Operational Characteristics Schedule set forth in Annex A.
 
