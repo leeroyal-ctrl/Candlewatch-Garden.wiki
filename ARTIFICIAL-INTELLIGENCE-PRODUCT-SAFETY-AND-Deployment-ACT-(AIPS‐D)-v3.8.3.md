@@ -122,9 +122,7 @@ Maintainer/Modifier is a person who maintains or makes adjustments or modificati
 
 Non-agentic AI system means a Covered System that performs inferential, generative, predictive, classificatory, ranking, recommendation, transformation, or decision-support functions without autonomous or semi-autonomous multi-step action authority comparable to an agentic system.
 
-Operator means a person who uses a covered deployed system to create any product, content, or Genene rated event.
-
-
+Operator means a person who uses a covered deployed system to create any product, content, or Generation Event.
 
 POCS means the Prohibited Operational Characteristics Schedule set forth in Annex A.
 
