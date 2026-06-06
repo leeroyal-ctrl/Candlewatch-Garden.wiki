@@ -126,6 +126,8 @@ Operator means a person who uses a covered deployed system to create any product
 
 POCS means the Prohibited Operational Characteristics Schedule set forth in Annex A.
 
+Public Access Line: the dividing line between a Developed System and a Deployed system with external access.
+
 Product hazard means a characteristic, operational behavior, capability, defect, failure mode, design pattern, or foreseeable misuse condition that presents an unreasonable risk of serious harm.
 
 Product recall means an order or voluntary action to cease manufacture, release, distribution, update, or operation of a Covered System, in whole or in part, and to remove, disable, restrict, patch, recover, or otherwise remediate affected products.
