@@ -126,7 +126,7 @@ Operator means a person who uses a covered deployed system to create any product
 
 POCS means the Prohibited Operational Characteristics Schedule set forth in Annex A.
 
-Public Access Line: the dividing line between a Developed System and a Deployed system with external access.
+Public Access Line: A Risk assessment boundary that separates an AI system’s internal, closed-environment capabilities from its external, publicly accessible capabilities. AI Capabilities are engage with the outside world beyond a controlled, closed network, and/or send data, commands, products, or outputs to external systems, services, or people.
 
 Product hazard means a characteristic, operational behavior, capability, defect, failure mode, design pattern, or foreseeable misuse condition that presents an unreasonable risk of serious harm.
 
