@@ -19,9 +19,12 @@ Cultivating AI safety ideas here. ideas are seeds that germinate into seedlings 
 * [LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
 
 ### Legislation & Executive order links
+* [American Action Forum Tracker](https://www.americanactionforum.org/list-of-proposed-ai-bills-table/)
+* [Brenner AI Bill Tracker](https://www.brennancenter.org/our-work/research-reports/artificial-intelligence-legislation-tracker
 * [PROMOTING ADVANCED ARTIFICIAL INTELLIGENCE INNOVATION AND SECURITY](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/?utm_source=substack&utm_medium=email)
-
-
+* [Lawyers AI Bill Tracker](https://www.steptoe.com/en/ai-legislative-tracker.html)
+* [State AI Bill Database](https://www.ncsl.org/financial-services/artificial-intelligence-legislation-database)
+* [text](url)
 ------------------
 
 # 🏛️Initiatives (Ideas) South
