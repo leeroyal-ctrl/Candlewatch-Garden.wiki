@@ -17,6 +17,11 @@ Cultivating AI safety ideas here. ideas are seeds that germinate into seedlings 
 
 ### LAITSA
 * [LAITSA Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LAITSA-Index)
+
+### Legislation & Executive order links
+* [PROMOTING ADVANCED ARTIFICIAL INTELLIGENCE INNOVATION AND SECURITY](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/?utm_source=substack&utm_medium=email)
+
+
 ------------------
 
 # 🏛️Initiatives (Ideas) South
