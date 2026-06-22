@@ -37,6 +37,7 @@ _We do not build intelligence without being rebuilt by it._
 ## FORGE Framework
 * (Now incorporated into AIPS-D)
 * [FORGE Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Forge-Frame-Work-Index-incorporated-into-AIPSE%E2%80%90D-bill))
+* [Oxford Martin Risk Tiers:Toward a gold standard](https://aigi.ox.ac.uk/wp-content/uploads/2025/06/AIGI-gold-standard-risk-tiers-convening.pdf)
  
 ## Good News DataSet 
 [Good news Dataset Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Good-News-RL-DataSet-Index)
@@ -149,7 +150,6 @@ https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Readiness-Organizati
 *   [Red & Purple Team Rubric & Report template](Red‐Purple-Team-Rubric-and-Finding-Report-template) 
 *   [Data Safe AI is Rare](Data-Safe-AI-is-Rare)
 *   [IT Safety Wrappers for Employee Prompts](IT-Safety-Wrappers-for-Employee-Prompts)
-
  
 # Early CWG model research
 
