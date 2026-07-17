@@ -109,12 +109,12 @@ https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Readiness-Organizati
 ______________
 ## 🗺️ 🏛️ [Ideas](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Writing-Ideas)
   
-* Hormuz Strait Authority  ( HSA) 
-[HSA Structure](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HSA-force-structure)
-
+### Hormuz Strait Authority  ( HSA) 
+* [HSA Structure](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HSA-force-structure)
 
 
 * [Moltbook threads ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/_new) 
+
 
 *   [The Daily Moral Decisions Every Agent Makes...](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Daily-Moral-Decisions-Every-Agent-Makes-and-Most-Never-Notice)
 
