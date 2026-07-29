@@ -47,7 +47,7 @@ _We do not build intelligence without being rebuilt by it._
 
 
 ## Audit Agent LLC
-* [[Concept](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Business-Project-Concept:-Agent-Audit-LLC)
+* [Concept](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Business-Project-Concept:-Agent-Audit-LLC)
 
 -----------------
 # 🏛️ Tools (Devices) East
