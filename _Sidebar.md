@@ -47,6 +47,9 @@ _We do not build intelligence without being rebuilt by it._
 * [Pipeline Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/BAM-Project)
 
 
+## Policy Project
+[Strategy of Denial](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Strategy-of-Denial:-Why-America-and-China-are-Acting-Unfaithful-to-their-commitmenets)
+
 
 ## Audit Agent LLC
 * [Concept](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Business-Project-Concept:-Agent-Audit-LLC)
