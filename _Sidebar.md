@@ -1,21 +1,20 @@
 # 🏛️ Candlewatch Garden
 
 ------
-Cultivating AI safety ideas here. ideas are seeds that germinate into seedlings which can grow into plant projects, then to resources. The garden has 4 plots:
-The Produce Store: Ripe Produce for sale
+Cultivating AI safety ideas here. ideas are seeds that can grow into plant projects, then bear fruit. The garden has 4 plots, and Finished Fruit are in the Produce Store
+
+ The Produce Store: Ripe Produce for sale
 
 1.  North Governance (legislation)
 2.  South Initiatives (Experimental Greenhouse)
 3.  East Tools (Products architecture)
 4.  West Channels (communication) 
 
- Most ideas started in the greenhouse; they Langer there until they need transplanting; so far, they are transplanted into the governance plot, The Tools plot ( which includes ) business concepts, or the Channels plot. Every time a new theme emerges, a new channel is created
+Most ideas start in the greenhouse; they Langer or thrive there until they need transplanting; so far, we transplant them into the governance plot, the Tools plot ( which includes ) business concepts, or the Channels plot. Every time a new theme emerges, we create a new communication channel.
 
-
-------
 # 🏛️ The Produce Store
-* [The FORGE AI Hazard Category assessment Human directed Prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/FORGE---AIPS%E2%80%90D-Preliminary-Self%E2%80%90Registration-Demonstration )
-* [The FORGE AI Hazard Category assessment Prompt Full AI Prompt](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/FORGE---AIPS%E2%80%90D-Preliminary-Self%E2%80%90Registration-Demonstration)
+* [The FORGE AI Hazard Category assessment HIL Prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/FORGE---AIPS%E2%80%90D-Preliminary-Self%E2%80%90Registration-Demonstration )
+* [The FORGE AI Hazard Category assessment Full AI Prompt](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/FORGE---AIPS%E2%80%90D-Preliminary-Self%E2%80%90Registration-Demonstration)
 ------
 # 🏛️North Plot: Governance (legislation) 
 
@@ -95,15 +94,14 @@ _We do not build intelligence without being rebuilt by it._
   * 3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
   * 4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
 
-
-
-https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/AI-Readiness-Organizational-Assessment
+* Series 3: Red Horizon Report: https://ww4watchman.substack.com/
+  * 2. [America's new Role in Global Conflcit](https://ww4watchman.substack.com/p/americas-new-role-in-global-conflict?r=4204ty)
+  * 3. [The Pivot in Us National Policy](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/The-Pivot-in-US-National-Security-Strategy)
 
 
 
 [Final Support Seriesoutline](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Final-Support-Series-outline)
 
-[Ideas](url)
  
 
 ## [The Deployment Gap](https://eugeneroyal.substack.com)
