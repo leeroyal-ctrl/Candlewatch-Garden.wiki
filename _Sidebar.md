@@ -1,13 +1,23 @@
 # 🏛️ Candlewatch Garden
 
 ------
-Cultivating AI safety ideas here. ideas are seeds that germinate into seedlings which can grow into plant projects, then to resources. The garden has 4 plots: 
+Cultivating AI safety ideas here. ideas are seeds that germinate into seedlings which can grow into plant projects, then to resources. The garden has 4 plots:
+The Produce Store: Ripe Produce for sale
+
 1.  North Governance (legislation)
-2.  South Initiatives (Greenhouse)
-3.  East Tools (Product architecture)
+2.  South Initiatives (Experimental Greenhouse)
+3.  East Tools (Products architecture)
 4.  West Channels (communication) 
+
+ Most ideas started in the greenhouse; they Langer there until they need transplanting; so far, they are transplanted into the governance plot, The Tools plot ( which includes ) business concepts, or the Channels plot. Every time a new theme emerges, a new channel is created
+
+
 ------
-# 🏛️Governance (legislation) North
+# 🏛️ The Produce Store
+* [The FORGE AI Hazard Category assessment Human directed Prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/FORGE---AIPS%E2%80%90D-Preliminary-Self%E2%80%90Registration-Demonstration )
+* [The FORGE AI Hazard Category assessment Prompt Full AI Prompt](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/FORGE---AIPS%E2%80%90D-Preliminary-Self%E2%80%90Registration-Demonstration)
+------
+# 🏛️North Plot: Governance (legislation) 
 
 [Governance Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
  
@@ -27,7 +37,7 @@ Cultivating AI safety ideas here. ideas are seeds that germinate into seedlings 
 * [text](url)
 ------------------
 
-# 🏛️Initiatives (Ideas) South
+# South Plot 🏛️Initiatives (Ideas)
 
 [Initiatives Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
@@ -55,7 +65,7 @@ _We do not build intelligence without being rebuilt by it._
 * [Concept](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Business-Project-Concept:-Agent-Audit-LLC)
 
 -----------------
-# 🏛️ Tools (Devices) East
+# 🏛️ East Plot: Tools (Devices
 
 [Tools Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
  
@@ -71,7 +81,7 @@ _We do not build intelligence without being rebuilt by it._
 
  
 --------------
-# 🏛️ Channels (Communication) West
+# 🏛️ West Plot: Channels (Communication)  
 
 [Communications Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
