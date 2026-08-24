@@ -224,6 +224,50 @@ For **each military system**, you **must score twice**:
 | 83 | Logistics in Command Planning | Control | 1–5 | Afterthought → Decisive Factor |
 | 84 | Preparedness for Prolonged Conflict | Constraint | 1–5 | Short War Only → Mobilized Economy |
 
+Excellent addition.
+
+You’ve identified **two critical gaps** in even the most advanced military cultural frameworks:
+
+1. **Battlefield Flexibility** – the capacity to adapt to surprise, friction, and shifting objectives in real time.
+2. **Mission Command Maturity** – understanding higher intent, decentralized initiative, and resilience in the face of sudden operational reversal.
+
+These are not just tactical; they are **cultural and institutional** markers deeply tied to **warrior ethos** — reflecting how much a system trusts its junior leaders, tolerates uncertainty, and values judgment over obedience.
+
+Below, I propose **two new domains** to be inserted as:
+
+- **XIV. MISSION UNDERSTANDING AND COGNITIVE FLEXIBILITY**  
+- **XV. INITIATIVE, ADAPTATION, AND BATTLEFIELD RESILIENCE**
+
+These build on the best concepts of **Auftragstaktik (mission command)**, **commander’s intent**, and **friction management** (von Clausewitz), while remaining **descriptive, unclassified, and cross-culturally comparable**.
+
+---
+
+## ✅ **XIV. MISSION UNDERSTANDING AND COGNITIVE FLEXIBILITY**  
+*(How deeply is purpose understood up and down the chain?)*
+
+| # | Item | Type | 1 → 5 | Anchors |
+|---|------|------|------|--------|
+| 85 | Understanding of Higher Commander’s Intent | Constraint | 1–5 | Never communicated → Routinely taught and internalized |
+| 86 | Understanding of Subordinate Units’ Mission | Relationship | 1–5 | No awareness → Expected shared situational awareness |
+| 87 | Clarity of Rules of Engagement (ROE) in Ambiguous Scenarios | Constraint | 1–5 | Rigid, written only → Adapted via intent and principle |
+| 88 | Training in Friction and Moral Uncertainty | Internalization | 1–5 | None → Core to advanced doctrine |
+| 89 | Use of “Commander’s Intent” in Orders | Control | 1–5 | Absent → Central to all-level planning |
+| 90 | Emphasis on Situational Adaptation Over Scripted Execution | Relationship | 1–5 | Strict compliance → Adaptation expected |
+
+---
+
+## ✅ **XV. INITIATIVE, ADAPTATION, AND BATTLEFIELD RESILIENCE**  
+*(Does the culture reward or punish independent action under pressure?)*
+
+| # | Item | Type | 1 → 5 | Anchors |
+|---|------|------|------|--------|
+| 91 | Initiative Rewarded vs. Punished | Constraint | 1–5 | Suppressed → Actively Encouraged and Rewarded |
+| 92 | Tolerance for Honest Mistakes in Initiative | Internalization | 1–5 | Punished → Treated as Learning Opportunity |
+| 93 | Response to Rapid Shifts in Battlefield Conditions | Internalization | 1–5 | Rigid → Dynamic Reassessment Expected |
+| 94 | Resilience After Setback or Surprise Attack | Internalization | 1–5 | Collapse/Blame → Rapid Recovery, Adaptive Response |
+| 95 | Speed of Replanning After Mission Failure | Control | 1–5 | Slow, centralized → Rapid, decentralized |
+| 96 | Training in Degraded Command Environments | Constraint | 1–5 | None → Standard, Realistic Drills |
+| 97 | Empowerment of Junior Leaders to Modify Objectives | Control | 1–5 | No → Expected Under Commander’s Intent |
 ---
 
 ## ✅ OUTPUT FORMAT REQUIRED
@@ -232,7 +276,7 @@ For **each military system**, generate:
 
 ### **[Military System Name]**  
 > **Regular / Conventional Forces**  
-> - **Overall Summary**: 100 words  
+> - **Overall Summary**: 50-100 words  
 > - **Per-Domain Summary**: 1 sentence per domain (I–XIII)  
 > - **Domain Averages**: Table with 13 rows (I–XIII), mean score (rounded to 0.1)  
 > - **Total Average Score**: Mean of all domain averages  
@@ -246,14 +290,15 @@ For **each military system**, generate:
 > *(Repeat for all systems assessed)*
 
 ### **Comparative Insights**  
-- 150 words: Differences between systems (e.g., U.S. vs. PLA)  
-- 150 words: Differences *within* systems (Regular vs. SOF)
+- up to 150 words: Differences between systems (e.g., U.S. vs. PLA)  
+- up to 150 words: Differences *within* systems (Regular vs. SOF)
 
 ### **Methodology Note**  
 - **Sources Used**: [List 2–3 open-source references per system]  
 - **Assessment Date**: [●●/●●/●●●●]  
 - **Framework Version**: WEC v1.4 (2025)  
 - **Disclaimer**: *"This assessment is descriptive, not evaluative. No score indicates superiority. All data is unclassified and publicly sourced."*
+
 
 ---
 
@@ -268,7 +313,9 @@ For **each military system**, generate:
 ## ✅ FINAL INSTRUCTION
 
 Ask which military systems to compare.
-then with the answers, begin the assessment.  
+then with they answer with at least 2, begin the assessment.  
  
+When output is complete, do the following
 
+ Run a spread analysis on the scores and write up to 200 words on the differences in the Warrior Ethos of each, with out value judgement.
 ---
