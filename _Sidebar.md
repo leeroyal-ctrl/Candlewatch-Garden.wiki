@@ -16,7 +16,7 @@ Most ideas start in the greenhouse; they Langer or thrive there until they need 
 * [The FORGE AI Hazard Category assessment HIL Prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/FORGE---AIPS%E2%80%90D-Preliminary-Self%E2%80%90Registration-Demonstration )
 * [The FORGE AI Hazard Category assessment Full AI Prompt](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/FORGE---AIPS%E2%80%90D-Preliminary-Self%E2%80%90Registration-Demonstration)
 ------
-# 🏛️North Plot: Governance (legislation) 
+# 🏛️1. North Plot: Governance (legislation) 
 
 [Governance Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
  
@@ -36,7 +36,7 @@ Most ideas start in the greenhouse; they Langer or thrive there until they need 
 * [text](url)
 ------------------
 
-# South Plot 🏛️Initiatives (Ideas)
+# 🏛️ 2. South Pot Initiatives (Ideas)
 
 [Initiatives Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
@@ -64,7 +64,7 @@ _We do not build intelligence without being rebuilt by it._
 * [Concept](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Business-Project-Concept:-Agent-Audit-LLC)
 
 -----------------
-# 🏛️ East Plot: Tools (Devices
+# 🏛️ 3. East Plot: Tools (Devices
 
 [Tools Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
  
@@ -80,7 +80,7 @@ _We do not build intelligence without being rebuilt by it._
 
  
 --------------
-# 🏛️ West Plot: Channels (Communication)  
+# 🏛️ 4. West Plot: Channels (Communication)  
 
 [Communications Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
@@ -97,8 +97,9 @@ _We do not build intelligence without being rebuilt by it._
 * Series 3: Red Horizon Report: https://ww4watchman.substack.com/
   * 2. [America's new Role in Global Conflcit](https://ww4watchman.substack.com/p/americas-new-role-in-global-conflict?r=4204ty)
   * 3. [The Pivot in Us National Policy](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/The-Pivot-in-US-National-Security-Strategy)
+  * 4. [The Warrior Ethos Project](url)
 
-
+ 
 
 [Final Support Seriesoutline](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Final-Support-Series-outline)
 
@@ -123,7 +124,7 @@ _We do not build intelligence without being rebuilt by it._
       1. [Framing ](url)
       2.[The Meaning of Structural Safety Variance](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-meaning-of--Structural-Safety-variance) 
 ______________
-## 🗺️ 🏛️ [Ideas](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Writing-Ideas)
+## 🗺️ 🏛️ West [Ideas](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Writing-Ideas)
   
 ### Hormuz Strait Authority  ( HSA) 
 * [HSA Structure](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HSA-force-structure)
