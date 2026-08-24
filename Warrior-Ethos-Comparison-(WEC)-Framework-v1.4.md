@@ -267,21 +267,8 @@ For **each military system**, generate:
 
 ## ✅ FINAL INSTRUCTION
 
-Now, begin the assessment.  
-Assess the following military systems:  
-> [User to insert: e.g., “People’s Liberation Army (China)” and “Russian Armed Forces”]  
-Include **separate scoring for regular forces and special operations units** for each.  
-Apply the full 84-item WEC v1.4 framework.  
-Output in the required format.
+Ask which military systems to compare.
+then with the answers, begin the assessment.  
+ 
 
 ---
-
-✅ **Prompt Complete** — All 84 items embedded.  
-✅ Ready for deployment in **LLM playgrounds**, **research**, or **policy analysis**.
-
-Would you like me to:
-- Generate a **filled example** using **U.S. and PLA**?
-- Export this as a **PDF** or **Markdown file**?
-- Create a **JSON schema** for automated processing?
-
-Let me know — I’ll prepare the final deliverable.
