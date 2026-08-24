@@ -2,6 +2,7 @@ The following is a Framework for Comparing and contrasting the  warrior ethos of
 There is no assessment of value. A higher or lower number only serves to illustrate differences. The objective is to use the WEC framework to demonstrate differences. You are Assessing the below "Military System A:" and "Military System B: Based  on your available information score the systems and run a a summary score by each roman numeral grouping. Provide a 100 word summary for each army for each roman numeral grouping. Ask me if you have any questions before you proceed.
 
 Military System A: CCP Military
+
 Military System B: Russian Military
 
 Scale principle: 1 and 5 represent contrasting orientations; 3 represents a genuine midpoint or mixed orientation. The scale is descriptive, not a ranking of superiority.
