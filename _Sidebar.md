@@ -84,31 +84,17 @@ _We do not build intelligence without being rebuilt by it._
 
 [Communications Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
-## [Cognitive Dissonance in AI](https://leeroyal.substack.com)  
+##   
       (Substack) 
-* Series 1 AI and cognitive dissonance tools, (DAAD, then DARA)
- 
-* Series 2: Human's relationship to AI: 
+* Series A: Human Retaliation ship with AI 
+##[Cognitive Dissonance in AI](https://leeroyal.substack.com)
   * 1. [What are You: Coffee with AI](https://open.substack.com/pub/leeroyal/p/what-are-you?) 
   * 2. [Embracing the promise of Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Embracing-the-Promise-of-Superman)     
   * 3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
   * 4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
 
-* Series 3: Red Horizon Report: https://ww4watchman.substack.com/
-  * 2. [America's new Role in Global Conflcit](https://ww4watchman.substack.com/p/americas-new-role-in-global-conflict?r=4204ty)
-  * 3. [The Pivot in Us National Policy](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/The-Pivot-in-US-National-Security-Strategy)
-  * 4. [The Warrior Ethos Project](url)
-
- 
-
-[Final Support Seriesoutline](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Final-Support-Series-outline)
-
- 
-
+*  Series B: Commercial Deployment and Safety: Legislation
 ## [The Deployment Gap](https://eugeneroyal.substack.com)
-   
-*  Series 1: Commercial Deployment and Safety: A Legislative Framework
-
 * 1. [The Map: From Sandbox to Commerce](https://eugeneroyal.substack.com/p/the-map-from-sandbox-to-commerce)
 * 2. [Tiered Risk: Why One Size Fits Nothing](https://eugeneroyal.substack.com/p/an-ai-risktier-classification-system)
 * 3. [Prohibited Operational Categories](https://eugeneroyal.substack.com/p/defining-the-boundaries-of-acceptable)
@@ -118,26 +104,30 @@ _We do not build intelligence without being rebuilt by it._
 * 6. [Insurability: What Capital Needs to Price the Risk(url)
 * 7. [The 1966 Parallel](url)
 * 8. [The Stakeholder Map](url)
- 
-     *  Series 2: The Practice of Safety in Frontier AI
 
-      1. [Framing ](url)
-      2.[The Meaning of Structural Safety Variance](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-meaning-of--Structural-Safety-variance) 
+* Series C: Red Horizon Report: 
+## [Red Horizon](https:ww4watchman.substack.com)
+  * 2. [America's new Role in Global Conflcit](https://ww4watchman.substack.com/p/americas-new-role-in-global-conflict?r=4204ty)
+  * 3. [The Pivot in Us National Policy](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/The-Pivot-in-US-National-Security-Strategy)
+  * 4. [The Warrior Ethos Project](url)
+
+* Series D: Morning Oais:
+## [Red Horizon](https://geopoliticalcontext.substack.com/?r=4204ty&utm_campaign=pub-share-checklist)
+
+  * 1. [What are You: Coffee with AI](https://open.substack.com/pub/leeroyal/p/what-are-you?) 
+  * 2. [Embracing the promise of Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Embracing-the-Promise-of-Superman)     
+  * 3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
+  * 4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt)  
+Research Threads
+[Final Support Seriesoutline](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Final-Support-Series-outline)
+[The Meaning of Structural Safety Variance](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-meaning-of--Structural-Safety-variance) 
 ______________
-## 🗺️ 🏛️ West [Ideas](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Writing-Ideas)
+## [Writing Ideas](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Writing-Ideas)
   
-### Hormuz Strait Authority  ( HSA) 
+### Hormuz Strait Authority (HSA) 
 * [HSA Structure](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HSA-force-structure)
-
-
 * [Moltbook threads ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/_new) 
-
-
-*   [The Daily Moral Decisions Every Agent Makes...](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Daily-Moral-Decisions-Every-Agent-Makes-and-Most-Never-Notice)
-
-
-
-# 🗺️ 🏛️  Research
+* [The Daily Moral Decisions Every Agent Makes...](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Daily-Moral-Decisions-Every-Agent-Makes-and-Most-Never-Notice)
 
 ## Early working papers
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
