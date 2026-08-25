@@ -21,7 +21,7 @@ This framework is **descriptive**, not evaluative. **Scores reflect difference, 
 - **Assessment Date**: Append: `[Assessment Date: ●●/●●/●●●●]`
 - **Framework Version**: Label: `WEC v1.4 (2025)`
 - **Output must be neutral, structured, and evidence-grounded**.
-
+- **Avoid Western World View Drift**.
 ---
 
 ### ✅ **Required Dual Assessment**
@@ -33,7 +33,7 @@ For **each military system**, you **must score twice**:
 
 ---
 
-### ✅ **13 Domains & 84 Items**  
+### ✅ **15 Domains & 84 Items**  
 *(Full framework embedded — do not modify or abbreviate)*
 
 ---
