@@ -64,7 +64,7 @@ _We do not build intelligence without being rebuilt by it._
 * [Concept](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Business-Project-Concept:-Agent-Audit-LLC)
 
 -----------------
-# 🏛️ 3. East Plot: Tools (Devices
+# 🏛️ 3. East Plot: Tools (Hardware and Software)
 
 [Tools Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
  
@@ -84,8 +84,7 @@ _We do not build intelligence without being rebuilt by it._
 
 [Communications Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
-##   
-      (Substack) 
+
 * Series A: Human Retaliation ship with AI 
 ##[Cognitive Dissonance in AI](https://leeroyal.substack.com)
   * 1. [What are You: Coffee with AI](https://open.substack.com/pub/leeroyal/p/what-are-you?) 
@@ -105,14 +104,17 @@ _We do not build intelligence without being rebuilt by it._
 * 7. [The 1966 Parallel](url)
 * 8. [The Stakeholder Map](url)
 
-* Series C: Red Horizon Report: 
+* Series C: Red Horizon Report: (RHR)
 ## [Red Horizon](https:ww4watchman.substack.com)
   * 2. [America's new Role in Global Conflcit](https://ww4watchman.substack.com/p/americas-new-role-in-global-conflict?r=4204ty)
   * 3. [The Pivot in Us National Policy](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/The-Pivot-in-US-National-Security-Strategy)
   * 4. [The Warrior Ethos Project](url)
+ 
+  * 5. [RHR Content Index]()  
+    * A. [Sanctions Avoidance methods](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Russian-Sanctions-Evasions-methods)  
 
-* Series D: Morning Oais:
-## [Red Horizon](https://geopoliticalcontext.substack.com/?r=4204ty&utm_campaign=pub-share-checklist)
+* Series D: Morning Oasis:
+## [Morning Oasis](https://geopoliticalcontext.substack.com/?r=4204ty&utm_campaign=pub-share-checklist)
 
   * 1. [What are You: Coffee with AI](https://open.substack.com/pub/leeroyal/p/what-are-you?) 
   * 2. [Embracing the promise of Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Embracing-the-Promise-of-Superman)     
