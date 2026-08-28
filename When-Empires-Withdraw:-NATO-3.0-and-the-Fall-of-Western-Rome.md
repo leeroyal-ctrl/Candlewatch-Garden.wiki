@@ -4,11 +4,11 @@
 
 History doesn't repeat itself, but it rhymes with uncomfortable precision. Roughly 1,600 years ago, the Western Roman Empire faced a problem that looked manageable right up until it wasn't: too much frontier, too little army, too many enemies moving simultaneously, and an economic system that could no longer pay for the defense it needed. The empire didn't fall in a day. It retreated, delegated, contracted, and compromised one province at a time until there was nothing left to defend.
 
-Today, NATO is having its own version of that conversation.
+Today, NATO is at cross roads: NATO can Choose to follow Rome's decline, or learn it's lessons As America moves to meet other global risks 
 
 The alliance that won the Cold War, absorbed a dozen new members after it, and spent twenty years fighting insurgencies in Afghanistan and Iraq is now being forced to confront a question it avoided for thirty years: *What is NATO actually for, and can it still do it?*
 
-This essay argues that the parallel between Rome's western withdrawal and NATO's current strategic crisis is not merely poetic. It is structural — and the strategic window to act on that lesson is open right now, but it will not stay open.
+I'm arguing that the parallel between Rome's western withdrawal and NATO's current strategic crisis is an Opportunity Rome missed, and the strategic window to act on that lesson is open right now, but it will not stay open.
 
 ---
 
