@@ -73,7 +73,7 @@ _**The question is whether the political will exists to use them before the wind
 
 ---
 
-## Part Three: What Must Be Done — The Strategic Opportunity
+## Part Three: What Must Be Done: The Strategic Opportunity
 
 This is not a moment for despair. It is a moment for decision. Here is what the Rome parallel tells us must happen, and happen soon:
 
@@ -81,25 +81,25 @@ This is not a moment for despair. It is a moment for decision. Here is what the 
 
 ### 1. Rebuild the Industrial Base — Before the Next War, Not During It
 
-Rome could not rebuild its legions once it had delegated defense to federates. The institutional knowledge — how to recruit, train, equip, and lead a professional Roman army — was gone. America is approaching that same inflection point with its defense industrial base. Shipyards have closed. Ammunition production lines have been mothballed. The workforce that knew how to build tanks and aircraft at scale has retired.
+Rome could not rebuild its legions once it had delegated defense to federates. The institutional knowledge, how to recruit, train, equip, and lead a professional Roman army, was gone. America is approaching that same inflection point with its defense industrial base. Shipyards have closed. Ammunition production lines have been mothballed. The workforce that knew how to build tanks and aircraft at scale has retired.
 
-**What must be done:** Treat defense industrial capacity as strategic infrastructure, the same way the interstate highway system was treated in the 1950s. Fund it on long-term contracts so manufacturers can invest in workforce and tooling. Rebuild apprenticeship and vocational pipelines for defense manufacturing. This is not optional. A strategy of denial requires weapons and platforms in sufficient quantity to make Chinese aggression too costly — and right now, the production rates are not there.
-
----
-
-### 2. Fix the Burden-Sharing Problem — Permanently, Not Rhetorically
-
-Rome's federate system failed because the relationship was transactional and asymmetric. When the money ran out, the federates left or turned. NATO faces the same structural fragility. For decades, American subsidization of European defense allowed European governments to redirect defense spending toward social programs. That model is over — not because America demanded it, but because the threat environment no longer permits it.
-
-**What must be done:** The 2% GDP NATO spending floor should become a floor, not a ceiling, and enforcement mechanisms need teeth. More importantly, European nations need to develop genuine warfighting capacity — not just procurement announcements. Germany's *Zeitenwende* (turning point) declaration after Ukraine was the right instinct. The follow-through has been uneven. Japan's doubling of its defense budget and Australia's AUKUS investment are models. European allies need to match that pace.
+**What must be done:** Treat defense industrial capacity as strategic infrastructure, the same way the interstate highway system was treated in the 1950s. Fund it on long-term contracts so manufacturers can invest in workforce and tooling. Timing this with the AI workforce transition is an opportunity within an opportunity. Rebuild apprenticeship and vocational pipelines for defense manufacturing. This is not optional. A strategy of denial requires weapons and platforms in sufficient quantity to make Chinese aggression too costly — and right now, the production rates are not there.
 
 ---
 
-### 3. Define the Perimeter Clearly — and Defend It Credibly
+### 2. Fix the Burden-Sharing Problem Permanently with the NATO 3.0 plan
+
+Rome's federate system failed because the relationship was transactional and asymmetric. When the money ran out, the federates left or turned. NATO faces the same structural fragility. For decades, American subsidization of European defense allowed European governments to redirect defense spending toward social programs. That model is over. It's not over because America demanded it, but because the threat environment no longer permits it.
+
+**What must be done:** The 2% GDP NATO spending floor should become a floor, not a ceiling, and enforcement mechanisms need teeth. More importantly, European nations need to develop genuine warfighting capacity, not just procurement announcements. Germany's *Zeitenwende* (turning point) declaration after Ukraine was the right instinct. The follow-through has been uneven. Japan's doubling of its defense budget and Australia's AUKUS investment are models. European allies need to match that pace, and take responsibility for leading against the real RUssian threat.
+
+---
+
+### 3. Define the Perimeters Clearly, and Defend It Credibly
 
 Rome's greatest strategic error in its final century was trying to defend everything and thereby defending nothing effectively. Resources were spread too thin, response times were too slow, and the psychological message to enemies was that any point could be probed.
 
-Colby's strategy of denial is the correct antidote. **The United States must draw a clear, honest defense perimeter** — not a rhetorical one, but one backed by pre-positioned forces, war plans, and explicit commitments. Taiwan, Japan, the Philippines, Australia, and the key Pacific Island chains are the inner perimeter. They must be defended visibly, credibly, and continuously. Every dollar spent making that perimeter unambiguous is worth ten dollars spent on vague global commitments that enemies will probe for weakness.
+Colby's strategy of denial is the correct antidote, for phase I, but unless Phase II course-correction steps are funded and activated, denail only delays the decline, and takes the Roman path to oblivion.  **The United States must draw a clear, honest defense perimeter** — not a rhetorical one, but one backed by pre-positioned forces, war plans, and explicit commitments. Taiwan, Japan, the Philippines, Australia, and the key Pacific Island chains are the inner perimeter. They must be defended visibly, credibly, and continuously. Every dollar spent making that perimeter unambiguous is worth ten dollars spent on vague global commitments that enemies will probe for weakness.
 
 ---
 
@@ -118,13 +118,17 @@ Rome's internal legitimacy collapse preceded its military collapse. When citizen
 **What must be done:** The strategic case for the Indo-Pacific coalition must be made to the American public, not just to think tanks and congressional committees. The argument is not complicated: if China controls the Indo-Pacific, it controls the supply chains, the sea lanes, and the technology ecosystems on which American prosperity depends. This is not a choice between global engagement and American interests. It is American interests. That case needs to be made, clearly and repeatedly, by political leaders willing to say it out loud.
 
 ---
+### 6. Communicate the crisis to the People of the European and American continental countries and our Allies
 
+Bickering at our allies, creating straw-man arguments around Greenland and Canada while avoiding talking about the elephant in the room (that we overspent the peace dividend) fixes nothing. Get real in communicating with our liberal-democracy-rule-of-law-loving people. We can handle it, and will rise to the occasion, if our leaders give us the opportunity.
+
+---
 ## The Verdict
 
 Rome's western withdrawal was not a single decision. It was a thousand small decisions — each one defensible in isolation, each one contributing to an irreversible trajectory. No Roman emperor woke up one morning and decided to end the empire. They each managed the crisis in front of them, deferred the structural problem to the next administration, and told themselves the situation was still recoverable.
 
 It wasn't.
 
-NATO 3.0 is at its own inflection point. The alliance that emerged from the Cold War, sleepwalked through the 1990s, stumbled through the War on Terror, and was shocked back to attention by Ukraine and China is now being asked to decide what it actually is. The Rome parallel says the answer to that question matters enormously — and the time to answer it is now, while the industrial base can still be rebuilt, while the coalition can still be assembled, while the perimeter can still be held.
+NATO 3.0 is at its own inflection point. The alliance that emerged from the Cold War, sleepwalked through the 1990s, stumbled through the War on Terror, and was shocked back to attention by Ukraine and China is now being asked to decide what it actually is. The Rome parallel says the answer to that question matters enormously — and that the time to answer it is now, while the industrial base can still be rebuilt, while the coalition can still be assembled, while the perimeter can still be held.
 
 The window that Rome never had is open. The only question is whether the political leaders of this generation have the strategic discipline to use it.
