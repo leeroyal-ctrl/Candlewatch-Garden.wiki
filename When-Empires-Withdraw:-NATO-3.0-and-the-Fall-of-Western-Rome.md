@@ -42,33 +42,34 @@ In both cases, Rome and NATO both decided peace was permanent and paid according
 
 ### 4. Sequential Pressure from Multiple Directions
 
-**Rome:** The Western Empire did not face one enemy. It faced several simultaneously and sequentially. The Huns destabilized the Goths. The Goths crossed the Danube. The Vandals crossed the Rhine. Each crisis demanded a response that weakened the response to the next one. By the time Attila was defeated at the Catalaunian Plains in 451 AD — arguably the last major Roman military success in the West — the empire was already hollowed out. There was no strategic reserve. There was no second line.
+**Rome:** The Western Empire did not face one enemy. It faced several simultaneously and sequentially. The Huns destabilized the Goths. The Goths crossed the Danube. The Vandals crossed the Rhine. Each crisis demanded a response that weakened the response to the next one. By the time Attila was defeated at the Catalaunian Plains in 451 AD (the last major Roman military success in the West) the Roman empire was already hollowed out. There was no strategic reserve. There was no second line.
 
-**NATO/US Today:** The "simultaneity problem" identified in the *Axis of Aggressors* book is Rome's problem, restated in modern terms. China, Russia, Iran, and North Korea are not formally allied in the way NATO is — but they are coordinating. They have engaged in over 600 documented instances of security cooperation between 2019 and 2025, covering arms transfers, military exercises, intelligence sharing, and military exchanges. The central danger is what analysts call the "simultaneity problem" — the United States can no longer handle these threats one at a time. During a potential confrontation between China and Taiwan, North Korea could threaten South Korea or conduct limited attacks specifically designed to pin down U.S. forces. Rome called this being surrounded. We call it a multi-front war. The strategic problem is identical.
+**NATO/US Today:** Military analysts call it the "simultaneity problem" identified in the *Axis of Aggressors* (Bowman, Dezenski, Montgomery) is Rome's problem, restated in modern terms. China, Russia, Iran, and North Korea are not formally allied in the way NATO is, but they are coordinating. They have engaged in over 600 documented instances of security cooperation between 2019 and 2025: arms transfers, military exercises, intelligence sharing, and military exchanges. The the United States can no longer handle these threats one at a time. During a potential confrontation between China and Taiwan, North Korea could threaten South Korea or conduct limited attacks specifically designed to pin down U.S. forces. Rome called this being surrounded. The book calls it a multi-front war. The strategic problem is the same.
 
 ---
 
 ### 5. The Legitimacy Erosion
 
-**Rome:** The Western Empire's final decades were marked not just by military failure but by a collapse of the idea that Rome was worth defending. Provincial populations that had once been proud Roman citizens increasingly saw imperial rule as a tax extraction system that offered neither protection nor prosperity. When the Visigoths sacked Rome in 410 AD, the psychological shock was enormous — but the practical response was muted. People had stopped believing. The social contract between Rome and its subjects had dissolved before the military contract did.
+**Rome:**_** The Western Empire's final decades were marked not just by military failure but by a collapse of the idea that Rome was worth defending**_. Provincial populations that had once been proud Roman citizens increasingly saw imperial rule as a tax extraction system that offered neither protection nor prosperity. When the Visigoths sacked Rome in 410 AD, the psychological shock was enormous, but the practical response was muted. People had stopped believing. The social contract between Rome and its subjects had dissolved before the military contract did.
 
-**NATO Today:** NATO faces its own legitimacy crisis, though it is less acute. The four-country alignment of China, Russia, Iran, and North Korea is bound together more by necessity than by a specific shared trust or strategy. But the same could be said, increasingly, of NATO. Hungary has repeatedly blocked alliance consensus on Ukraine. Turkey maintains complex relationships with both Russia and the West. Several newer members remain dependent on Russian energy or Chinese investment. The alliance is 32 countries with 32 different threat perceptions, 32 different domestic politics, and one Article 5 guarantee that means different things to different capitals. Cohesion held during the Cold War when the threat was unmistakable. It is more fragile now.
+**NATO Today:** NATO faces its own legitimacy crisis, though it is less acute. The four country alignment of China, Russia, Iran, and North Korea is bound together more by necessity than by a specific shared trust or strategy. But the same could be said, more and more, of NATO. Hungary, before it's recent election repeatedly blocked alliance consensus on Ukraine. Turkey maintains complex relationships with both Russia and the West. Several newer members remain dependent on Russian energy or Chinese investment. The alliance is 32 countries with 32 different threat perceptions, 32 different domestic politics, and one Article 5 guarantee that means different things to different capitals. Cohesion held during the Cold War when the threat was unmistakable. It is more fragile now.
 
 ---
 
-## Part Two: Where the Parallel Breaks — and Why That Matters
+## Part Two: Where the Parallel Breaks — and Why This opportunity window Matters
 
-Rome had no good options in its final century. The economic base was exhausted, the population was declining, the institutional knowledge was gone, and the enemies were already inside the gates — literally, in the case of the federates. There was no reform path. The trajectory was terminal.
+Rome had no good options in its final century. The economic base was exhausted, the population was declining, the institutional knowledge was gone, and the enemies were already inside the gates. There was no reform path. The trajectory was terminal.
 
-NATO's situation is different in one critical respect: **the window is still open.**
+_**NATO's situation is different in one critical respect: **the window is still open.****_
 
 The Western Roman Empire at its moment of maximum crisis did not have:
 - A functioning industrial economy capable of rapid rearmament
 - A technological advantage over its adversaries
 - Allies in Asia capable of sharing the strategic burden
 - A clear, achievable military-strategic objective short of total empire defense
-
-The United States and NATO, right now, have all four. The question is whether the political will exists to use them before the window closes.
+The United States and NATO, right now, have all four.
+ 
+_**The question is whether the political will exists to use them before the window closes.**_
 
 ---
 
