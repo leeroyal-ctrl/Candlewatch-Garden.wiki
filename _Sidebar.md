@@ -36,7 +36,7 @@ Most ideas start in the greenhouse; they Langer or thrive there until they need 
 * [text](url)
 ------------------
 
-# 🏛️ 2. South Pot Initiatives (Ideas)
+# 🏛️ 2. South Plot Initiatives (Ideas)
 
 [Initiatives Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
@@ -98,7 +98,7 @@ _We do not build intelligence without being rebuilt by it._
 * 2. [Tiered Risk: Why One Size Fits Nothing](https://eugeneroyal.substack.com/p/an-ai-risktier-classification-system)
 * 3. [Prohibited Operational Categories](https://eugeneroyal.substack.com/p/defining-the-boundaries-of-acceptable)
 * 4. [Principles for Evaluating AI Legislation](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Principles-for-Evaluating-Any-AI-Legislation)
-* 4.1[Principle 1 Human Accountability](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Principle-1:--Human-accountability)
+    * 4.1[Principle 1 Human Accountability](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Principle-1:--Human-accountability)
 * 5. [Product Safety, Not Speech Regulation](url)
 * 6. [Insurability: What Capital Needs to Price the Risk(url)
 * 7. [The 1966 Parallel](url)
