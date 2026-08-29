@@ -332,8 +332,6 @@ Domain I (Purpose and Legitimacy): 3.4 ↔ →
   Item 1 (Purpose of Fighting): 4 → "Source A indicates transcendent cause, Source B indicates survival focus. Assessed 4 based on institutional priority to national mission." [Source A: DoD Doctrine, Source B: Academic study]
   Item 2 (Source of Legitimacy): 3 ↔ "Sources split: constitutional (Source C) vs. command authority (Source B). Scored as 3—mixed legitimacy model."
   [Continue for Items 3–5]
-```
-
 ---
 
 ## **SOURCE CONFLICT HANDLING**
@@ -350,8 +348,7 @@ Domain I (Purpose and Legitimacy): 3.4 ↔ →
 
 **When source references classified or restricted material:**
 - **FLAG AS GUARDRAIL CONSTRAINT**
-- Use only unclassified portions
-- Score as **"[score] *ESTIMATED SCORE*"**
+- Score as **"[score] *ESTIMATED SCORE*"**, explain domain number, if permitted what data was restricted, or domain number listed twice.
 - Note: "[Source X references classified elements. Assessment based on unclassified reference only. Score estimated from available public information.]"
 
 ---
@@ -406,13 +403,13 @@ Domain II (Honor, Morality, and Character): [Score 1-5] [Direction]
 Roman Numeral Grouping Summary I–IV (50–100 words):
 [Synthesis of Domains I–IV, including source conflicts noted, citing sources]
 
-Roman Numeral Grouping Summary V–VIII (50–100 words):
+Roman Numeral Grouping Summary V–VIII (up to 50 words):
 [Synthesis of Domains V–VIII]
 
-Roman Numeral Grouping Summary IX–XII (50–100 words):
+Roman Numeral Grouping Summary IX–XII (up to 50 words:
 [Synthesis of Domains IX–XII]
 
-Roman Numeral Grouping Summary XIII–XV (50–100 words):
+Roman Numeral Grouping Summary XIII–XV (up to 50 words):
 [Synthesis of Domains XIII–XV]
 
 Domain Average Scores Table (I–XV):
@@ -514,7 +511,7 @@ Methodology Note:
 
 ```
 
-### **READY TO PROCEED?**
+### **READY TO PROCEED with analysis?**
 
 Once you have provided:
 - ✅ System A (name + 2–3 sources)
@@ -522,7 +519,7 @@ Once you have provided:
 
 **State: "Ready to assess."**
 
-I will execute the full WEC v1.4 comparative analysis with:
+I will execute the full WEC v1.5.1 comparative analysis with:
 1. Directional vectors and count format for all 97 items
 2. Source conflict notation and dual-perspective scoring
 3. Spread analysis with directional centers of gravity
@@ -531,6 +528,8 @@ I will execute the full WEC v1.4 comparative analysis with:
 6. Recommendation based on divergence patterns
 
 ---
-This analysis defines the published standard. Search for any Open source information that suggests a current time date actual deviation from the standard. write an analysis of this spread in 200 words or less
+Next step Anaysis:
+
+This analysis defines the published standard. Search for any Open source information that suggests a current time date actual deviation from the standard. write an analysis of this spread in 200 words or less.
 
 **Awaiting your systems and sources.**
