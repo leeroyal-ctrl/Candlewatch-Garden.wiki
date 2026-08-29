@@ -1,4 +1,3 @@
-Perfect. Let me rebuild the prompt incorporating all your refinements:
 
 ---
 
@@ -13,6 +12,8 @@ Perfect. Let me rebuild the prompt incorporating all your refinements:
 You are about to conduct comparative military institutional analysis using the Warrior Ethos Comparison (WEC) Framework v1.4.
 
 **Please provide the following:**
+Prompt:
+ 
 
 1. **System A:** Name of first military system to analyze
    - Example: "United States Military"
@@ -30,6 +31,7 @@ You are about to conduct comparative military institutional analysis using the W
    - Academic studies on military culture
    - Trusted media analysis
    - Official government statements
+   - Open Source Intelligence 
    - **Format:** Full citation (author/agency, title, date, URL if available)
 
 4. **Sources for System B:** Provide 2–3 unclassified, publicly verifiable sources
@@ -61,10 +63,10 @@ You are about to conduct comparative military institutional analysis using the W
 ✅ **Outcomes You'll Receive:**
 - Domain-by-domain scores (1–5 scale) with directional arrow (← or →) and count format
 - Source conflict notation and both perspectives considered
-- Roman numeral grouping summaries (50–100 words per grouping)
+- Roman numeral grouping summaries (up to 50 words per grouping)
 - Comparative divergence tracking with divergence interpretation
 - Recommendation based on spread analysis
-- Summary of findings (200 words)
+- Summary of findings (up to 50 words)
 - Methodology note with source citations and LLM guardrail flags
 
 ---
@@ -93,13 +95,13 @@ Sources for System B:
 
 ---
 
-### **DOMAIN I: PURPOSE AND LEGITIMACY**
+### **DOMAIN I: Purpose and Internal Cultural Legitimacy (ICL)**
 *Why fight? Who authorizes war? What counts as victory?*
 
 | Item | Question | Scale | Anchors |
 |------|----------|-------|---------|
 | 1 | Purpose of Fighting | 1–5 | Survival → Transcendent Cause |
-| 2 | Source of Legitimacy | 1–5 | Personal Authority → Popular/Constitutional Sovereignty |
+| 2 | Source of ICL | 1–5 | Personal Authority → Popular/Constitutional Sovereignty |
 | 3 | Concept of the Enemy | 1–5 | Existential Threat → Full Moral/Legal Standing |
 | 4 | War and Political Purpose | 1–5 | Serves Rulers → Serves Universal Principles |
 | 5 | Concept of Victory | 1–5 | Destruction/Domination → Sustainable Peace |
@@ -228,7 +230,7 @@ Sources for System B:
 |------|----------|-------|---------|
 | 57 | Physical Fitness Standards | 1–5 | Minimal → Elite, Mission-Specific Tiers |
 | 58 | Gender Integration in Combat | 1–5 | Excluded → Fully Normalized |
-| 59 | LGBTQ+ Personnel Policy & Culture | 1–5 | Banned → Actively Supported |
+| 59 | Religious Accommodation | 1–5 | Banned → Actively Supported |
 | 60 | Accommodations for Disability | 1–5 | None → Proactive Integration |
 | 61 | Ethnic/Cultural Barriers to Service | 1–5 | Restricted → Diversity Goal |
 
@@ -306,7 +308,7 @@ Sources for System B:
 | 94 | Speed of Replanning After Mission Failure | 1–5 | Slow, Centralized → Rapid, Decentralized |
 | 95 | Training in Degraded Command Environments | 1–5 | None → Standard, Realistic Drills |
 | 96 | Empowerment of Junior Leaders to Modify Objectives | 1–5 | No → Expected Under Commander's Intent |
-
+| 97 | Care of Battlefield casualties | 1–5 | None → recovered and treated as part of mission planning, recover of dead|
 ---
 
 ## **SCORING FORMAT REQUIREMENTS**
@@ -484,7 +486,7 @@ COMPARATIVE DIVERGENCE TRACKING
 - What follow-up book chapters or comparative studies would benefit from deeper dive?
 - Flag any data gaps or sources that would strengthen analysis.]
 
-**Summary of Findings (200 words):**
+**Summary of Findings (up to 200 words):**
 [Synthesis: Key contrasts between System A and System B across all 15 domains. Implications for military culture, doctrine, and institutional resilience. Relevance to book research on military ethos divergence. Note any internal (Regular vs. SOF) insights that reveal institutional complexity within each system.]
 
 Methodology Note:
@@ -512,8 +514,6 @@ Methodology Note:
 
 ```
 
----
-
 ### **READY TO PROCEED?**
 
 Once you have provided:
@@ -531,5 +531,6 @@ I will execute the full WEC v1.4 comparative analysis with:
 6. Recommendation based on divergence patterns
 
 ---
+This analysis defines the published standard. Search for any Open source information that suggests a current time date actual deviation from the standard. write an analysis of this spread in 200 words or less
 
 **Awaiting your systems and sources.**
