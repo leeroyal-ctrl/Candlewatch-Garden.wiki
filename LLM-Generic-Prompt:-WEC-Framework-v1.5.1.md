@@ -9,7 +9,7 @@
 
 ### **STEP 1: PROVIDE YOUR COMPARATIVE SYSTEMS**
 
-You are about to conduct comparative military institutional analysis using the Warrior Ethos Comparison (WEC) Framework v1.4.
+You are about to conduct comparative military institutional analysis using the Warrior Ethos Comparison (WEC) Framework v1.5.1
 
 **Please provide the following:**
 Prompt:
