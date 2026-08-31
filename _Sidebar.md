@@ -109,8 +109,7 @@ _We do not build intelligence without being rebuilt by it._
   * 2. [America's new Role in Global Conflcit](https://ww4watchman.substack.com/p/americas-new-role-in-global-conflict?r=4204ty)
   * 3. [The Pivot in Us National Policy](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/The-Pivot-in-US-National-Security-Strategy)
   * 4. [The Warrior Ethos Project](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LLM-Generic-Prompt:-WEC-Framework-v1.5)
-  * 5. [Plans within Plans Within Plans the 2026 NDS](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Russian-Invasion-of-Ukraine-in-the-context-of-the-2026-US-National-Defense-Strategy) 
-  * I. [RHR Content Index]()  
+  * 5. [RHR Content Index]()  
     * A. [Sanctions Avoidance methods](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Russian-Sanctions-Evasions-methods)  
 
 * Series D: Morning Oasis:
