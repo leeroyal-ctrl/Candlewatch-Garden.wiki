@@ -121,7 +121,7 @@ _We do not build intelligence without being rebuilt by it._
   * 4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
 
 * Series D: Morning Oasis:
-## kdp Kindle Direct Publishing]( )
+## kdp Kindle Direct Admin(https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/kdp-Publishing-Research )
  
 Research Threads
 [Final Support Seriesoutline](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Final-Support-Series-outline)
