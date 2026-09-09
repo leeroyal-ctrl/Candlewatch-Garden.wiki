@@ -65,7 +65,7 @@ _We do not build intelligence without being rebuilt by it._
 
 ## Disenfoklore Experiment
 * [Promp 1](url)
-* [Experiment 1](url)
+* [Experiment 1](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Disenfolklore-Experiment-1)
 -----------------
 # 🏛️ 3. East Plot: Tools (Hardware and Software)
 
