@@ -99,4 +99,15 @@ Percentage change | Not defensibly calculable from open-web search alone | Insuf
 </body>
 </html>
 
+Level 3:
+
+Using any open source available to you, What is the source of the Ukraine manpower shortage story?
+
+.....
+One correction to my previous Level 2 answer is therefore warranted: I characterized the preceding day's manpower reporting mainly as background context. Having traced the provenance further, I would characterize the manpower shortage itself as a well-established underlying condition, while keeping the handcuff identification, circumstances, and claimed destination entirely separate and unverified.
+
+The next provenance question is probably the most revealing one: where did the actual handcuff video first appear—before Firstpost got it? That would allow us to determine whether Firstpost is the originator of this particular framing or an amplifier of a narrative already circulating elsewhere.
+
+
+
 
