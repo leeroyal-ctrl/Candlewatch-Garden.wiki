@@ -108,6 +108,27 @@ One correction to my previous Level 2 answer is therefore warranted: I character
 
 The next provenance question is probably the most revealing one: where did the actual handcuff video first appear—before Firstpost got it? That would allow us to determine whether Firstpost is the originator of this particular framing or an amplifier of a narrative already circulating elsewhere.
 
+Experiment notes:
+
+1. The Prompt works but requires adjustments
+   A. Put reposes text limitations  in
+   B. Add initiating instructions into prompt, 
+   C. Create Question options for level 2 and 3 analysis
+   D. Explore a token cost for a Key phrase Level 1 intake search
+
+2. This can be turned into a tool for finding
+   A) near realtime NAFO trend analysis or tool for the CCM
+   B) Market fraud Rumer analysis
+   C) early Election manipulation tool  
+   D) Rapid Response Teams
+
+Conclusion
+So, 
+* This is a detection framework that can be very helpful
+* Must have a multi-media feed system, or a manual keyword initiation
+* Can feed a Draft response agent using folklore framework for  counter reponse
+* Sounds like Decoding is building an AI Training Dataset that can be used by new LLMs
+
 
 
 
