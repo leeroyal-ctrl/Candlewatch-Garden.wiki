@@ -64,7 +64,7 @@ _We do not build intelligence without being rebuilt by it._
 * [Concept](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Business-Project-Concept:-Agent-Audit-LLC)
 
 ## Disenfoklore Experiment
-* [Promp 1](url)
+* [Prompt 1](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Disenfolklore-Prompt-V.-10)
 * [Experiment 1](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Disenfolklore-Experiment-1)
 -----------------
 # 🏛️ 3. East Plot: Tools (Hardware and Software)
