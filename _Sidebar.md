@@ -112,7 +112,7 @@ _We do not build intelligence without being rebuilt by it._
   * 2. [America's new Role in Global Conflcit](https://ww4watchman.substack.com/p/americas-new-role-in-global-conflict?r=4204ty)
   * 3. [The Pivot in Us National Policy](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/The-Pivot-in-US-National-Security-Strategy)
   * 4. [The Warrior Ethos Project](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LLM-Generic-Prompt:-WEC-Framework-v1.5)
-  * 5. [RHR Content Index]()  
+  * 5. [The-Pacific-Go-Board](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Pacific-Go-Board:-How-Chinese-and-Japanese%E2%80%90Korean-Go-Rules-Still-Shape-East-Asian-Strategy)  
     * A. [Sanctions Avoidance methods](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Russian-Sanctions-Evasions-methods)  
 
 * Series D: Morning Oasis:
