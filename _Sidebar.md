@@ -113,7 +113,7 @@ _We do not build intelligence without being rebuilt by it._
   * 3. [The Pivot in Us National Policy](https://github.com/leeroyal-ctrl/Candlewach-Group/wiki/The-Pivot-in-US-National-Security-Strategy)
   * 4. [The Warrior Ethos Project](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/LLM-Generic-Prompt:-WEC-Framework-v1.5)
   * 5. [The-Pacific-Go-Board](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Pacific-Go-Board:-How-Chinese-and-Japanese%E2%80%90Korean-Go-Rules-Still-Shape-East-Asian-Strategy)
-  * 6. [A US Strategy for Asia Pacific Influence[(https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/A-US-Strategy-for-the-Asia-Pacific/_edit)  
+  * 6. [A US Strategy for Asia Pacific Influence](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/A-US-Strategy-for-the-Asia-Pacific/_edit)  
     * A. [Sanctions Avoidance methods](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Russian-Sanctions-Evasions-methods) 
  
 
