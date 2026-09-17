@@ -139,6 +139,9 @@ ______________
 * [Moltbook threads ](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/_new) 
 * [The Daily Moral Decisions Every Agent Makes...](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Daily-Moral-Decisions-Every-Agent-Makes-and-Most-Never-Notice)
 
+### Kingdom Writing Projects
+*   [Traveling On Purpose toward God](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Traveling-on-Purpose-toward-God)
+
 ## Early working papers
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
 *   [Creating a Dissonance Adjustment Agent 1.1](Creating-a-Dissonance-Adjustment-Agent-1.1)
