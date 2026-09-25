@@ -32,10 +32,20 @@ So, is the law contrary to the Promise of God (to Abraham, his seed, and us)?
 
 MAY IT NEVER BE!
 
-For if the Law that was given was able to impart life, then rightness with God  would have been based on the law. But the scripture (that brought us the law) imprisoned everyone under sin, 
+For if the Law that was given was able to impart life, then rightness with God  would have been based on the law. But the scripture (that brought us the law) imprisoned everyone under sin:
  
 
-So that the promise, by Faith in Jesus the Christ(The Seed) might be given to those who believe
+Why? So that the promise, by Faith in Jesus the Christ(The Seed) might be given to those who believe. (Us)
+
+See, Before Faith came, we were in custody by the Law, imprisoned away from the faith which was later revealed.
+
+24
+
+So, again, why the law? The law has become our teacher that leads us to Christ, so that we may be made right with God by Faith (In Jesus)
+
+So, now that Jesus came and did the work of Paying our debt, Now Faith in that work, in Jesus, ER ARE NO LONGER Under our teacher, the Law. 
+ 
+Now We are all children 
 
  
 
