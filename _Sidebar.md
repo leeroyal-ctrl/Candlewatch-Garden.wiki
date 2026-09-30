@@ -102,8 +102,7 @@ _We do not build intelligence without being rebuilt by it._
 * 3. [Prohibited Operational Categories](https://eugeneroyal.substack.com/p/defining-the-boundaries-of-acceptable)
 * 4. [Principles for Evaluating AI Legislation](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Principles-for-Evaluating-Any-AI-Legislation)
     * 4.1[Principle 1 Human Accountability](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Principle-1:--Human-accountability)
-* 5. [Product Safety, Not Speech Regulation](url)
-* 6. [Insurability: What Capital Needs to Price the Risk(url)
+* 5. [Law & Texas](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Law-and-Taxes:-The-Purpose-of-Law-in-Shaping-Behavior-by-Superintelligence-Developers)
 * 7. [The 1966 Parallel](url)
 * 8. [The Stakeholder Map](url)
 
