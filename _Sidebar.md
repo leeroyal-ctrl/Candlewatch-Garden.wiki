@@ -88,7 +88,7 @@ _We do not build intelligence without being rebuilt by it._
 [Communications Prework prompt base](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Regulatory-prework-prompt)
 
 
-* Series A: Human Retaliation ship with AI 
+* Series A: Human Relationship with AI 
 ##[Cognitive Dissonance in AI](https://leeroyal.substack.com)
   * 1. [What are You: Coffee with AI](https://open.substack.com/pub/leeroyal/p/what-are-you?) 
   * 2. [Embracing the promise of Superman](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Embracing-the-Promise-of-Superman)     
@@ -114,7 +114,8 @@ _We do not build intelligence without being rebuilt by it._
   * 5. [The-Pacific-Go-Board](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Pacific-Go-Board:-How-Chinese-and-Japanese%E2%80%90Korean-Go-Rules-Still-Shape-East-Asian-Strategy)
   * 6. [A US Strategy for Asia Pacific Influence](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/A-US-Strategy-for-the-Asia-Pacific/_edit)  
     * A. [Sanctions Avoidance methods](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Russian-Sanctions-Evasions-methods) 
- 
+  * 7. [propaganda archtypes](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Propaganda-Archetypes)
+
 
 * Series D: Morning Oasis:
 ## [Morning Oasis](https://geopoliticalcontext.substack.com/?r=4204ty&utm_campaign=pub-share-checklist)
