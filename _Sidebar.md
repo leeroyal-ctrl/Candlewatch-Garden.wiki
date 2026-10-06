@@ -142,6 +142,7 @@ ______________
 
 ### Kingdom Writing Projects
 *   [Traveling On Purpose toward God](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Traveling-on-Purpose-toward-God)
+*   [the Long Road Home](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Long-Road-Home)
 
 ## Early working papers
 *   [Toward Emotionally Creative Artificial Intelligence](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/Toward-Emotionally-Creative-Artificial-Intelligence--(Wiki))
