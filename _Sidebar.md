@@ -43,6 +43,12 @@ Most ideas start in the greenhouse; they Langer or thrive there until they need 
 [The Iron Giant Theorem](https://github.com/leeroyal-ctrl/The-Iron-Giant-Theorem/wiki/The-Iron-Giant-Theorem-%E2%80%90%22We-do-not-build-intelligence-without-being-rebuilt-by-it.%22)
 _We do not build intelligence without being rebuilt by it._
 
+## Influence in the Asia Pacific Simulation
+
+* [Influence in the Asia Pacific-Simulation- 31 Rules](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Influence-in-the-Asia%E2%80%90Pacific-%E2%80%94-31-Working-Rules)
+
+
+
 ## FORGE Framework
 * (Now incorporated into AIPS-D)
 * [FORGE Index](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Forge-Frame-Work-Index-incorporated-into-AIPSE%E2%80%90D-bill))
