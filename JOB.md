@@ -1,6 +1,12 @@
-Were Gonna summarize the lessons of Job,  
+There are two things that are true that appear to be a conflict between 2 of God's promises:
 
-1. Does suffering prove wrongdoing, are circumstances always evidence of God's Punishment
+1. If you obey God's principles and Laws, he will reward you. (Moses, Joshua, David in the Psalms)
+2. God demonstrates his Glory and greatness in perseverance through fiery circumstance and pain
+
+If you have been given Life in Jesus, Healing always happens in this life or the next.
+If you haven't accepted Life in Jesus, healing is always temporary.
+
+1. Is suffering & A difficult circumstance always evidence of God's Punishment?
 2. Does God Sometimes remove protections from the Adversary? If so Why?
 3. What is the Paradox: the two things that are both true, but seem to contradict each other in this story?
 4. God's full Justice System  understandable to us?
