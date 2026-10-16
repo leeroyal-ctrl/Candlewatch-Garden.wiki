@@ -29,32 +29,24 @@ If you haven't accepted Life in Jesus, healing is always temporary.
 
 1. Setting the story
 
-Satan came in with the The Angles to the throne room of heaven. God said to the adversary, Have you seen my servant Job?  There is no one on earth like him; he is blameless and upright, a man who fears God and shuns evil. The Adversary said, of Course he does; Does he do it for nothing? Everything he touches you have blessed.
-
-God (knowing Job better than he Knew Himself) said; everything he has is in your power, but you cant touch him.
-Then the Adversary took everything from Job, in 1 day.
-
-Adversary came in on another day, God said to him "have seen me servant Job, even though I let you take everything from him; he still has integrity"
-
-The Adversary said So "let me take his health, and he will curse you to your face."
-
-God (knowing Job better than he Knew Himself) said "do what you want, but you can't take his life."
-
-The Adversary gave him painful sores from his head to his toes.
-The only way he could get any relief was to go sit in the burn pit - ash pile and scrape his sources with a broken piece of pottery.
-
-
-His wife said to him "how can you keep your integrity - It's painful for me to see you suffer - just curse God and die to get me some relief.
-He said "how can we accept Good from God and not trouble?"
-
-Up to this point - Job did not sin in what he said.
+* Satan came in with the The Angles to the throne room of heaven. God said to the adversary, Have you seen my servant Job?  There is no one on earth like him; he is blameless and upright, a man who fears God and shuns evil. The Adversary said, of Course he does; Does he do it for nothing? Everything he touches you have blessed.
+* God (knowing Job better than he Knew Himself) said; everything he has is in your power, but you cant touch him.
+* Then the Adversary took everything from Job, in 1 day.\
+* Adversary came in on another day, God said to him "have seen me servant Job, even though I let you take everything from him; he still has integrity"\
+* The Adversary said So "let me take his health, and he will curse you to your face."
+* God (knowing Job better than he Knew Himself) said "do what you want, but you can't take his life."
+* The Adversary gave him painful sores from his head to his toes.
+* The only way he could get any relief was to go sit in the burn pit - ash pile and scrape his sources with a broken piece of pottery.
+* His wife said to him "how can you keep your integrity - It's painful for me to see you suffer - just curse God and die to get me some relief.
+* He said "how can we accept Good from God and not trouble?"
+* Up to this point Job did not sin in what he said.
 
 So then his friends showed up to give him advice:
 
-1. Eliphaz the Temanite, the Trauma Tourist, 
-2. Bildad the Shuhite, God's Defense attorney
-3. Zophar the Naamanite, (the repentance Prophet) 
-4. Elihu (the Intern) - not his friend
+1. Eliphaz the Temanite, the Trauma Tourist
+2. Bildad the Shuhite, God's Defense attorney 
+3. Zophar the Naamanite, (the Hellfire Repentance Prophet) 
+4. Elihu (the Intern) - warning and opportunity 
 
 They sat and mourned with him in the ash pit for 7 days and 7 nights
 
