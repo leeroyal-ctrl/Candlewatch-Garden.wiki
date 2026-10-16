@@ -1,6 +1,6 @@
 Were Gonna summarize the lessons of Job,  
 
-1. Does suffering prove wrongdoing, are circumstances as evidence of God's Punishment
+1. Does suffering prove wrongdoing, are circumstances always evidence of God's Punishment
 2. Does God Sometimes remove protections from the Adversary? If so Why?
 3. What is the Paradox: the two things that are both true, but seem to contradict each other in this story?
 4. God's full Justice System  understandable to us?
@@ -26,15 +26,16 @@ Up to this point - Job did not sin in what he said.
 
 So then his friends showed up to give him advice:
 
-
 1. Eliphaz the Temanite, the Trauma Tourist, 
 2. Bildad the Shuhite, God's Defense attorney
 3. Zophar the Naamanite, (the repentance Prophet) 
-4. Elihu ( the Intern) 
-Sat and mourned with him for 7 days and 7 nights
+4. Elihu (the Intern) - not his friend
 
-The Three Friends of Job — Their Arguments Summarized
+They sat and mourned with him in the ash pit for 7 days and 7 nights
 
+The Three Friends of Job — The start talking
+
+I am innocent; I have not done evil. My affliction feels unjust, and God seems to be treating me as an enemy. I want an explanation and the chance to present my case before him. Yet I have not abandoned God—I protest to him precisely because I still believe he is just and will hear me.
 
 1. Eliphaz — The Trauma Tourist (TT)
 Job 4–5, 15, 22
@@ -50,6 +51,9 @@ Job 11, 20
 
 Eliphaz the Trauma Tourist:
 “Job, you talk as though you're innocent, but God knows your sins better than you do. In fact, you're probably receiving less punishment than you deserve. The wicked may enjoy prosperity briefly, but their destruction is certain. Repent, put away your sins, and God will restore your security and peace.”
+
+Job I am innocent; I have not done the evil my friends claim has brought this suffering on me. My affliction feels unjust, and God seems to be treating me as an enemy, so I demand an explanation and the chance to present my case before him. Yet I have not abandoned God—I protest to him precisely because I still believe he is just and will hear me
+
 
  
 Elihu, the intern  
