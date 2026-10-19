@@ -133,7 +133,7 @@ _We do not build intelligence without being rebuilt by it._
 
 
 * Series E:Book Ideas:
-## [When Culture Fits](https://[geopoliticalcontext.substack.com/?r=4204ty&utm_campaign=pub-share-checklist](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/When-Culture-Fits:))
+## [When Culture Fits](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/When-Culture-Fits:)
 
 
 * Series F: LPV Project
