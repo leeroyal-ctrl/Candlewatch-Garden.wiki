@@ -131,7 +131,12 @@ _We do not build intelligence without being rebuilt by it._
   * 3. [HBR Article](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/HBR-Dirge-Article-prompt)
   * 4. [The DIRGE Effect prompt](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/The-Dirge-effect-Prompt) 
 
-* Series E: LPV Project
+
+* Series E:Book Ideas:
+## [When Culture Fits](https://[geopoliticalcontext.substack.com/?r=4204ty&utm_campaign=pub-share-checklist](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/When-Culture-Fits:))
+
+
+* Series F: LPV Project
 ## kdp Kindle Direct Admin(https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/kdp-Publishing-Research )
 * [Galatians 3](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Galatians-3-LPV) 
 
