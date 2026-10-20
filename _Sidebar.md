@@ -34,6 +34,12 @@ Most ideas start in the greenhouse; they Langer or thrive there until they need 
 * [Lawyers AI Bill Tracker](https://www.steptoe.com/en/ai-legislative-tracker.html)
 * [State AI Bill Database](https://www.ncsl.org/financial-services/artificial-intelligence-legislation-database)
 * [text](url)
+
+### Articles of Impeachment
+* [Articles](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Impeachment-Articles)
+
+
+
 ------------------
 
 # 🏛️ 2. South Plot Initiatives (Ideas)
