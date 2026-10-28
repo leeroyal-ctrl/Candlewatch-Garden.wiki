@@ -141,6 +141,8 @@ _We do not build intelligence without being rebuilt by it._
 * Series E:Book Ideas:
 ## [When Culture Fits](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/When-Culture-Fits:)
 
+## Bluzon Friday
+### [Time for Moving On](https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/Time-for-moving-On)
 
 * Series F: LPV Project
 ## kdp Kindle Direct Admin(https://github.com/leeroyal-ctrl/Candlewatch-Garden/wiki/kdp-Publishing-Research )
